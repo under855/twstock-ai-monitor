@@ -84,17 +84,54 @@ def main():
         print(json.dumps({'ok':True,'date':data['date'],'taiex':len(data['taiex']),'stocks':{k:len(v) for k,v in data['stocks'].items()}},ensure_ascii=False))
     else:print(json.dumps({'ok':True,'changed':False,'date':data['date']},ensure_ascii=False))
 
+def session_coverage(data, now):
+    """Validate the official TAIEX series, not the presence of any quote."""
+    opening = now.replace(hour=9, minute=0, second=0, microsecond=0)
+    closing = opening.replace(hour=13, minute=30)
+    closing_grace = closing + datetime.timedelta(minutes=5, seconds=59)
+    as_of = min(closing_grace, now + datetime.timedelta(seconds=30))
+    dates = set()
+    for point in data.get('taiex', []) if isinstance(data.get('taiex'), list) else []:
+        if not isinstance(point, dict) or point.get('source') != 'TWSE MIS':
+            continue
+        price = n(point.get('close'))
+        if price is None or price <= 0:
+            continue
+        try:
+            quote = datetime.datetime.fromtimestamp(int(point['stamp']) / 1000, TZ)
+        except (KeyError, TypeError, ValueError, OverflowError, OSError):
+            continue
+        if opening <= quote <= as_of:
+            dates.add(quote)
+    times = sorted(dates)
+    largest_gap = max((b - a for a, b in zip(times, times[1:])), default=datetime.timedelta())
+    problems = []
+    if not times or times[0] > opening + datetime.timedelta(minutes=10):
+        problems.append('missing opening coverage (09:00-09:10)')
+    if not times or times[-1] < closing - datetime.timedelta(minutes=5):
+        problems.append('missing closing coverage (13:25-13:35)')
+    if largest_gap > datetime.timedelta(minutes=15):
+        problems.append('gap over 15 minutes')
+    return {
+        'date': now.date().isoformat(),
+        'first': times[0].isoformat() if times else None,
+        'last': times[-1].isoformat() if times else None,
+        'points': len(times),
+        'maxGapSeconds': int(largest_gap.total_seconds()),
+        'problems': problems,
+    }
+
+
 def verify_session():
-    now=datetime.datetime.now(TZ)
-    data=load(now.strftime('%Y-%m-%d'))
-    stamps=[int(x.get('stamp',0)) for series in [data.get('taiex',[]),*data.get('stocks',{}).values()] for x in series if isinstance(x,dict)]
-    # Never mark a successful GitHub job when it wrote no verified same-day intraday quote.
-    good=[x for x in stamps if 0<x<=int(now.timestamp()*1000)+30000 and datetime.datetime.fromtimestamp(x/1000,TZ).date()==now.date()]
-    if not good:
-        print('ERROR: Market session finished without any verified same-day MIS snapshot.',file=sys.stderr)
+    now = datetime.datetime.now(TZ)
+    result = session_coverage(load(now.date().isoformat()), now)
+    if result['problems']:
+        print('INCOMPLETE_INTRADAY_SESSION', json.dumps(result), file=sys.stderr)
         return False
-    print('VERIFIED_INTRADAY_SNAPSHOT',now.strftime('%Y-%m-%d'),'latest',datetime.datetime.fromtimestamp(max(good)/1000,TZ).isoformat(),'points',len(good))
+    print('VERIFIED_INTRADAY_SNAPSHOT', result['date'], 'latest', result['last'], 'points', result['points'])
+    print('VERIFIED_INTRADAY_SESSION', json.dumps(result))
     return True
+
 
 def self_test():
     day=datetime.datetime(2026,11,26,8,45,tzinfo=TZ)
@@ -104,6 +141,24 @@ def self_test():
     assert not market_open(day.replace(hour=13,minute=36))
     assert not preopen_wait(day.replace(hour=9,minute=0))
     assert not trading_day(day.replace(day=28))
+    close = day.replace(hour=13, minute=40)
+    start = day.replace(hour=9, minute=0)
+    samples = [
+        {'stamp': int((start + datetime.timedelta(minutes=offset)).timestamp() * 1000),
+         'close': 25000, 'source': 'TWSE MIS'}
+        for offset in range(0, 271, 5)
+    ]
+    audit = lambda points: session_coverage({'taiex': points, 'stocks': {'2330': samples}}, close)
+    assert not audit(samples)['problems']
+    assert not audit(samples[2:-1])['problems']
+    assert 'missing opening coverage (09:00-09:10)' in audit(samples[44:])['problems']
+    assert 'missing closing coverage (13:25-13:35)' in audit(samples[:-2])['problems']
+    assert 'gap over 15 minutes' in audit(samples[:12] + samples[15:])['problems']
+    assert not audit(samples[:12] + samples[14:])['problems']
+    assert audit([])['points'] == 0  # A stock-only day cannot pass.
+    assert audit([dict(samples[0], source='backup'), dict(samples[0], stamp='bad'),
+                  dict(samples[0], close='NaN'), dict(samples[0], stamp=samples[0]['stamp'] - 86400000)])['points'] == 0
+    assert audit(list(reversed(samples)) + samples)['points'] == len(samples)
     print('INTRADAY_CAPTURE_SESSION_SELFTEST_PASS')
 
 if __name__=='__main__':

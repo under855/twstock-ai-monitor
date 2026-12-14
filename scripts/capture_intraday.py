@@ -84,14 +84,14 @@ def main():
         print(json.dumps({'ok':True,'date':data['date'],'taiex':len(data['taiex']),'stocks':{k:len(v) for k,v in data['stocks'].items()}},ensure_ascii=False))
     else:print(json.dumps({'ok':True,'changed':False,'date':data['date']},ensure_ascii=False))
 
-def session_coverage(data, now):
-    """Validate the official TAIEX series, not the presence of any quote."""
+def series_coverage(points, now):
+    """Count distinct, dated, positive official MIS trades in one series."""
     opening = now.replace(hour=9, minute=0, second=0, microsecond=0)
     closing = opening.replace(hour=13, minute=30)
     closing_grace = closing + datetime.timedelta(minutes=5, seconds=59)
     as_of = min(closing_grace, now + datetime.timedelta(seconds=30))
     dates = set()
-    for point in data.get('taiex', []) if isinstance(data.get('taiex'), list) else []:
+    for point in points if isinstance(points, list) else []:
         if not isinstance(point, dict) or point.get('source') != 'TWSE MIS':
             continue
         price = n(point.get('close'))
@@ -122,13 +122,28 @@ def session_coverage(data, now):
     }
 
 
+def session_coverage(data, now):
+    date = now.date().isoformat()
+    stocks = data.get('stocks')
+    if not isinstance(stocks, dict):
+        stocks = {}
+    if data.get('date') != date:
+        data, stocks = {}, {}
+    series = {'TAIEX': series_coverage(data.get('taiex'), now)}
+    series.update({code: series_coverage(stocks.get(code), now) for code in CODES})
+    failed = [code for code, result in series.items() if result['problems']]
+    # No classification of suspension or no-trade is made from missing captures.
+    return {'date': date, 'series': series, 'failedSeries': failed}
+
+
 def verify_session():
     now = datetime.datetime.now(TZ)
     result = session_coverage(load(now.date().isoformat()), now)
-    if result['problems']:
+    if result['failedSeries']:
         print('INCOMPLETE_INTRADAY_SESSION', json.dumps(result), file=sys.stderr)
         return False
-    print('VERIFIED_INTRADAY_SNAPSHOT', result['date'], 'latest', result['last'], 'points', result['points'])
+    taiex = result['series']['TAIEX']
+    print('VERIFIED_INTRADAY_SNAPSHOT', result['date'], 'latest', taiex['last'], 'points', taiex['points'])
     print('VERIFIED_INTRADAY_SESSION', json.dumps(result))
     return True
 
@@ -148,7 +163,7 @@ def self_test():
          'close': 25000, 'source': 'TWSE MIS'}
         for offset in range(0, 271, 5)
     ]
-    audit = lambda points: session_coverage({'taiex': points, 'stocks': {'2330': samples}}, close)
+    audit = lambda points: series_coverage(points, close)
     assert not audit(samples)['problems']
     assert not audit(samples[2:-1])['problems']
     assert 'missing opening coverage (09:00-09:10)' in audit(samples[44:])['problems']
@@ -159,6 +174,18 @@ def self_test():
     assert audit([dict(samples[0], source='backup'), dict(samples[0], stamp='bad'),
                   dict(samples[0], close='NaN'), dict(samples[0], stamp=samples[0]['stamp'] - 86400000)])['points'] == 0
     assert audit(list(reversed(samples)) + samples)['points'] == len(samples)
+    sample_day = {'date': close.date().isoformat(), 'taiex': samples,
+                  'stocks': {code: samples for code in CODES}}
+    assert len(session_coverage(sample_day, close)['series']) == 11
+    assert not session_coverage(sample_day, close)['failedSeries']
+    assert session_coverage(dict(sample_day, stocks={}), close)['failedSeries'] == list(CODES)
+    one_missing = {code: points for code, points in sample_day['stocks'].items() if code != '3293'}
+    assert session_coverage(dict(sample_day, stocks=one_missing), close)['failedSeries'] == ['3293']
+    one_sparse = dict(one_missing, **{'3293': [samples[0], samples[-1]]})
+    sparse = session_coverage(dict(sample_day, stocks=one_sparse), close)
+    assert sparse['failedSeries'] == ['3293']
+    assert sparse['series']['3293']['maxGapSeconds'] == 16200
+    assert len(session_coverage(dict(sample_day, date='2026-11-25'), close)['failedSeries']) == 11
     print('INTRADAY_CAPTURE_SESSION_SELFTEST_PASS')
 
 if __name__=='__main__':

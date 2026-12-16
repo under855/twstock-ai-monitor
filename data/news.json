@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:55:10.289277+00:00",
+  "generatedAt": "2026-12-16T22:29:25.494793+00:00",
   "stocks": {
     "0050": [
       {
@@ -7,6 +7,12 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yMGZxem1Ub2VGOS0tVEZaRHJyX0xFeTJQeWpNVjBsQjFMVlZQeVVVcjZHQTk3TEVZVXV0ZXNNcHlsOUw3bHU5VHF5YVBIdWNjRDZaaDdHaE1PbG93SU440gFkQVVfeXFMTWFWTkowc2NmVThUUGpBeWVSSUllWnh5VEpzWWRFeS05TkNSVjNfeTRRcHN6VEVlZU85SEtYcmpCbGF0cWR6bzZhZ3dKTWJyeFY5N0I4YXhhRVdLR25OM0I0dUlQYQ?oc=5",
         "publisher": "自由財經",
         "time": 1797386204000
+      },
+      {
+        "title": "重量級 ETF 換股出爐 0050一進一出、0056五進五出、0052二進一出 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aQmtIdGJQaG4yV05xem90b2ZiQkZ5a2h1TTdEZ1ZjVk92YmdNUElRWmZtRzBKVUlMclZ3WWZtYzJnNEY1dm40MWZ3d3lPNUowck41N043WWZVUdIBX0FVX3lxTE43QVNoQW5iLTZlb0hKX0V2QldpU29MQ0tDdGctVkM3bm5wTmNQUXNfWmdpOVQtYUVqV0VXSndGdWFjZVotbkZSQnc2MEdNeHpHOFpzMF9SVVp4REpPU2dR?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797235200000
       },
       {
         "title": "元大台灣50 謹慎操作 - 經濟日報",
@@ -42,12 +48,6 @@
         "title": "手握100萬該買0050還是付房屋頭期款？股票複利、房產槓桿誰划算 | 個人理財 | 理財 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWXh1NzhkTk9mX01TWk9yTFpzT0NPdFZXTk1lcm5ITGdqVVlVT044YVo3bnhwelNfZjZ5enZ0OXBtVTJienFHeEZKQTNMVjV5ekRIVk9nOTMwSVU?oc=5",
         "publisher": "經濟日報",
-        "time": 1796112000000
-      },
-      {
-        "title": "0050、006208將換股市場揭新同學候補名單京元電拉警報- 日報 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uZU9CNGJMeEc2Y3l3akVQSE9qQWZrWHVOUWlBOGFwMlEyRHFBSVlkbDB5Y2tINWxSZEp1TlRVcURBMXRRNXhuaTBfQTRkdmlyUF96emVIVDhqRzNCUUpr?oc=5",
-        "publisher": "工商時報",
         "time": 1796112000000
       }
     ],
@@ -273,12 +273,6 @@
     ],
     "2330": [
       {
-        "title": "台積電股價滑落閃見1字頭 收盤驚險守住2,000元大關 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wLXNSNWNpQUxTQlRMTm5KMU8yMkktcFhndzAxTGk4eW16NkpDejlURElXMmY4TnEwOUozR1Vxa1FMcG8tZC1CX3NXd1lELUwwR19rOXFjeEFHQdIBX0FVX3lxTE1zOUZialdmdnNqd2Q1VWNaYjBlUHlwOFl4X2F1NlRxR2dDcGVjYlJTak44alk5RkZ5NThQOXE1V0VXa3J5UHNxU0VoMEM2M3c4NUwwajAtNDhpXzNjczhR?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797360417000
-      },
-      {
         "title": "台積電營收暴增股價卻暴跌 背後原因藏在輝達訂單裡 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IQlcwVmFZSnktTVowa1lkaEpKeHYzQnVZS2thU1ZYVHd3Y2paQnhiT0NEUlIyUzNPb3c0YXpaV3NZZDdRX1Ntb1QtYnF5WTBIWThnaENKbmQ3eEJGWVZB0gFkQVVfeXFMUEE5aVphM3Q2b2R0Mm5FVm05NjlXNDB3X3ZzQTFoU1Nxd205eHY2LXpyQlhvYzY3cURyRk1feDkwSHVyUHBsbnB4U1hYM3FEV2tOSkc2SG5uOEhMa2ZkNTVVOHJNSQ?oc=5",
         "publisher": "自由財經",
@@ -291,20 +285,20 @@
         "time": 1797226729000
       },
       {
+        "title": "不是輝達和美光！外媒點名台積電「最該逢低買進」 揭背後必勝關鍵 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtLUhwVFRVM0dKbGN2TjVSdVdBTktYc0JsZzNRTDRSY1VHdy1nUHB0TDJ0LUREcVZuc05XSm5LX2c4YWEyWElVMEUyNjI0Sl9kR19ISUI1TzJaTEpPVzg00gFkQVVfeXFMTWFoM0kxa2dCb3pYR3JuNVJtdkR0Rldhd2xVeDZqSHU5SkNPMkc3QnZUbnVGX0pOYVVUdmZnQTFHeTFtNjFlamJVMU5QWk9aOHdJM1ZUeVNJYVg0SXRodi1RVWpjVg?oc=5",
+        "publisher": "自由財經",
+        "time": 1797138122000
+      },
+      {
         "title": "沒有輝達、台積電！外媒欽點最適合送金孫的7檔股票 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1dVhpeHJOWWYwZW9aS1JybFlqQS1leHc4aERHYUlMTHNzTFF4dk9keTdYZHNkbFdkUUNzSWhzVi13eVpQRzhJdFFZNXp1VHBYb21ZWlFJRHp0dVNfZE1j0gFkQVVfeXFMUGVPNEN1Q3Fkby1XbkVVZllsMlJtVlMtYkRIUEkwWTBqVkhnRVR0ejBxa1dUdF9ScUY1R1E1V1Zibk5DaFZ0cHlEbkR6SXJtRXdhbk94amxRV0x4emFCclZHWnE3Qg?oc=5",
         "publisher": "自由財經",
         "time": 1796544000000
       },
       {
-        "title": "30萬買5張台積電後忘記，20多年滾成1500萬！他做對散戶最難的一件事- 書房 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQYU9JSTIyZ0pJS295b0ZBRHNDazB0ZGxKU0ZjSXVETHdDUmRyUjMza1Q5MTlMNjN5N1ZYNUxjLV9GcDZMdEpLRnduMTVyeUktWWszSVBVVHZHVTZiNE1J?oc=5",
-        "publisher": "工商時報",
-        "time": 1796544000000
-      },
-      {
         "title": "輝達事件連累 全球投資人加速拋售台積電 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hVWp4bzg5a1dhU05mbnp0Y2E1c1VNbm15V2dFdUQzZG84SDNQM096VU1xbjJXcW4wRGFZUFVkREtQMWF1TWlYN0FuQ1R5a2l3MjNOZndpYnRRZDlWRGJV?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hVWp4bzg5a1dhU05mbnp0Y2E1c1VNbm15V2dFdUQzZG84SDNQM096VU1xbjJXcW4wRGFZUFVkREtQMWF1TWlYN0FuQ1R5a2l3MjNOZndpYnRRZDlWRGJV0gFkQVVfeXFMTlU4Z3B5S0hrcXZNcUhNYjBOUGRacnZEQ2NnTF8tVTVBWW5YcTcxQ1pZRGZwV1lrLUhKNnZfbVpxWmRXMEx5bTd1bzFWZzc1d0lCX2FTbER6Y29xaTRVYUg4VmU3Zg?oc=5",
         "publisher": "自由財經",
         "time": 1796371200000
       },
@@ -319,6 +313,12 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15TUQ0Y3NabUxieDlkRV9xZHpHUzY0TnFGeFU5WVZVNW4tYUU5UGJOVHFPOTRfR0t3SnZVVkszbFgwYmNaT0FOZ2lrU1oxMk9RNjVueG9KdlpwVGZEcEdB0gFkQVVfeXFMTkxKSDhEUEN1SXFZeEtFV1VRUlh2am4yajRUY3JxV2FGNHlDb3Y4TGdYeUNxUEc3UUl0V0lic1pTY2JfUGY3QjJBLTRvOUFRX3B5aGVMZVJ3d1RFZTQzSld3RGd6cw?oc=5",
         "publisher": "自由財經",
         "time": 1796284800000
+      },
+      {
+        "title": "點名台積電！外媒比較「2檔」押寶名單 最後選了它 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mZC1zNndhbnI3RmtPMTlmbmpGRjZsUUpwX0ZBX0R2SHlNWWFMZzBWTGtyODBjMTlsV1p3ZWR6ZHlaWUtxWThSTklxbFI2d0ZPTm43NGlrVUJZUndIRmlr0gFkQVVfeXFMTUMzZWxSOFNxMEx4MlpTSTE5UnlWb24tQ016N1BCY0QtSmtaUi1fUWZISzA3dGJTbEdEZG1kYXFVOFBMdzlTampEaHBWU1IxdHI5RUpzei0tMkVLWGRpUEwwWTlfQQ?oc=5",
+        "publisher": "自由財經",
+        "time": 1796112000000
       }
     ]
   },

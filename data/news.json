@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:29:42.886743+00:00",
+  "generatedAt": "2026-12-18T02:38:34.331118+00:00",
   "stocks": {
     "0050": [
       {
@@ -21,10 +21,22 @@
         "time": 1796883916000
       },
       {
+        "title": "零股交易新制首日 ETF 包辦前十大九席、0050爆量奪冠 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzcWVaYjRhOEtRT19vellSRGNNYjB3SXRhRXloTmRRSjFQbTlCaXVnV1g2QnV3Uzh3SnRYSnlnNERlNi0xZDNpRjVMYzZjZTdmdGZrTkJqS1RQUdIBX0FVX3lxTE9oTHcyWnFrYlNVMkZhT1F3dlV5U3lqTTlGX1dnSHJnNXBGbUpOeTZyQjNZMHh4VkI3c096MUhmT2QyVFZVX0tmR1ViY0xSaGJJamZHN0lwUlZBX1RiWm5n?oc=5",
+        "publisher": "經濟日報",
+        "time": 1796664010000
+      },
+      {
         "title": "盤中零股新制上路首日 散戶狂搶台積電、元大台灣50 - 工商時報",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTnRwa1RoX2otdTdRUjNFM0t2SzBpdVpUUDdaekRYNVdnTXduNWZfdEJXSnUxRXNHbGk3UjA0bl9JbXZKTnVRNlo1bXVqdjF6SWhXT1M2dmVYNERHMFFR?oc=5",
         "publisher": "工商時報",
         "time": 1796630400000
+      },
+      {
+        "title": "0050、0056、0052將換血 新布局藏投資密碼 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zdXdOamp4MnBQLWY5RGk5S1FWaUVNclpEazIyN0RvYnBEM1J0QWtia0l1RDBxVHhnTVF4ZEQyR3EzLXM0cko3MzFMbDlGQWRwQkVSVVRaSWh2UdIBX0FVX3lxTE1ZaTU4OXJxSmZHcUM5WVdWMGtPWlBZdDNLUzJoMWtDTVU3dV9jNDdramtkRkRsV1BDS19kRS1zWFRFTnUtdkpfdUdFMU9QSTFqSFE0OTR1RGdLZE04cE9N?oc=5",
+        "publisher": "經濟日報",
+        "time": 1796457600000
       },
       {
         "title": "臺灣50指數換股台塑重返榮耀納入0050、006208兩檔ETF成份股- 證券 - 工商時報",
@@ -37,24 +49,12 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTbEtPalhuTkFjSEJtRERkRmFzLUJ0eDF6RXJEVGpFOWZXeEM3VjlXTWFfQ2lHTnRYeVF6Q2tPeHFDVy1nakdvQ3d1RV9PSWNYNWNWOUdiNmkwNU9jTHpz0gFkQVVfeXFMTjdfbTU0YUdHeFNGdFBlYS1LWmRRc0VERnFUSGlITEsxb0JWVXZaQkMzQUFTUHVWczJEaGxGWV9zbENDcGcwTzM1dEFseXY1X0Y0VVVfS2hRRnU3Y3VwU1dydHl2VQ?oc=5",
         "publisher": "自由財經",
         "time": 1796198400000
-      },
-      {
-        "title": "手握100萬該買0050還是付房屋頭期款？股票複利、房產槓桿誰划算 | 個人理財 | 理財 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWXh1NzhkTk9mX01TWk9yTFpzT0NPdFZXTk1lcm5ITGdqVVlVT044YVo3bnhwelNfZjZ5enZ0OXBtVTJienFHeEZKQTNMVjV5ekRIVk9nOTMwSVU?oc=5",
-        "publisher": "經濟日報",
-        "time": 1796112000000
-      },
-      {
-        "title": "0050、006208將換股市場揭新同學候補名單京元電拉警報- 日報 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uZU9CNGJMeEc2Y3l3akVQSE9qQWZrWHVOUWlBOGFwMlEyRHFBSVlkbDB5Y2tINWxSZEp1TlRVcURBMXRRNXhuaTBfQTRkdmlyUF96emVIVDhqRzNCUUpr?oc=5",
-        "publisher": "工商時報",
-        "time": 1796112000000
       }
     ],
     "3711": [
       {
         "title": "台積電ADR下跌約1.8% 聯電與日月光重挫 台指期夜盤下跌196點 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Oc2ExTldnWTdYd0dFSENzSUM2dUZRejBJODVlOENlQllGOW5zXzlUSzIwX3NsSW5Zd3ZaRzR3eFBmYjN4SjFJekJXdGlubV85QTZlbVJEZno3NVNSb1g4bHZn0gFiQVVfeXFMTU5zYTFOV2dZN1h3R0VIQ3NJQzZ1RlF6MEk4NWU4Q2VCWUY5bnNfOVRLMjBfc2xJbll3dlpHNHd4UGZiM3hKMUl6Qld0aW5tXzlBNmVtUkRmejc1U1JvWDhsdmc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pUHN3NGlhaEYzREJ6TWh2amd2eXlKdXoxUDF5RGROd2lfamp0TzRZMGU3cTJGcFhwU1NST3VkdGhuc2M3cnlrYm1vdkF6cEhENE45MXRtN2wzQzBt0gFiQVVfeXFMTU5zYTFOV2dZN1h3R0VIQ3NJQzZ1RlF6MEk4NWU4Q2VCWUY5bnNfOVRLMjBfc2xJbll3dlpHNHd4UGZiM3hKMUl6Qld0aW5tXzlBNmVtUkRmejc1U1JvWDhsdmc?oc=5",
         "publisher": "經濟日報",
         "time": 1797376970000
       },
@@ -109,6 +109,12 @@
         "time": 1796746824000
       },
       {
+        "title": "鈊象11月營收22.46億元年增20.43% 1—11月達238.98億元 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PMU56OXZMVW9Xd0p0SXA2N3BqNkxNWHJBVVdmWF9SUkN5TWxHMHlxcUFvZnl4SlEteFlJUWtfeVJBckJmN1lybFkycjkzNjg?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1796457600000
+      },
+      {
         "title": "鈊象 選逾三個月 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wWWJnTnlsZkNOdHhLTWlUM0kwbVdxTnNoamluRmpTdnZyeFY5a1hFLWlZMFdycVFiUGwzWm1NcVEteUtvYWlFNlRGckxmelFKbHV0SEh3ZlNTQdIBX0FVX3lxTE8zV2pZUXNYUkh2MWdESmZjaERmZnl2a25FU0xJLVpDNktaZTFYQ2h6VW5TMnBzVWVxZEYxeUpUS1F5WnVwR0xZLXFQZzFzSzdoTWxqUl9rcDlPcG1Ec2ZR?oc=5",
         "publisher": "經濟日報",
@@ -122,12 +128,6 @@
       }
     ],
     "2002": [
-      {
-        "title": "中鋼利多 財政部對陸韓電磁鋼品課反傾銷稅定案 最高59.35%、為期五年 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbnZoUXM1aTJTcnQ5ZHlOMXpTWXNhLVdCWFJOeGlmYzNvNU5rTDRMcFlvUngwQXVrSldfRFlpLXg0M0k4cnZsWFo0ZHRwTk5CajJITjgtVGVRQdIBX0FVX3lxTFBZb0xEdmNlV1lHejRTS1hYTHZzQjItcmxmaDl2czFqbjdOeDBfcWhiUU1xaGhrUDdjajc3Y0RrZW1FaEFGUTJZYy1nSkF3dVVkam53d29mOTRHRXFGUEVF?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797325232000
-      },
       {
         "title": "「中鋼55 同心幸福」中鋼舉辦55周年廠慶暨集團結婚活動 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HcjA3ZEJNV05sNEVtcS02b0pralJRVnU3VzdUNnZVVEw5MElfWE5qZ1FoSXBTR0Z4R1JlaWtEV2JBekphd0twbE5MWEQ4cEZISmk1cHJnSDlOZ9IBX0FVX3lxTFBubHg3czhENC1hdUxEdVlscEVJcGpfSm9WOUgwSzNYcFZjMkVpcEFxV3dNOHpNVzN5VVpadHUxbHUzdVlYME1nazFSOFJURnVSMk1PRFYySDRNdlZlcG1n?oc=5",
@@ -169,6 +169,12 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xNVE4VmFhLTcyZ002dkhpLW5sZlVXYngtS05HVkpqN0U4bE5qMzV4VThDWHFjZk93RjZGWWxjdWtsZnZBaHpvQktGUkloYlNsNjVnM2xOejRQTDRNeXpr?oc=5",
         "publisher": "工商時報",
         "time": 1797035880000
+      },
+      {
+        "title": "中鋼集團四金雞成長動能靚- 日報 - 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tNWV4NzBOVDRLV2pNZFBTTE50OS03Wnk3ejd0SjAzUkVsaTNDbmtqRGRkLWRJa256aTdiV1JMZ0xHMnpTQzNRbzZKdTBoZjNjNVRIN2Vmak9VNExVVE93?oc=5",
+        "publisher": "工商時報",
+        "time": 1797015600000
       }
     ],
     "00878": [
@@ -183,12 +189,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fQkU5OUJBLUpLLXVhbWpzTjMyWEhydng1b0JpcUxFSnhsNFhOUFN2cFQ0dVNhR21wc1hUUFBfZVExSkhud09GTVZxRE14Q1UtZ0pYaDdBUFJWUdIBX0FVX3lxTE4zd3BDQXBWUXZqQkdhalZGX3FrX0FoV0x6b2I5NS1hWHNRaFIyUjJSYUhpME9DaGpIVTBDM1d4MXJ4X0UwQmgzNUVxdUg5Q0pZc1V5b1RDcnVQNDc0elBJ?oc=5",
         "publisher": "經濟日報",
         "time": 1797321600000
-      },
-      {
-        "title": "00878換股出爐 納第一金、永豐金及群聯 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1Ym5scXJsaExucllLNjRXekxkRWx6WmJRV2tvYm5STXZDRU90dDhidW9mSkFZdkNjeDlzcko3aVQ1Y2ljczA4VkpfTmNkSDVObjVPZFpOSkQ0UdIBX0FVX3lxTE1yMDQ0QVFmb3luclhNdS03YkFkR2tVZVZPRS1tTlp3VWRFbGtQemlMWVBtYTZxcVpIdjBoSTlkU1gyeHAyVEY5SWxaR2tzeE5OM2I0Z0FTQnhIV0VRczM0?oc=5",
-        "publisher": "經濟日報",
-        "time": 1796889600000
       },
       {
         "title": "高息ETF「存股百張俱樂部」！00919逾2萬人居冠 00878、0056也破萬 - 鉅亨網",
@@ -219,6 +219,12 @@
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JNHEyWENZZHFtQmhVQTBNVVY0amQ5WWFiSmRJMHBTUUpxVHBIZDZxN05QSGZaZXBuUktreV94WnBfRWUtNGkzZEtlakF3dFk?oc=5",
         "publisher": "鉅亨網",
         "time": 1796284800000
+      },
+      {
+        "title": "00878換股出爐 納第一金、永豐金及群聯 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1Ym5scXJsaExucllLNjRXekxkRWx6WmJRV2tvYm5STXZDRU90dDhidW9mSkFZdkNjeDlzcko3aVQ1Y2ljczA4VkpfTmNkSDVObjVPZFpOSkQ0UdIBX0FVX3lxTE1yMDQ0QVFmb3luclhNdS03YkFkR2tVZVZPRS1tTlp3VWRFbGtQemlMWVBtYTZxcVpIdjBoSTlkU1gyeHAyVEY5SWxaR2tzeE5OM2I0Z0FTQnhIV0VRczM0?oc=5",
+        "publisher": "經濟日報",
+        "time": 1796198400000
       }
     ],
     "00919": [

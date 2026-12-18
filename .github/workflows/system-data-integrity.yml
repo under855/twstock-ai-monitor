@@ -16,6 +16,7 @@ on:
       - 'detail-candles-pilot.js'
       - 'scripts/verify_detail_candles_pilot.mjs'
       - 'scripts/verify_intraday_failover.mjs'
+      - 'scripts/verify_independent_source_link.mjs'
       - 'scripts/verify_staggered_market_hours.mjs'
       - 'scripts/verify_intraday_failover_browser.mjs'
       - 'scripts/audit_preopen_sources.mjs'
@@ -28,6 +29,7 @@ on:
       - 'scripts/system_data_audit.mjs'
       - 'scripts/verify_live_feed.mjs'
       - 'scripts/verify_intraday_failover.mjs'
+      - 'scripts/verify_independent_source_link.mjs'
       - 'scripts/verify_staggered_market_hours.mjs'
       - 'scripts/verify_intraday_failover_browser.mjs'
       - 'scripts/audit_preopen_sources.mjs'
@@ -51,12 +53,10 @@ on:
       - 'dividend-enhance.js'
       - 'extras-v090.js'
       - '.github/workflows/system-data-integrity.yml'
-  # Source-independent regression checks now run during exchange preopen preview.
+  # Source-independent regression once each morning; separate preopen source audit remains at 08:40.
   schedule:
-    # Daily 00:10 Asia/Taipei (previous UTC day at 16:10); read-only full regression.
-    - cron: '10 16 * * *'
-    # Weekday 08:40 Asia/Taipei preopen verification remains unchanged.
-    - cron: '40 0 * * 1-5'
+    # Daily 07:10 Asia/Taipei (previous UTC day at 23:10); read-only full regression.
+    - cron: '10 23 * * *'
 permissions:
   contents: read
 jobs:
@@ -68,7 +68,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check actual Taiwan service window
+        id: window
+        run: python scripts/market_hours.py integrity --github-output
       - name: Verify no orphaned old patches or released deployment markers
+        if: steps.window.outputs.run == 'true'
         run: |
           node <<'JS'
           const fs=require('node:fs');
@@ -91,27 +95,35 @@ jobs:
           console.log('REPOSITORY_CLEANUP_PASS');
           JS
       - name: Verify preopen source audit logic without assuming simulated price is a real fill
+        if: steps.window.outputs.run == 'true'
         run: node scripts/audit_preopen_sources.mjs --self-test
       - name: Syntax check loaded modules
+        if: steps.window.outputs.run == 'true'
         run: |
           for f in live-v091.js foreign-live-test.js split-layout-v095.js paper-trading-v100.js paper-trading-reset-v101.js pilot-chart-00878-v1.js extras-v090.js dividend-enhance.js foreign-flow-card.js sw.js; do
             node --check "$f"
           done
       - name: Verify shared dividend fetch and reduced chart timers
+        if: steps.window.outputs.run == 'true'
         run: node scripts/verify_shared_checks.mjs
       - name: Verify detail-only K line pilot
+        if: steps.window.outputs.run == 'true'
         run: |
           node --check detail-candles-pilot.js
           node scripts/verify_detail_candles_pilot.mjs
       - name: Validate market session pre-warm and genuine capture detection
-        run: python scripts/capture_intraday.py --self-test
+        if: steps.window.outputs.run == 'true'
+        run: |
+          python scripts/market_hours.py --self-test
+          python scripts/capture_intraday.py --self-test
       - name: Validate official gold and oil cards independently
+        if: steps.window.outputs.run == 'true'
         run: |
           python scripts/update_gold_oil.py --self-test
           node --check gold-oil-board.js
           node scripts/verify_gold_oil_board.mjs
       - name: Verify official BOT and CPC production formats before release
-        if: github.event_name == 'pull_request'
+        if: steps.window.outputs.run == 'true' && (github.event_name == 'pull_request')
         run: |
           python scripts/update_gold_oil.py
           python - <<'PY'
@@ -122,6 +134,7 @@ jobs:
           print('GOLD_OIL_LIVE_OFFICIAL_SOURCES_PASS')
           PY
       - name: Verify FX currency Chinese names do not change exchange rates
+        if: steps.window.outputs.run == 'true'
         run: |
           node <<'JS'
           const fs=require('node:fs');
@@ -137,31 +150,40 @@ jobs:
           console.log('FX_CHINESE_LABELS_PASS');
           JS
       - name: Verify delayed-source protection and MIS backoff
+        if: steps.window.outputs.run == 'true'
         run: node scripts/verify_live_feed.mjs
+      - name: Verify the independent manual index fallback does not fetch or relabel data
+        if: steps.window.outputs.run == 'true'
+        run: node scripts/verify_independent_source_link.mjs
       - name: Verify independently polled MIS snapshot failover
+        if: steps.window.outputs.run == 'true'
         run: node scripts/verify_intraday_failover.mjs
       - name: Verify staggered primary and secondary, closed-market suspension
+        if: steps.window.outputs.run == 'true'
         run: node scripts/verify_staggered_market_hours.mjs
       - name: Prepare browser checks
+        if: steps.window.outputs.run == 'true'
         run: npm install --no-save playwright-core@latest
       - name: Exercise real browser with mocked primary and backup quotes
+        if: steps.window.outputs.run == 'true'
         run: |
           CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
           export CHROME
           node scripts/verify_intraday_failover_browser.mjs
       - name: Test staged live MIS requests in real production-like browser
-        if: github.event_name == 'pull_request'
+        if: steps.window.outputs.run == 'true' && (github.event_name == 'pull_request')
         run: |
           CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
           export CHROME
           PROBE_OVERRIDE_JS=1 node scripts/probe_live_browser.mjs
       - name: Verify dated official close fallback when both browser gateways fail
+        if: steps.window.outputs.run == 'true'
         run: |
           CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
           export CHROME
           node scripts/verify_official_close_fallback_browser.mjs
       - name: Validate current production after deployment
-        if: github.event_name != 'pull_request' && github.event_name != 'schedule'
+        if: steps.window.outputs.run == 'true' && (github.event_name != 'pull_request' && github.event_name != 'schedule')
         run: |
           CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
           export CHROME

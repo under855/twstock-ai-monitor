@@ -18,7 +18,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check actual Taiwan service window
+        id: window
+        run: python scripts/market_hours.py preopen-audit --github-output
       - name: Probe official and proxy market data sources
+        if: steps.window.outputs.run == 'true'
         run: |
           node <<'JS'
           const urls={

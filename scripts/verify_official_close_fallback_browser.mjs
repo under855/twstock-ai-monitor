@@ -25,7 +25,11 @@ try{
     const msgArray=[{c:'t00',d:'20261117',t:'09:29:45',z:'41075',y:'41040'},{c:'0050',d:'20261117',t:'09:29:48',z:'97.2',y:'96.45'}];
     await r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({msgArray})});
  });
- await page.goto('https://under855.github.io/twstock-ai-monitor/?fallbackqa='+Date.now(),{waitUntil:'domcontentloaded',timeout:45000});
+ await page.goto((process.env.QA_BASE_URL||'https://under855.github.io/twstock-ai-monitor/')+'?fallbackqa='+Date.now(),{waitUntil:'domcontentloaded',timeout:45000});
+ if(process.env.QA_BASE_URL){
+   await page.locator('.taiexIndependentCheck a').waitFor({state:'visible'});
+   assert.equal(await page.locator('.taiexIndependentCheck a').getAttribute('href'),'https://invest.cnyes.com/index/tws/tse01');
+ }
  await page.waitForFunction(()=>document.querySelector('#watch article.row .price')?.textContent==='96.45',{timeout:22000});
  const off=await page.evaluate(()=>({
   index:document.getElementById('taiex')?.textContent,

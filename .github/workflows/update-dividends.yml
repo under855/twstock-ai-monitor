@@ -17,9 +17,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check actual Taiwan service window
+        id: window
+        run: python scripts/market_hours.py dividends --github-output
       - name: Build official dividend and fill dataset
+        if: steps.window.outputs.run == 'true'
         run: python scripts/update_dividends.py
       - name: Validate before commit
+        if: steps.window.outputs.run == 'true'
         run: |
           python - <<'PY'
           import json
@@ -29,6 +34,7 @@ jobs:
           assert past and len(unknown)/len(past)<=0.08,(len(unknown),len(past))
           PY
       - name: Commit dividend data if changed
+        if: steps.window.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

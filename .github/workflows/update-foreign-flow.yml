@@ -25,9 +25,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Check actual Taiwan service window
+        id: window
+        run: python scripts/market_hours.py foreign-flow --github-output
       - name: Validate TWSE BFI82U and update official day file
+        if: steps.window.outputs.run == 'true'
         run: python scripts/update_foreign_flow.py
       - name: Commit only when official values actually changed
+        if: steps.window.outputs.run == 'true'
         shell: bash
         run: |
           set -euo pipefail

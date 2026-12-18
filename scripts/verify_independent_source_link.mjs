@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const html=fs.readFileSync('index.html','utf8');
+const js=fs.readFileSync('live-v091.js','utf8');
+const section=html.match(/<div class="taiexIndependentCheck">([\s\S]*?)<\/div>/)?.[1];
+assert(section?.includes('https://invest.cnyes.com/index/tws/tse01'));
+assert(section.includes('手動核對，不混入本頁即時報價'));
+assert(section.includes('rel="noopener noreferrer"'));
+assert(!js.includes('invest.cnyes.com'),'未授權的網頁不得自動輪詢');
+assert(!/<iframe[^>]*cnyes/i.test(html));
+console.log('INDEPENDENT_MANUAL_INDEX_SOURCE_PASS');

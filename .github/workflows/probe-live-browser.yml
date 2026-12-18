@@ -21,7 +21,11 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save playwright-core@latest
+      - name: Check actual Taiwan service window
+        id: window
+        run: python scripts/market_hours.py live-browser --github-output
       - name: Inspect real MIS relay responses and live DOM
+        if: steps.window.outputs.run == 'true'
         run: |
           CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
           export CHROME

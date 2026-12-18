@@ -8,17 +8,7 @@ CODES={
  '2330':'tse','009817':'tse','0050':'tse','3711':'tse','3293':'otc',
  '2002':'tse','00878':'tse','00919':'tse','0056':'tse','6592':'tse'
 }
-HOLIDAYS=set('20260101 20260212 20260213 20260216 20260217 20260218 20260219 20260220 20260227 20260403 20260406 20260501 20260619 20260925 20260928 20261009 20261026 20261225 20270101 20270202 20270203 20270204 20270205 20270208 20270209 20270210 20270301 20270405 20270406 20270430 20270609 20270915 20270928 20271011 20271025 20271224 20271231'.split())
-
-def trading_day(now):
-    return now.weekday()<5 and now.strftime('%Y%m%d') not in HOLIDAYS
-
-def preopen_wait(now):
-    minute=now.hour*60+now.minute
-    return trading_day(now) and 8*60+40<=minute<8*60+55
-
-def market_open(now):
-    return trading_day(now) and 8*60+55<=now.hour*60+now.minute<=13*60+35
+from market_hours import trading_day, preopen_wait, market_open, capture_window_state
 
 UA={'User-Agent':'Mozilla/5.0 twstock-ai-monitor official-capture/1.0','Accept':'application/json'}
 
@@ -155,6 +145,13 @@ def self_test():
     assert market_open(day.replace(hour=13,minute=35))
     assert not market_open(day.replace(hour=13,minute=36))
     assert not preopen_wait(day.replace(hour=9,minute=0))
+    assert capture_window_state(day.replace(hour=3,minute=55)) == "before-window"
+    assert capture_window_state(day.replace(hour=23,minute=50)) == "after-window"
+    assert capture_window_state(day.replace(hour=8,minute=59)) == "warmup"
+    assert capture_window_state(day.replace(hour=13,minute=35)) == "capture"
+    assert capture_window_state(day.replace(hour=13,minute=36)) == "after-window"
+    assert capture_window_state(day.replace(day=28)) == "non-trading-day"
+    assert capture_window_state(datetime.datetime(2026,12,25,9,5,tzinfo=TZ)) == "non-trading-day"
     assert not trading_day(day.replace(day=28))
     close = day.replace(hour=13, minute=40)
     start = day.replace(hour=9, minute=0)
@@ -191,6 +188,7 @@ def self_test():
 if __name__=='__main__':
     now=datetime.datetime.now(TZ)
     if '--self-test' in sys.argv:self_test();sys.exit(0)
+    if '--window-state' in sys.argv:print(capture_window_state(now));sys.exit(0)
     if '--trading-day' in sys.argv:sys.exit(0 if trading_day(now) else 1)
     if '--preopen-wait' in sys.argv:sys.exit(0 if preopen_wait(now) else 1)
     if '--market-open' in sys.argv:sys.exit(0 if market_open(now) else 1)

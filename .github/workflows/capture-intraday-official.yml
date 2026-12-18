@@ -1,53 +1,72 @@
 name: Capture official TWSE MIS intraday
 on:
   schedule:
-    # 08:45 Taiwan warm-up: job may start early, then wait for the official session.
-    - cron: '45 0 * * 1-5'
-    - cron: '*/5 1-4 * * 1-5'
-    - cron: '0-35/5 5 * * 1-5'
+    # Asia/Taipei warm-up and opening recovery. The active runner itself
+    # samples every five minutes; these are START chances, not extra quotes.
+    - cron: '43,53 0 * * 1-5'
+    - cron: '3,13,28 1 * * 1-5'
+    # Recover only if the earlier single writer stopped or never started.
+    - cron: '23,53 2-4 * * 1-5'
+    - cron: '23 5 * * 1-5'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - '.github/workflows/capture-intraday-official.yml'
       - 'scripts/capture_intraday.py'
+      - 'scripts/market_hours.py'
 permissions:
-  contents: write
-concurrency:
-  group: official-intraday-capture
-  cancel-in-progress: false
+  contents: read
 jobs:
+  validate:
+    # A code deployment is not an instruction to collect live quotes at night.
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python scripts/market_hours.py --self-test
+          python scripts/capture_intraday.py --self-test
   capture:
+    if: github.event_name != 'push'
+    permissions:
+      contents: write
+    concurrency:
+      group: official-intraday-capture
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
       - name: Capture TWSE MIS and store on market-data branch
         shell: bash
         run: |
           set -euo pipefail
+          # Gate the actual start before any market-data branch work or API calls.
+          state=$(python scripts/capture_intraday.py --window-state)
+          while [[ "$state" == warmup ]]; do
+            sleep 30
+            state=$(python scripts/capture_intraday.py --window-state)
+          done
+          if [[ "$state" != capture ]]; then
+            echo "::notice::SKIPPED_OUTSIDE_CAPTURE_WINDOW state=$state; no data written; this is NOT a passed session audit."
+            exit 0
+          fi
           git fetch origin market-data main
           git checkout market-data
           mkdir -p scripts data/intraday
           git show origin/main:scripts/capture_intraday.py > scripts/capture_intraday.py
+          git show origin/main:scripts/market_hours.py > scripts/market_hours.py
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          # Pre-warm without fetching exchange quotes before the session begins.
-          # A late GitHub schedule cannot be counted as a completed intraday capture.
-          if ! python scripts/capture_intraday.py --trading-day; then
-            echo '::notice::No capture on a holiday or weekend.'
+          # A checkout or runner delay may have crossed the window.
+          if [[ "$(python scripts/capture_intraday.py --window-state)" != capture ]]; then
+            echo '::notice::SKIPPED_OUTSIDE_CAPTURE_WINDOW after checkout; no data written; not a session audit.'
             exit 0
           fi
-          while python scripts/capture_intraday.py --preopen-wait; do
-            sleep 30
-          done
-          if ! python scripts/capture_intraday.py --market-open; then
-            echo '::error::GitHub capture started after market close; no intraday snapshot was captured.'
-            exit 1
-          fi
-          # Keep approved 5-minute cadence; no change to app's 6-second live requests.
           while python scripts/capture_intraday.py --market-open; do
             if python scripts/capture_intraday.py; then
               git add data/intraday/latest.json
@@ -62,5 +81,6 @@ jobs:
             fi
             sleep "$((300 - $(date +%s) % 300))"
           done
+          # Genuine missing opening/closing/individual series still fail the audit.
           python scripts/capture_intraday.py --verify-session
-          rm -f scripts/capture_intraday.py
+          rm -f scripts/capture_intraday.py scripts/market_hours.py

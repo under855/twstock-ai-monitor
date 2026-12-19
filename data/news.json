@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:50:57.947918+00:00",
+  "generatedAt": "2026-12-19T21:52:30.924884+00:00",
   "stocks": {
     "0050": [
       {
@@ -95,10 +95,10 @@
         "time": 1796889600000
       },
       {
-        "title": "日月光投控11月營收950.30億元年增61.56% 1—11月達7925.32億元 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zcFhhc1JFekxfZUJJUk4tX3p6WFItZlFxbUliQzRhZnd6bGdxcURKaHNmQlpHOUZGLVdzUnNSYU9JaE9FM0tYWi1uYjJHS3c?oc=5",
-        "publisher": "鉅亨網",
-        "time": 1796820761000
+        "title": "日月光11月營收月增7.2% 連五月創高 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42N09GME1UUm5DZVg4dV9ESXJpc0xydkdJWDNlN2VOSDZqZGZ2LTVUXzNGOVE2WkU2WXE4c3czLTFuRDQ0dTMyUGZEbEwtdE9EeTU3VVFoaWJZbVXSAWBBVV95cUxNeEtockI0VEwxUm94ZWpPT2E5NENYR2ZlRE41ekktUm1hZWZ2VEdIUmdjNzlBSU8zMFBGMzJoeWkwUWNXUEtidExtNWk0b1FFVWNlTC1zaGJyM1pLams0ZUw?oc=5",
+        "publisher": "經濟日報",
+        "time": 1796889600000
       }
     ],
     "3293": [
@@ -115,6 +115,12 @@
         "time": 1796716800000
       },
       {
+        "title": "鈊象11月營收22.46億元年增20.43% 1—11月達238.98億元 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PMU56OXZMVW9Xd0p0SXA2N3BqNkxNWHJBVVdmWF9SUkN5TWxHMHlxcUFvZnl4SlEteFlJUWtfeVJBckJmN1lybFkycjkzNjg?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1796457600000
+      },
+      {
         "title": "鈊象 選逾三個月 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wWWJnTnlsZkNOdHhLTWlUM0kwbVdxTnNoamluRmpTdnZyeFY5a1hFLWlZMFdycVFiUGwzWm1NcVEteUtvYWlFNlRGckxmelFKbHV0SEh3ZlNTQdIBX0FVX3lxTE8zV2pZUXNYUkh2MWdESmZjaERmZnl2a25FU0xJLVpDNktaZTFYQ2h6VW5TMnBzVWVxZEYxeUpUS1F5WnVwR0xZLXFQZzFzSzdoTWxqUl9rcDlPcG1Ec2ZR?oc=5",
         "publisher": "經濟日報",
@@ -126,7 +132,7 @@
         "title": "今日最夯股／中鋼爆量收紅 三大法人齊買有何消息？ | 市場焦點 | 證券 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFRGR6Y2NRanJjWDcyX21yMkpJSnVOWlZCdE5UVFI2bTc1QnQ4QlVuWUtmUzN1Q3R0cnhTZGhoRy1TaEVZQ3JBM3Q3R3EyQVBjb0xyQ0loVzQ2dw?oc=5",
         "publisher": "經濟日報",
-        "time": 1797598410000
+        "time": 1797591231000
       },
       {
         "title": "中鋼衝精緻鋼品，目標2031年營收占比達20.9% - MoneyDJ",
@@ -223,22 +229,28 @@
     ],
     "00919": [
       {
+        "title": "00919成分股調整8進8出　文曄、技嘉等新入列 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOE43TWhJbkhFMWloc2g4NUdmbnFzM3VKOGtOdlVBbnYycjVlOFdnYWR3ODdITzFfMFVFemsyRXlKY1V2WjFWYnZFSjktd1ZnOGRYV29YQ2lnd9IBX0FVX3lxTE1oWElCeV9hTk01TlduYTRMSE9ibl9RaV9IWElPLXQxczhuWlJqRVp5RG5GNnFDakNsSGdIZnFoZHRlazZzbTFSZEljYUk1YXBxTGxZa0FOeUFfNDVZZl9r?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797580800000
+      },
+      {
         "title": "熱門股》00919新同學 投信連買威剛 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rYXlYYjlYNE5RSU5GMnlkaGFjem13a21RSUVPX1dfSks0M1NhYWNGTkkxXzNBdDFDaUJlSDFIVTBVLWppMWRJMlBURk5lS3pjT1RIYmln0gFbQVVfeXFMUFc2V1VIbldRTC1tNnVJQ1dhT2NHd0V4VkhHa3l2dDRBUEh0MEEtRDcxdTBOTEstb0s5MWp5b1lWY2p6dl9zN2NZbExUbG9MNFlSbG1iVU5vMnVJTQ?oc=5",
         "publisher": "自由財經",
         "time": 1797456600000
       },
       {
+        "title": "00919換股8進8出！新增IC通路雙雄、威剛、技嘉 剔除瑞昱、中信金 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uYUVHM0hWZG9NUG80OVU5UmVzUTFGQ3d2SW9Bam52T1o4dnlKcHByZlhELXQwR2xET004ZWx1OTRTUGJYVXFadU9oSWdKdXZqbzRN?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1797440180000
+      },
+      {
         "title": "第3大台股ETF00919大換股！新增這8檔成分股 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pREMxbU5YemVyNno4RElsQmpocVlrMjM0T3gwZS1vdnEtWkVlYWpWemt2Sl9DRkhZeVN0V0NpOWZ1NlZhZlF2MEFMVjM1d2NUWk10VVljUG9MSm5yd3k00gFkQVVfeXFMUDBZVnJMbXE1NkNqQ1VPOWNYcUx4VnkxS2NiNWoyYTVfaWRsUi1XT01oSl8xNlRqMWh0R19NRTJUM0Zza1g4VlhMV0xSMzJ1YVlnY1FhQmQ3NGNSdkJReHZhMzNUeA?oc=5",
         "publisher": "自由財經",
         "time": 1797415880000
-      },
-      {
-        "title": "00919換股8進8出！新增IC通路雙雄、威剛、技嘉 剔除瑞昱、中信金 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdng3U0dGcDZWSlowdTBMSEQ0enVYZVJMS3pvZE1tcm5sbVF4ZGpqY0VGazVEOEh5SHUxcVZnM0JKa25SSWE3LUtLVTJsblE?oc=5",
-        "publisher": "鉅亨網",
-        "time": 1797415154000
       },
       {
         "title": "00919成分股大異動 新增8檔刪除8檔 00713一次調整15檔 - 自由財經",
@@ -251,12 +263,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ra256WE0wUmM4YnNBRm00WDNmV3BYX0g5Xzh4UzduTGdlSEVWLVRpdU1QT3IzSXdBN1J4bnB3cmlfX0R4Z2lyTnlHRllTbjVrNkw1VUFnekxxUmFTQUNF?oc=5",
         "publisher": "工商時報",
         "time": 1797361200000
-      },
-      {
-        "title": "00919成分股調整8進8出　文曄、技嘉等新入列 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOEp6TlM5RjM2Qm1STE1JdTJSN01GLUdkLUhETjhQUlZYLXFPc0ZXQTFSMW8yM2lpOG11YzBWNk53c0VPTmpfcGFfRVJPZzZIMjJiOS1sMGZZa25DOWpHSUpZYkNRaDdQWkhXd1ZwdWt4ZFRId2VMMTQ1SDNKckQ0MNIBX0FVX3lxTE1oWElCeV9hTk01TlduYTRMSE9ibl9RaV9IWElPLXQxczhuWlJqRVp5RG5GNnFDakNsSGdIZnFoZHRlazZzbTFSZEljYUk1YXBxTGxZa0FOeUFfNDVZZl9r?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797321600000
       },
       {
         "title": "台股ETF除息壓軸秀！00918、00919、00981A殖利率、最後買進日、入帳日行事曆全攻略- 理財 - 工商時報",

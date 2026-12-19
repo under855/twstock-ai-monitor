@@ -1,7 +1,13 @@
 {
-  "generatedAt": "2026-12-19T14:40:18.591820+00:00",
+  "generatedAt": "2026-12-19T18:50:57.947918+00:00",
   "stocks": {
     "0050": [
+      {
+        "title": "元大台灣50 聚焦後市 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84eEZ3cXhOcFBOS0ZvUTFwSnRwc0lVT09rMktGSFg0ekMyXy1qSUhHY2pISUZtRWNYU3FONkEtN3NBcFEzRGx1ZU1pWUNtclptRU1iSGZPM1daQdIBX0FVX3lxTFA4aWVLUmM5TXZvUU5Fa2FIa2VuUFBwdnNDaDZvWElVeWkwRTliWExrQVZxTjBqb0hsX1diX3RsUzdBS0dFSWJQWmFwSWRHbnlzVlBSUndpbDktSk1kcEk0?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797692608000
+      },
       {
         "title": "焦點股》0050：台股跌破3萬5 百萬投資人心臟爆擊 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yMGZxem1Ub2VGOS0tVEZaRHJyX0xFeTJQeWpNVjBsQjFMVlZQeVVVcjZHQTk3TEVZVXV0ZXNNcHlsOUw3bHU5VHF5YVBIdWNjRDZaaDdHaE1PbG93SU440gFkQVVfeXFMTWFWTkowc2NmVThUUGpBeWVSSUllWnh5VEpzWWRFeS05TkNSVjNfeTRRcHN6VEVlZU85SEtYcmpCbGF0cWR6bzZhZ3dKTWJyeFY5N0I4YXhhRVdLR25OM0I0dUlQYQ?oc=5",
@@ -43,15 +49,15 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jaXh4TkR0a21XRnNpaEJjbnlwdC1DUUdNVjRIM0hycjNyR1pVSnhuS1YybWRNejl2bDdHeC1TQnZrYzdSbGpadEZpazUwSHFBZ0NBeWk0MDRYQdIBX0FVX3lxTE42cXZFUUZLVTIyNElFUFdKbEZWWkdqLVQ5TDVyWklHLXdkemltSWtzbHg1MC1HREFUOTdCNXF2RzZUcG85cW9qWlBEeDlMSnFHWjBvSllwUHA1Qkp4cnlJ?oc=5",
         "publisher": "經濟日報",
         "time": 1796630400000
-      },
-      {
-        "title": "臺灣50指數換股台塑重返榮耀納入0050、006208兩檔ETF成份股- 證券 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oYUFSTFJjeVNvSFJScHdxb244bkJ5UlN6bWZDczlDVXIwZjhyd3FvaURGNElQRi1vVVA0Wll4YmoxRnZtTkFJaHlhdHdza2h6Y1M4eDB2REhsc0p1Z3dv?oc=5",
-        "publisher": "工商時報",
-        "time": 1796371200000
       }
     ],
     "3711": [
+      {
+        "title": "日月光投控:代子公司日月光半導體製造(股)公司(以下簡稱日月光公司)公告第十四年經董事會決議捐贈新臺幣壹億元予財團法人日月光環保永續基金會執行環保相關公益活動 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FalE5QnF6eGRuTlhoX0dEWGJ0Q3g3TlFxZWlfbmhNdGFuZUNwbmhEU1hKTnZyc3Q2RTdWQkRPTGtXS1g3TjRDOEVqUXJpX3M?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1797572982000
+      },
       {
         "title": "台積電ADR下跌約1.8% 聯電與日月光重挫 台指期夜盤下跌196點 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pUHN3NGlhaEYzREJ6TWh2amd2eXlKdXoxUDF5RGROd2lfamp0TzRZMGU3cTJGcFhwU1NST3VkdGhuc2M3cnlrYm1vdkF6cEhENE45MXRtN2wzQzBt0gFiQVVfeXFMTU5zYTFOV2dZN1h3R0VIQ3NJQzZ1RlF6MEk4NWU4Q2VCWUY5bnNfOVRLMjBfc2xJbll3dlpHNHd4UGZiM3hKMUl6Qld0aW5tXzlBNmVtUkRmejc1U1JvWDhsdmc?oc=5",
@@ -93,12 +99,6 @@
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zcFhhc1JFekxfZUJJUk4tX3p6WFItZlFxbUliQzRhZnd6bGdxcURKaHNmQlpHOUZGLVdzUnNSYU9JaE9FM0tYWi1uYjJHS3c?oc=5",
         "publisher": "鉅亨網",
         "time": 1796820761000
-      },
-      {
-        "title": "營收速報 - 日月光投控(3711)11月營收950.30億元年增率高達61.56％ - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Lcm1TNHFNWHl0T3l5bk5vYVQyWThzTGp5ZUk3YzlBR0M3QjBTdkhPV3ZpU0dWNDFZWWQ0VjUwQ0Z0RnQtQkh3YVlfdVhUTEE?oc=5",
-        "publisher": "鉅亨網",
-        "time": 1796803200000
       }
     ],
     "3293": [
@@ -106,19 +106,13 @@
         "title": "鈊象11月 EPS 5.28元 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OUTlrOERBSzlsamxMTGhZdzdNcEdkdTN1LU1YaGxSZ2ltVGVyWVRfd000TlFKbWRfNFpEU1hJaTYtdWd0WXB3bkdRXy13ajIyUFVJYjFod3I2ZlnSAWBBVV95cUxPdlpkM09NMDVlYXJqQzF5OHhUZWNfUzRaWGJ5Njd5ZFlIVmhYa21kTDlTWGpFQU0tbVlTM0VwQnBDdEtJRFU2dllOMHNzWmdPcGphNjVjZmQwX1d6dlRJYVA?oc=5",
         "publisher": "經濟日報",
-        "time": 1796747446000
+        "time": 1796803200000
       },
       {
         "title": "鈊象:公告本公司115年11月自結損益 - 鉅亨網",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16aFo4MExGcHVNNy1qVVlROFo5cDVVNmRydFRoc29BcXN2MTEwYWd5d1ktWWF1SS1OQmtQVkZoZlJPdWtJYVBZdlQ2aFZYMU0?oc=5",
         "publisher": "鉅亨網",
         "time": 1796716800000
-      },
-      {
-        "title": "鈊象11月營收22.46億元年增20.43% 1—11月達238.98億元 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PMU56OXZMVW9Xd0p0SXA2N3BqNkxNWHJBVVdmWF9SUkN5TWxHMHlxcUFvZnl4SlEteFlJUWtfeVJBckJmN1lybFkycjkzNjg?oc=5",
-        "publisher": "鉅亨網",
-        "time": 1796457600000
       },
       {
         "title": "鈊象 選逾三個月 - 經濟日報",
@@ -265,19 +259,25 @@
         "time": 1797321600000
       },
       {
-        "title": "台股 ETF 受益人創高 00919奪人氣王 12月15日最後買進日 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52bE9RNGRNUVlMcE4yRkgtZEwzTVlNRGVudTRxdTRKblJsdEk2Z2xRVU9pcUt1S01ycjdIcXFfSnBaa2c3R0F2c3JpalFzR3lmWGU1VzdSUVhiZ9IBX0FVX3lxTE10SG1hM3owM0sxeDlQaWxLYjN3cGRGVTBrZkx6UGI0NDVRbVhsOUVjRnlPc0gteWFlRTVFYW1sMEdvUEFONTFqeWNjV3VMcXFadGhYS1gtUVA4MFp3OWZv?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797235200000
-      },
-      {
         "title": "台股ETF除息壓軸秀！00918、00919、00981A殖利率、最後買進日、入帳日行事曆全攻略- 理財 - 工商時報",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42anZXRlpTMW5naGlXWmhiUVc1LTlsR0VoaUF2Ti1ZaTBYSXdHSDFHV01Gdno4ZU4zdmZuVFlEbXZmUDZZYnU5VHBPRW9PREVoSmlWYXB3LUVPTmFwRno0?oc=5",
         "publisher": "工商時報",
         "time": 1797218040000
+      },
+      {
+        "title": "00919、00918、00929等26檔台股ETF除息年度末班車 高殖利率怎麼來的？ - 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NTREaVg2THB6YmF1NWxVSHBuVlNPREMyd3hVMnpxNlVEZGpNb05RSlZra0V4NWowRmdRd3czOGg3b3N4dXV6S1pvaHZRYXZLaFNHLXFSZmVPNm9WS3dF?oc=5",
+        "publisher": "工商時報",
+        "time": 1797188400000
       }
     ],
     "2330": [
+      {
+        "title": "輝達風波未歇！台積電獲利成長強勁 美媒點名AI股投資首選 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04X2N3VEFUdGNrUml1MllWVFpCaVZpUlNWYkNOcWh2bGVORWJ2bWNVY2lZa1p5b1VqUXlrRXBFeE1yQW5rRUcwOENvVEhMVkE0c1IyQnVpVHFGSzdzQ3RZ0gFkQVVfeXFMTllNNVkxTTZZT2JuY0tVR1NpN1dRcjZCNkRXbnFTLXpzdk5HMXRzajF2ZnEzdmZXbm5aM3RId3NJTHY1bGlpUUItNk13LVVEM2lSaXRJc0RRQTI3UWU0NkdJZ184dg?oc=5",
+        "publisher": "自由財經",
+        "time": 1797697812000
+      },
       {
         "title": "看好台積電還會漲！外媒精算「2030年驚人股價」 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95N2Vsekxmb2o5TDVxUW93SlRCNVc5RFhVWVZhdjZhUW1SUHhmeHpEdzZxaDZmQzNHRHlDMDhzQTZzTmJLR2hyYmQ2VlZ6SVJ1Q0VTVjNMcmtnbXhvVEkw0gFkQVVfeXFMTnpRdW5wQkJWWWFobXRhVW9hR2FrbURqUzVKTXVOQjI4UHc5eU9aUVV1LTdiX0lxUlRUY3M0Y0NiSzdfbUJ6emdrQ3BWYm1qVTc3LU1fb09KQkZUWTVhd2JCclRUWA?oc=5",
@@ -319,12 +319,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1dVhpeHJOWWYwZW9aS1JybFlqQS1leHc4aERHYUlMTHNzTFF4dk9keTdYZHNkbFdkUUNzSWhzVi13eVpQRzhJdFFZNXp1VHBYb21ZWlFJRHp0dVNfZE1j0gFkQVVfeXFMUGVPNEN1Q3Fkby1XbkVVZllsMlJtVlMtYkRIUEkwWTBqVkhnRVR0ejBxa1dUdF9ScUY1R1E1V1Zibk5DaFZ0cHlEbkR6SXJtRXdhbk94amxRV0x4emFCclZHWnE3Qg?oc=5",
         "publisher": "自由財經",
         "time": 1796544000000
-      },
-      {
-        "title": "輝達事件連累 全球投資人加速拋售台積電 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hVWp4bzg5a1dhU05mbnp0Y2E1c1VNbm15V2dFdUQzZG84SDNQM096VU1xbjJXcW4wRGFZUFVkREtQMWF1TWlYN0FuQ1R5a2l3MjNOZndpYnRRZDlWRGJV0gFkQVVfeXFMTlU4Z3B5S0hrcXZNcUhNYjBOUGRacnZEQ2NnTF8tVTVBWW5YcTcxQ1pZRGZwV1lrLUhKNnZfbVpxWmRXMEx5bTd1bzFWZzc1d0lCX2FTbER6Y29xaTRVYUg4VmU3Zg?oc=5",
-        "publisher": "自由財經",
-        "time": 1796371200000
       }
     ]
   },

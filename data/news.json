@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:27:25.046403+00:00",
+  "generatedAt": "2026-12-20T05:30:25.661635+00:00",
   "stocks": {
     "0050": [
       {
@@ -53,6 +53,12 @@
     ],
     "3711": [
       {
+        "title": "日月光投控:代子公司矽品精密工業(股)公司公告其董事會決議取得土地使用權資產 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KQWZSV04ta3Q1WE9hSFpSbHBxd3E5azVzaW5jV3VZR1dYaDctNnJKUWZlVXo2bVV5MGlidE9hY09oVTJabWdKYzcyc3VPenc?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1797580706000
+      },
+      {
         "title": "日月光投控:代子公司日月光半導體製造(股)公司(以下簡稱日月光公司)公告第十四年經董事會決議捐贈新臺幣壹億元予財團法人日月光環保永續基金會執行環保相關公益活動 - 鉅亨網",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FalE5QnF6eGRuTlhoX0dEWGJ0Q3g3TlFxZWlfbmhNdGFuZUNwbmhEU1hKTnZyc3Q2RTdWQkRPTGtXS1g3TjRDOEVqUXJpX3M?oc=5",
         "publisher": "鉅亨網",
@@ -93,12 +99,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yeVZCQWdUTzZjZmducGFoZXk5RkVxRTVqZjJaWmtNVVZoeHhGd1dPNmo1TVlQc3VZVTY1YTRLVDItRThrQ0VQczY3SEF5dmxRTWlra0dLWHJfUHFHTmtz0gFkQVVfeXFMTVFsYVJOalBZakdkdFRTT2lMZGRGWUpSUVNOWFNOdUpMZ0F4S1NvN1pJRkRqa3BBODFPSzlJMDZublBnNkdqMVVncVdJTzRZZEZHN29aempOM2h1Y29PNzBaVlFGNg?oc=5",
         "publisher": "自由財經",
         "time": 1796889600000
-      },
-      {
-        "title": "日月光11月營收月增7.2% 連五月創高 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42N09GME1UUm5DZVg4dV9ESXJpc0xydkdJWDNlN2VOSDZqZGZ2LTVUXzNGOVE2WkU2WXE4c3czLTFuRDQ0dTMyUGZEbEwtdE9EeTU3VVFoaWJZbVXSAWBBVV95cUxNeEtockI0VEwxUm94ZWpPT2E5NENYR2ZlRE41ekktUm1hZWZ2VEdIUmdjNzlBSU8zMFBGMzJoeWkwUWNXUEtidExtNWk0b1FFVWNlTC1zaGJyM1pLams0ZUw?oc=5",
-        "publisher": "經濟日報",
-        "time": 1796889600000
       }
     ],
     "3293": [
@@ -127,6 +127,12 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFRGR6Y2NRanJjWDcyX21yMkpJSnVOWlZCdE5UVFI2bTc1QnQ4QlVuWUtmUzN1Q3R0cnhTZGhoRy1TaEVZQ3JBM3Q3R3EyQVBjb0xyQ0loVzQ2dw?oc=5",
         "publisher": "經濟日報",
         "time": 1797591231000
+      },
+      {
+        "title": "中鋼利多 財政部對陸韓電磁鋼品課反傾銷稅定案 最高59.35%、為期五年 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbnZoUXM1aTJTcnQ5ZHlOMXpTWXNhLVdCWFJOeGlmYzNvNU5rTDRMcFlvUngwQXVrSldfRFlpLXg0M0k4cnZsWFo0ZHRwTk5CajJITjgtVGVRQdIBX0FVX3lxTFBZb0xEdmNlV1lHejRTS1hYTHZzQjItcmxmaDl2czFqbjdOeDBfcWhiUU1xaGhrUDdjajc3Y0RrZW1FaEFGUTJZYy1nSkF3dVVkam53d29mOTRHRXFGUEVF?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797325232000
       },
       {
         "title": "中鋼衝精緻鋼品，目標2031年營收占比達20.9% - MoneyDJ",
@@ -163,12 +169,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Zm9xeHd3dXQzMFV0Q2o5MmtFX3NfSlBVd2tzTTU4OE94dG94Z2taaGIyQ0lmVVFoaV9WZFl5MTJrUHdoLXBQYjFaem5iTjZIaU5vMks1SmVLUdIBX0FVX3lxTFBHOGJZYUU0V2l0a2ltcThUSFhMTDhvU0l5VEpJY2hIZjdBbHF4SXctVExDR2pBR1QyUWlLczZON3JkMjcyM2xoazc0bzJmWDVka2dYZmQtVWgycXdDMnY0?oc=5",
         "publisher": "經濟日報",
         "time": 1797062764000
-      },
-      {
-        "title": "中鋼55歲生日雙喜臨門 24對新人結婚、今年轉盈關鍵 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0c3FDZ2YyOHo1SkJyVnQzcm05WndnRGNnTkUtaHlrSHZJai1CaTRaeHZxWWdWYmJGeWptaWU0cEZvcXRKOWlxU1EtQXA4VXR2eDFQNmpHS1c0ZHF2U0I40gFkQVVfeXFMTmhDRFNocWQwX1llQ2lxZ1RwMnlyaVQ0MXhuYjBHQjVKQzNJSnc4UFBidGRlVDFpVlZjVHB0YnV0cWNFdkpFN3k0WlI4c1RFSkZqUm4yQ3pIUG1HXy1pYl9IZmNlSw?oc=5",
-        "publisher": "自由財經",
-        "time": 1797052148000
       }
     ],
     "00878": [
@@ -273,6 +273,12 @@
     ],
     "2330": [
       {
+        "title": "台積電德州設廠 股票該進場還是等等？外媒直言「最大隱憂」全說了 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyR0tPdENIMk1nZTFuTm9DYnN0b3ZwWTdXTmUtcnc0MUJBRlVQeUl1NnFmbUp5Nm9sRHdad294S1NtWEhrLTZRbTJVaVpzLVA3WXF3RE5udVUzZHVQdGpr0gFkQVVfeXFMTk5BSUdEMnJZTHFMdE8zaGZmNTdHU3EwUWxzbExKZVI3bWtWTlhwY3VxSUZuZDk0MlZ3aUJVS2ZZRWR1NVc0ZDBrVWVrTjEzWjc5b05fSEdjajZaTk5hWURLeEpTaQ?oc=5",
+        "publisher": "自由財經",
+        "time": 1797743728000
+      },
+      {
         "title": "輝達風波未歇！台積電獲利成長強勁 美媒點名AI股投資首選 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04X2N3VEFUdGNrUml1MllWVFpCaVZpUlNWYkNOcWh2bGVORWJ2bWNVY2lZa1p5b1VqUXlrRXBFeE1yQW5rRUcwOENvVEhMVkE0c1IyQnVpVHFGSzdzQ3RZ0gFkQVVfeXFMTllNNVkxTTZZT2JuY0tVR1NpN1dRcjZCNkRXbnFTLXpzdk5HMXRzajF2ZnEzdmZXbm5aM3RId3NJTHY1bGlpUUItNk13LVVEM2lSaXRJc0RRQTI3UWU0NkdJZ184dg?oc=5",
         "publisher": "自由財經",
@@ -313,12 +319,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uQlNLSTBCUUJRY2pvck5CNWJtLUY0aVg0eXFsN2hJTlJkeVdHVkoxdWZiZm45YmR0cGNEVHFia1lzTlhjNk4wNk5BeDhybXBXc01IWWYzbDRrQzNGcVlF0gFkQVVfeXFMUEhyOFh6QlhoZFdPdlZVU2JxS0h6RGlEN0JvOWNIWUFuUnRleGxVMmJlX2NWck1lc093UlRUR3dQZHRmYXFXcUYwRlFhSTZ4T1lIQWxtejdCVDZZSS12Z0gwRW5tQw?oc=5",
         "publisher": "自由財經",
         "time": 1797226729000
-      },
-      {
-        "title": "沒有輝達、台積電！外媒欽點最適合送金孫的7檔股票 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1dVhpeHJOWWYwZW9aS1JybFlqQS1leHc4aERHYUlMTHNzTFF4dk9keTdYZHNkbFdkUUNzSWhzVi13eVpQRzhJdFFZNXp1VHBYb21ZWlFJRHp0dVNfZE1j0gFkQVVfeXFMUGVPNEN1Q3Fkby1XbkVVZllsMlJtVlMtYkRIUEkwWTBqVkhnRVR0ejBxa1dUdF9ScUY1R1E1V1Zibk5DaFZ0cHlEbkR6SXJtRXdhbk94amxRV0x4emFCclZHWnE3Qg?oc=5",
-        "publisher": "自由財經",
-        "time": 1796544000000
       }
     ]
   },

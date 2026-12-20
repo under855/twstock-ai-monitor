@@ -14,8 +14,8 @@
       "98": 0.0,
       "diesel": 0.0
     },
-    "comparisonDate": "2026-12-07",
-    "effectiveFrom": "2026-12-14",
+    "comparisonDate": "2026-12-14",
+    "effectiveFrom": "2026-12-21",
     "history": [
       {
         "effectiveFrom": "2026-11-09",
@@ -64,6 +64,15 @@
       },
       {
         "effectiveFrom": "2026-12-14",
+        "prices": {
+          "92": 31.2,
+          "95": 32.7,
+          "98": 34.7,
+          "diesel": 29.9
+        }
+      },
+      {
+        "effectiveFrom": "2026-12-21",
         "prices": {
           "92": 31.2,
           "95": 32.7,

@@ -97,33 +97,73 @@ header.top{margin-inline:-20px;padding-inline:20px;background:rgba(8,20,38,.94);
 .app button:focus-visible,.app a:focus-visible{outline:2px solid #8ccbf4;outline-offset:3px}
 @media(max-width:720px){.app{padding-inline:12px}.app header.top{margin-inline:-12px;padding-inline:12px}.app .market{grid-template-columns:minmax(0,1fr);gap:10px}.app .taiexCard{grid-row:auto;padding:15px 14px}.app .taiexCard #taiex{font-size:clamp(32px,10vw,46px)}.app .dataQualityCard{min-height:0}.app .stockFxSplitV095>.stockFxRightV095{order:0}.app .stockFxLeftV095 .row{grid-template-columns:minmax(71px,1fr) minmax(64px,.8fr) minmax(42px,52px) 18px!important;gap:5px 7px!important}.app .watch .row{padding:9px}.app .watch .price{font-size:17px}.app .watch .scoreNum{font-size:19px}.app .watch .name{font-size:14px}}
 </style>
+<style id="muse-terminal-grid-v2">
+/* Terminal grid: market overview, instruments, context. Data rendering stays in existing scripts. */
+.app.terminalDesk{max-width:1340px}
+.terminalDesk .deskHeader{position:relative;margin:0 0 17px;padding:16px 19px 12px;border:1px solid #284663;border-radius:15px;background:linear-gradient(145deg,#122b46,#0e2137)}
+.terminalDesk .deskHeader>.head{gap:16px}
+.terminalDesk .deskHeader .brand{border-left:3px solid #6cb4e4;padding-left:13px;margin-right:auto}
+.terminalDesk .deskHeader .brand small{font-size:11px}
+.terminalDesk .deskHeader .search{margin-top:12px}
+.deskSection{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin:0 0 8px}
+.deskSection h2{margin:0;font-size:16px;color:#ebf3fb;letter-spacing:.035em}
+.deskSection>span{color:#a9bfd5;font-size:12px}
+.app.terminalDesk .market.deskKpis{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin:0 0 10px}
+.app.terminalDesk .deskKpis .marketCard{grid-row:auto;grid-column:auto;justify-content:flex-start;min-height:141px;padding:14px 17px}
+.app.terminalDesk .deskKpis .marketCard>.l{font-size:13px;font-weight:750;letter-spacing:.03em}
+.app.terminalDesk .deskKpis .taiexCard #taiex,.app.terminalDesk .deskKpis #taiexTurnover{margin-top:9px;text-align:left;font-family:var(--mono);font-size:clamp(26px,3.25vw,42px);line-height:1.2;letter-spacing:-.045em;overflow-wrap:anywhere}
+.app.terminalDesk .deskKpis .taiexChangeLine{margin-top:6px;gap:5px 10px}
+.app.terminalDesk .deskKpis .deskTurnover{display:flex;flex-direction:column}
+.app.terminalDesk .deskKpis .deskTurnover small{display:block;color:#a8bfd3;margin-top:8px;font-size:11px;line-height:1.4}
+.app.terminalDesk .deskKpis #qualityState{margin-top:14px}
+.deskSectorBand{padding:9px 13px 11px;margin-bottom:17px;border:1px solid #284663;border-radius:12px;background:#0a1e33}
+.deskSectorBand .taiexSectorHead{margin-top:0}.deskSectorBand .taiexSectorTape{margin-bottom:0}
+.terminalDesk .deskWatchTitle{font-size:17px;letter-spacing:.03em;margin:0 0 8px}
+.deskWatchTitle small{font-size:11px;font-weight:550;color:#a8bfd3;margin-left:10px}
+.terminalDesk .stockFxSplitV095{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:14px;align-items:start;margin:0 0 16px}
+.terminalDesk .stockFxSplitV095 .stockFxRightV095{order:0;position:static}
+.terminalDesk .stockFxSplitV095 .stockFxRightV095 #botCashFxV096{margin:0}
+.terminalDesk .deskBottom{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px}
+.terminalDesk .deskBottom>#goldOilBoard{margin:0}
+.terminalDesk .deskBottom>.dividendTickerCard{align-self:start}
+.terminalDesk .marketSourceStrip{margin-top:12px}
+@media(max-width:900px){.terminalDesk .stockFxSplitV095{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.terminalDesk .deskHeader{margin-inline:0;padding:11px 12px 9px}.deskSection{margin-bottom:7px}.deskSection>span{display:none}.app.terminalDesk .market.deskKpis{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.app.terminalDesk .deskKpis .marketCard{min-height:0;padding:11px 12px}.app.terminalDesk .deskKpis .taiexCard{grid-column:1/-1}.app.terminalDesk .deskKpis .taiexCard #taiex{font-size:clamp(34px,10vw,48px)}.app.terminalDesk .deskKpis #taiexTurnover{font-size:clamp(22px,6vw,32px)}.app.terminalDesk .deskKpis #qualityState{font-size:14px;margin-top:7px}.terminalDesk .deskBottom{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:360px){.app.terminalDesk .market.deskKpis{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
-<div class="app">
-  <header class="top">
-    <div class="head"><div class="brand"><h1>台股 AI 監控台</h1><small>墨藍看盤版｜v0.9.8.17｜6 秒週期、第二通道晚 4 秒・休市停止盤中請求・外匯獨立更新</small></div><div id="liveBadge" class="liveBadge">資料初始化</div></div>
+<div class="app terminalDesk">
+  <header class="top deskHeader">
+    <div class="head"><div class="brand"><h1>台股 AI 監控台</h1><small>墨藍看盤・三卡總覽｜v0.9.8.17｜6 秒週期、第二通道晚 4 秒・休市停止盤中請求・外匯獨立更新</small></div><div id="liveBadge" class="liveBadge">資料初始化</div></div>
     <div class="search"><input id="code" inputmode="text" autocomplete="off" placeholder="搜尋代號或名稱，例如 2610、華航"><button id="searchBtn" class="primary">搜尋</button></div>
     <div id="searchResults" class="searchResults"></div>
     <div class="toolbar"><span class="pill" id="clock">—</span><span class="pill">評分 100 分制</span><span class="pill" id="universePill">台股名冊：載入中…</span><span class="pill">行情：TWSE／TPEx</span><span class="pill" id="refreshPill">台股雙通道 6／10 秒交錯檢查</span></div>
       <div id="errorBanner" class="errorBanner"></div>
   </header>
 
-  <section class="market">
-    <div class="marketCard taiexCard"><div class="l">台灣加權指數 TAIEX</div><div id="taiex" class="v">—</div><div class="taiexChangeLine"><span id="taiexChg" class="s muted">讀取中</span><span id="taiexPercent" class="s muted"></span></div><div class="taiexIndependentCheck"><span>備援獨立查價</span><a href="https://invest.cnyes.com/index/tws/tse01" target="_blank" rel="noopener noreferrer">鉅亨加權指數 ↗</a><small>手動核對，不混入本頁即時報價</small></div><div class="taiexSectorHead"><span>各類股漲跌</span><span id="taiexSectorDate">等待證交所盤後資料</span></div><div id="taiexSectorTape" class="taiexSectorTape" aria-label="各類股漲跌滾動資訊"><div id="taiexSectorTrack" class="taiexSectorTrack">資料載入中…</div></div><div class="taiexTurnoverRow"><span>成交金額</span><strong id="taiexTurnover">—</strong></div></div>
+  <div class="deskSection"><h2>市場總覽</h2><span>加權指數・成交金額・資料狀態</span></div>
+  <section class="market deskKpis" aria-label="市場總覽">
+    <div class="marketCard taiexCard"><div class="l">台灣加權指數 TAIEX</div><div id="taiex" class="v">—</div><div class="taiexChangeLine"><span id="taiexChg" class="s muted">讀取中</span><span id="taiexPercent" class="s muted"></span></div><div class="taiexIndependentCheck"><span>備援獨立查價</span><a href="https://invest.cnyes.com/index/tws/tse01" target="_blank" rel="noopener noreferrer">鉅亨加權指數 ↗</a><small>手動核對，不混入本頁即時報價</small></div></div>
+    <div class="marketCard deskTurnover"><div class="l">成交金額</div><strong id="taiexTurnover">—</strong><small>以資料來源公布的金額為準，未取得就留空。</small></div>
     <div class="marketCard dataQualityCard" aria-label="行情資料狀態"><div class="l">行情時效・資料來源</div><div id="qualityState" class="v flat">等待行情確認</div><div id="qualityDetails">來源或時間尚未確認時，不以舊價當成即時行情。</div></div>
-    <div class="marketCard dividendTickerCard" id="dividendTickerCard"><div class="dividendTickerHead"><strong>追蹤股利快訊</strong><span id="dividendTickerUpdated">公告資料</span></div><div class="dividendTickerWindow" id="dividendTickerWindow" aria-live="off"><div class="dividendTickerTrack" id="dividendTickerTrack"><div class="dividendTickerItem"><span class="dividendTickerStatus">正在整理追蹤標的的股利消息…</span></div></div></div><div class="dividendTickerFooter" id="dividendTickerFooter">只顯示追蹤股票與 ETF 的近期正式資料</div></div>
     <div class="marketCard marketChartCard"><div class="l">外匯匯率｜銀行現金與即期牌告</div><div id="fxBoard" class="fxBoard"><div class="muted small">匯率載入中…</div></div><div id="fxNote" class="fxNote">幣別與報價均以臺灣銀行牌告為準；不同於市場中間價</div><canvas id="taiexChart" class="marketChart" width="620" height="90"></canvas><div class="marketChartMeta"><span>09:00</span><span id="taiexChartMsg">—</span><span>13:30</span></div></div>
   </section>
 
+  <section class="deskSectorBand" aria-label="各類股漲跌"><div class="taiexSectorHead"><span>各類股漲跌</span><span id="taiexSectorDate">等待證交所盤後資料</span></div><div id="taiexSectorTape" class="taiexSectorTape" aria-label="各類股漲跌滾動資訊"><div id="taiexSectorTrack" class="taiexSectorTrack">資料載入中…</div></div></section>
   <section id="fxStrip" class="fxStrip"><div class="fxStripTitle"><span>臺灣銀行官方牌告｜現金與即期匯率</span><span id="fxStamp">載入中…</span></div><div id="fxBoardStrip" style="display:contents"></div></section>
   <section id="botCashFxV096" class="botCashFx"><div class="botCashFxHead"><div class="botCashFxTitle">臺灣銀行｜官方外幣牌告</div><div class="botCashFxTime">正在取得臺銀牌告…</div></div><div class="botCashFxGrid"><div class="botCashFxCell botCashFxHdr">幣別</div><div class="botCashFxCell botCashFxHdr botCashFxNum">現金買進</div><div class="botCashFxCell botCashFxHdr botCashFxNum">現金賣出</div><div class="botCashFxCell botCashFxHdr botCashFxNum">即期買進</div><div class="botCashFxCell botCashFxHdr botCashFxNum">即期賣出</div><div class="botCashFxCell botCashFxCode">USD <span class="botCashFxChinese">美元</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">JPY <span class="botCashFxChinese">日圓</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">EUR <span class="botCashFxChinese">歐元</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">GBP <span class="botCashFxChinese">英鎊</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">SGD <span class="botCashFxChinese">新加坡幣</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">CNY <span class="botCashFxChinese">人民幣</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div></div><div class="botCashFxNote">銀行立場：購買外幣現鈔請看「現金賣出」，購買外幣並存入外幣帳戶請看「即期賣出」。<a href="https://rate.bot.com.tw/xrt?Lang=zh-TW" target="_blank" rel="noopener noreferrer"> 臺灣銀行官方牌告</a></div></section>
 
+  <div class="sectionTitle deskWatchTitle">我的監控牆 <small>點個股看成交資訊與圖表</small></div>
+  <main id="watch" class="watch"></main>
+  <div class="deskSection"><h2>其他市場與股利</h2></div>
+  <section class="deskBottom" aria-label="黃金、油價及股利快訊">
   <section id="goldOilBoard" class="botCashFx" aria-label="黃金與國內油價" style="display:grid;gap:11px">
     <div><div class="botCashFxTitle">黃金行情｜臺灣銀行黃金存摺</div><div id="goldPriceBody" class="botCashFxNum" style="text-align:left;font-size:17px;font-weight:850;margin-top:6px">—</div><div id="goldPriceTime" class="botCashFxNote">等待官方黃金牌價資料</div><a href="https://rate.bot.com.tw/gold?Lang=zh-TW" target="_blank" rel="noopener noreferrer" class="botCashFxNote">臺灣銀行官方黃金牌價</a></div>
     <div style="border-top:1px solid #233c59;padding-top:9px"><div class="botCashFxTitle">本週油價｜台灣中油正式公告</div><div class="oilWeeklyGrid"><div><div id="oilPriceBody" class="botCashFxNum" style="text-align:left;font-size:16px;font-weight:850;margin-top:6px">—</div><div id="oilPriceTime" class="botCashFxNote">未公告新版前沿用最近已公告油價</div><a href="https://vipmbr.cpc.com.tw/mbwebs/showlistprice.aspx" target="_blank" rel="noopener noreferrer" class="botCashFxNote">台灣中油官方油價</a></div><div class="oilWeeklyChange" aria-label="本週油價與前週比較"><div class="oilWeeklyChangeTitle">本週每公升調整</div><div id="oilGasDelta" class="oilWeeklyDelta pending">等待汽油正式比較資料</div><div id="oilDieselDelta" class="oilWeeklyDelta pending">等待柴油正式比較資料</div></div></div></div>
   </section>
-  <div class="sectionTitle">我的監控牆</div>
-  <main id="watch" class="watch"></main>
+    <div class="marketCard dividendTickerCard" id="dividendTickerCard"><div class="dividendTickerHead"><strong>追蹤股利快訊</strong><span id="dividendTickerUpdated">公告資料</span></div><div class="dividendTickerWindow" id="dividendTickerWindow" aria-live="off"><div class="dividendTickerTrack" id="dividendTickerTrack"><div class="dividendTickerItem"><span class="dividendTickerStatus">正在整理追蹤標的的股利消息…</span></div></div></div><div class="dividendTickerFooter" id="dividendTickerFooter">只顯示追蹤股票與 ETF 的近期正式資料</div></div>
+  </section>
   <footer class="marketSourceStrip" aria-label="行情來源說明">
     <strong>資料來源與時效</strong>
     <ul>

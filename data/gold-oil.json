@@ -1,8 +1,8 @@
 {
   "gold": {
-    "bankBuy": 3861,
-    "bankSell": 3909,
-    "quoteAt": "2026-12-18T19:46+08:00",
+    "bankBuy": 3862,
+    "bankSell": 3906,
+    "quoteAt": "2026-12-21T14:59+08:00",
     "source": "BOT gold passbook",
     "sourceUrl": "https://rate.bot.com.tw/gold?Lang=zh-TW",
     "unit": "TWD/g"

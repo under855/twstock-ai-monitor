@@ -325,6 +325,10 @@ body{min-height:100vh;min-height:100svh;overflow-x:hidden;-webkit-overflow-scrol
 .mu-app .mu-pill .liveBadge{background:none;border:0;padding:0;white-space:normal}
 .mu-app #qualityState{font:inherit;color:inherit}
 @media(max-width:640px){.mu-app .mu-main td{overflow-wrap:anywhere}.mu-app .mu-mini .mu-m-value .mu-v{font-size:19px}.mu-app .mu-pill{white-space:normal}}
+.mu-app .mu-state-legend.toolbar{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:0}
+.mu-app .mu-state-legend .ptBtn{font-size:12.5px;padding:5px 10px}
+.mu-app a{color:var(--accent)}
+@media(max-width:640px){.mu-app .mu-state-legend.toolbar{justify-content:flex-start}}
 </style>
 </head>
 <body class="muse-active">
@@ -340,10 +344,10 @@ body{min-height:100vh;min-height:100svh;overflow-x:hidden;-webkit-overflow-scrol
         <h1>台股看盤<span class="mu-sep">｜</span>台股 AI 監控台</h1>
         <div class="mu-subtitle">墨藍金融終端・低眩光夜間主題</div>
       </div>
-      <div class="mu-market-meta" aria-label="市場狀態與資料時間"><span class="mu-pill"><span class="mu-status-dot" aria-hidden="true"></span>市場狀態 <b id="liveBadge">資料初始化</b></span><span class="mu-pill">資料時間 <span class="mu-num" id="museIndexTime">—</span></span><span class="mu-pill">資料狀態 <b id="museIndexQuality">待確認</b></span></div>
+      <div class="mu-market-meta" aria-label="市場狀態與資料時間"><span class="mu-pill"><span class="mu-status-dot" aria-hidden="true"></span>市場狀態 <b id="museMarketState">等待資料</b><span hidden id="liveBadge">資料初始化</span></span><span class="mu-pill">資料時間 <span class="mu-num" id="museIndexTime">—</span></span><span class="mu-pill">資料狀態 <b id="museIndexQuality">待確認</b></span></div>
     </header>
 
-    <section class="mu-state-switch" aria-label="資料狀態與來源"><span class="mu-label">行情來源</span><span class="mu-switch-group"><a href="https://www.twse.com.tw/zh/trading/historical/mi-index.html" target="_blank" rel="noopener noreferrer">證交所</a><a href="https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes" target="_blank" rel="noopener noreferrer">櫃買中心</a></span><span class="mu-state-legend"><span class="mu-legend-chip" id="universePill">台股名冊：載入中…</span><span class="mu-legend-chip" id="refreshPill">台股 6／10 秒交錯檢查</span><span class="mu-legend-chip" id="clock">—</span></span></section>
+    <section class="mu-state-switch" aria-label="資料狀態與來源"><span class="mu-label">行情來源</span><span class="mu-switch-group"><a href="https://www.twse.com.tw/zh/trading/historical/mi-index.html" target="_blank" rel="noopener noreferrer">證交所</a><a href="https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes" target="_blank" rel="noopener noreferrer">櫃買中心</a></span><span class="mu-state-legend toolbar"><span class="mu-legend-chip" id="universePill">台股名冊：載入中…</span><span class="mu-legend-chip" id="refreshPill">台股 6／10 秒交錯檢查</span><span class="mu-legend-chip" id="clock">—</span></span></section>
 
     <div id="errorBanner" class="errorBanner"></div>
   <!-- 頂部指數 -->
@@ -406,7 +410,7 @@ body{min-height:100vh;min-height:100svh;overflow-x:hidden;-webkit-overflow-scrol
         <section class="mu-panel" aria-label="加權指數日內走勢">
           <div class="mu-panel-head">
             <h2>加權指數・日內走勢</h2>
-            <span class="mu-hint">證交所分時資料</span>
+            <span class="mu-hint" id="museChartAsOf">證交所分時資料</span>
           </div>
           <div class="mu-chart-wrap"><canvas id="taiexChart" class="marketChart" width="620" height="90" aria-label="加權指數分時走勢"></canvas><div class="marketChartMeta"><span>09:00</span><span id="taiexChartMsg">—</span><span>13:30</span></div></div>
           <div class="mu-ohlc" aria-label="加權指數及成交資訊"><div><span>最高</span><b id="taiexHigh">—</b></div><div><span>最低</span><b id="taiexLow">—</b></div><div><span>昨收</span><b id="musePrev">—</b></div><div><span>成交額</span><b id="museAmount">—</b></div></div>
@@ -796,6 +800,9 @@ if('serviceWorker'in navigator&&IS_WEB)navigator.serviceWorker.register('./sw.js
   const sync=()=>{
     const status=val('qualityState'),detail=val('qualityDetails'),change=val('taiexChg');
     text(el('museIndexQuality'),status);
+    text(el('museMarketState'),status.includes('官方收盤')&&!status.includes('等待')?'已收盤':status.startsWith('盤中')?'交易中':status.includes('延遲')?'行情延遲':status.startsWith('非盤中')?'非交易時段':'等待資料');
+    const chartMsg=val('taiexChartMsg'),chartDay=chartMsg.match(/\b\d{4}\/\d{2}\/\d{2}\b/)?.[0],indexDay=detail.match(/\b\d{8}\b/)?.[0];
+    text(el('museChartAsOf'),chartDay&&chartDay.replaceAll('/','')!==indexDay?'歷史分時 '+chartDay+'｜非本期指數走勢':chartMsg==='—'?'等待證交所分時資料':chartMsg);
     text(el('museIndexTime'),detail.match(/\d{8}(?:\s*｜更新時間\s*\d{2}:\d{2}:\d{2})?/)?.[0]||change.match(/\b\d{2}:\d{2}:\d{2}\b/)?.[0]||'—');
     const diff=change.split('｜')[0].trim(),pts=val('taiex');
     const ch=localNumber(diff),idx=localNumber(pts);
@@ -815,7 +822,7 @@ if('serviceWorker'in navigator&&IS_WEB)navigator.serviceWorker.register('./sw.js
   let w=false,m=false;
   new MutationObserver(()=>{if(!w){w=true;requestAnimationFrame(()=>{w=false;syncWatch()})}}).observe(watch,{childList:true,subtree:true,characterData:true});
   const obs=new MutationObserver(()=>{if(!m){m=true;requestAnimationFrame(()=>{m=false;sync()})}});
-  for(const id of ['qualityState','qualityDetails','taiex','taiexChg','taiexTurnover','botCashFxV096','goldPriceBody','goldPriceTime','oilPriceBody','oilPriceTime'])obs.observe(el(id),{childList:true,subtree:true,characterData:true});
+  for(const id of ['qualityState','qualityDetails','taiex','taiexChg','taiexTurnover','taiexChartMsg','botCashFxV096','goldPriceBody','goldPriceTime','oilPriceBody','oilPriceTime'])obs.observe(el(id),{childList:true,subtree:true,characterData:true});
   syncWatch();sync();
 })();
 

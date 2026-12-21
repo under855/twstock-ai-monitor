@@ -59,112 +59,434 @@ body{min-height:100vh;min-height:100svh;overflow-x:hidden;-webkit-overflow-scrol
 <style id="fx-immediate-shell">.botCashFx{margin:12px 0;border:1px solid #233c59;border-radius:16px;background:#0c1725;padding:12px;overflow:hidden}.botCashFxHead{display:flex;justify-content:space-between;gap:10px;align-items:end;margin-bottom:9px}.botCashFxTitle{font-size:15px;font-weight:900}.botCashFxTime{font-size:11px;color:#91a8c2;text-align:right}.botCashFxGrid{display:grid;grid-template-columns:1fr repeat(4,minmax(0,1fr));gap:1px;background:#233c59;border:1px solid #233c59;border-radius:10px;overflow:hidden}.botCashFxCell{background:#101f31;padding:8px 7px;font-size:12px}.botCashFxHdr{font-weight:850;color:#a9cbff}.botCashFxCode{font-weight:900;white-space:normal;overflow-wrap:normal}.botCashFxChinese{font-size:10px;font-weight:650;color:#a9c8ea;white-space:nowrap}.botCashFxNum{font-variant-numeric:tabular-nums;text-align:right}.botCashFxNote{font-size:10px;color:#91a8c2;margin-top:8px;line-height:1.45}.fxStrip{display:none!important}@media(max-width:560px){.botCashFxCell{padding:6px 3px;font-size:10px}.botCashFxHdr{font-size:9px}.botCashFxTime{font-size:10px}}</style>
 <style id="dividend-ticker-style">.dividendTickerCard{min-width:0;display:flex;flex-direction:column;justify-content:center;padding:14px 17px}.dividendTickerHead{display:flex;justify-content:space-between;align-items:center;gap:8px}.dividendTickerHead strong{font-size:14px}.dividendTickerHead span,.dividendTickerFooter{font-size:10px;color:var(--muted)}.dividendTickerWindow{overflow:hidden;height:74px;margin:11px 0 8px}.dividendTickerTrack{transform:translateY(0);transition:transform .55s ease;will-change:transform}.dividendTickerItem{height:74px;display:flex;flex-direction:column;justify-content:center;gap:6px}.dividendTickerItem .tickerName{font-size:14px;font-weight:850;color:#edf5ff}.dividendTickerItem .tickerDetail{font-size:12px;color:#b8cce3;line-height:1.3}.dividendTickerItem .tickerSource{font-size:10px;color:var(--muted)}.dividendTickerStatus{font-size:12px;color:var(--muted)}@media(prefers-reduced-motion:reduce){.dividendTickerTrack{transition:none}}@media(max-width:720px){.dividendTickerCard{grid-column:1/-1}}</style>
 <style id="oil-weekly-change-style">.oilWeeklyGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,.72fr);gap:14px;align-items:center;margin-top:6px}.oilWeeklyChange{border:1px solid #2a4764;border-radius:12px;background:#102238;padding:12px;min-width:0}.oilWeeklyChangeTitle{font-size:12px;color:#a8c4e5;font-weight:750;margin-bottom:6px}.oilWeeklyDelta{font-size:clamp(20px,2.2vw,28px);font-weight:950;line-height:1.35;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;padding:4px 0}.oilWeeklyDelta.rise{color:#ff7070}.oilWeeklyDelta.fall{color:#4cdda0}.oilWeeklyDelta.flat{color:#e8f1ff}.oilWeeklyDelta.pending{font-size:13px;color:#a6bbd1;font-weight:600}@media(max-width:620px){.oilWeeklyGrid{grid-template-columns:minmax(0,1fr) minmax(126px,.85fr);gap:8px}.oilWeeklyChange{padding:9px}.oilWeeklyDelta{font-size:clamp(18px,5vw,23px)}.oilWeeklyChangeTitle{font-size:11px}}</style>
-<style id="muse-terminal-visual-20261221">
-/* Muse-inspired presentation only. Quote logic, data providers and cadence are unchanged. */
-:root{--bg:#081426;--panel:#0e243c;--panel2:#122b46;--line:#213d5c;--text:#e3edf7;--muted:#a3b9ce;--accent:#6cb4e4;--up:#ff7777;--down:#50d69a;--warn:#f2c14e;--mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace}
-html body{background:radial-gradient(1100px 520px at 85% -10%,#173655 0,transparent 62%),linear-gradient(180deg,#0b1d33,#081426 420px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft JhengHei","PingFang TC",sans-serif}
-.app{max-width:1280px;padding-inline:20px}
-header.top{margin-inline:-20px;padding-inline:20px;background:rgba(8,20,38,.94);border-bottom:1px solid #213d5c}
-.brand h1{font-size:clamp(22px,3vw,28px);letter-spacing:.04em;color:#f3f8fc}
-.brand small{color:#a3b9ce;line-height:1.4}
-.top .search input{background:#0a1e33;border-color:#294964}
-.top .search input:focus{outline:2px solid #6cb4e4;outline-offset:2px}
-.top .search .primary{background:#285781;border-color:#5688aa}
-.top .toolbar{gap:7px;margin-top:4px}.top .pill{background:#102842;border-color:#294461;color:#b7cfe5}
-.app .market{gap:14px;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);margin:14px 0}
-.app .marketCard,.app #goldOilBoard,.app #botCashFxV096{min-width:0;border:1px solid #264764;border-radius:14px;background:linear-gradient(145deg,#102941,#0b1d32);box-shadow:0 13px 30px #02081245}
-.app .taiexCard{grid-row:span 2;padding:22px 23px}
-.app .taiexCard>.l{font-size:13px;letter-spacing:.06em;font-weight:750}
-.app .taiexCard #taiex{text-align:left;font-family:var(--mono);letter-spacing:-.035em;margin-top:9px;font-size:clamp(34px,5vw,57px)}
-.app .taiexCard .taiexChangeLine{justify-content:flex-start;text-align:left}
-.app .taiexCard #taiexPercent,.app .taiexTurnoverRow strong{font-family:var(--mono)}
-.app .taiexTurnoverRow{background:#0a1e33;border:1px solid #23425d;border-radius:10px;padding:9px 12px}
-.app .taiexIndependentCheck small{color:#a3b9ce}
-.app .dataQualityCard{padding:14px 17px;min-height:104px;justify-content:center}
-.app .dataQualityCard #qualityState{font-size:16px;margin:5px 0 0;font-weight:800}
-.app .dataQualityCard #qualityDetails{font-size:12px;line-height:1.48;color:#b0c6da;margin-top:4px;overflow-wrap:anywhere}
-.app .dataQualityCard #qualityState.up{color:#f2c14e}
-.app .dataQualityCard #qualityState.down{color:#bde5fb}
-.app .watch .row{min-width:0;background:linear-gradient(100deg,#0e243c,#0a1c30);border:1px solid #23425e;border-radius:12px;padding:11px 12px}
-.app .watch .row:hover{border-color:#4a79a1}
-.app .watch .price,.app .watch .chg,.app .watch .scoreNum,.app .botCashFxNum{font-family:var(--mono);font-variant-numeric:tabular-nums}
-.app .watch .p{text-align:right;min-width:0}.app .watch .name,.app .watch .dayline,.app .watch .meta{overflow-wrap:anywhere}
-.app .watch .name{line-height:1.3}.app .watch .meta{display:block;line-height:1.5;color:#a8bfd3}
-.app #goldOilBoard{padding:15px}
-.app .marketSourceStrip{margin-top:16px;border-top:1px solid #294660;padding:14px 2px 6px;color:#a8bfd3;font-size:12px;line-height:1.65}
-.app .marketSourceStrip ul{display:flex;flex-wrap:wrap;gap:5px 15px;padding:0;margin:7px 0 4px;list-style:none}
-.app .marketSourceStrip a,.app .taiexIndependentCheck a{color:#92caee;text-underline-offset:3px}
-.app button:focus-visible,.app a:focus-visible{outline:2px solid #8ccbf4;outline-offset:3px}
-@media(max-width:720px){.app{padding-inline:12px}.app header.top{margin-inline:-12px;padding-inline:12px}.app .market{grid-template-columns:minmax(0,1fr);gap:10px}.app .taiexCard{grid-row:auto;padding:15px 14px}.app .taiexCard #taiex{font-size:clamp(32px,10vw,46px)}.app .dataQualityCard{min-height:0}.app .stockFxSplitV095>.stockFxRightV095{order:0}.app .stockFxLeftV095 .row{grid-template-columns:minmax(71px,1fr) minmax(64px,.8fr) minmax(42px,52px) 18px!important;gap:5px 7px!important}.app .watch .row{padding:9px}.app .watch .price{font-size:17px}.app .watch .scoreNum{font-size:19px}.app .watch .name{font-size:14px}}
+
+
+<style id="muse-original-css">
+  :root{
+    --bg:#081426;
+    --bg-2:#0b1d33;
+    --panel:#0e243c;
+    --panel-2:#122b46;
+    --panel-3:#0a1e33;
+    --line:#213d5c;
+    --line-soft:#1a3350;
+    --text:#e3edf7;
+    --muted:#93a9bf;
+    --faint:#6f879f;
+    --accent:#6cb4e4;
+    --up:#ff6b6b;
+    --up-bg:rgba(255,107,107,.12);
+    --down:#3ecf8e;
+    --down-bg:rgba(62,207,142,.12);
+    --warn:#f2c14e;
+    --warn-bg:rgba(242,193,78,.13);
+    --radius:14px;
+    --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,"Noto Sans Mono",monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{background:var(--bg)}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 520px at 85% -10%,rgba(64,120,180,.20),transparent 60%),
+      radial-gradient(900px 500px at -10% 0%,rgba(35,85,140,.16),transparent 55%),
+      linear-gradient(180deg,var(--bg-2),var(--bg) 340px);
+    color:var(--text);
+    font-family:var(--sans);
+    font-size:15px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mu-app{max-width:1280px;margin:0 auto;padding:18px 20px 28px}
+  .mu-state-input{position:absolute;opacity:0;pointer-events:none}
+
+  /* ---------- 示意警示 ---------- */
+  .mu-demo-banner{
+    display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
+    border:1.5px solid var(--warn);background:var(--warn-bg);color:#ffe1a1;
+    border-radius:12px;padding:10px 16px;margin-bottom:16px;text-align:center;
+    font-weight:700;letter-spacing:.06em;font-size:16px;
+  }
+  .mu-demo-banner .mu-dot{width:9px;height:9px;border-radius:50%;background:var(--warn);flex:none}
+  .mu-demo-banner small{font-weight:500;letter-spacing:0;color:#e8cf96;font-size:13px}
+
+  /* ---------- 頁首 ---------- */
+  header.mu-top{
+    display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    padding:4px 2px 16px;
+  }
+  h1{font-size:28px;line-height:1.2;margin:0;letter-spacing:.02em;font-weight:800}
+  h1 .mu-sep{color:var(--accent);font-weight:400;margin:0 .12em}
+  .mu-subtitle{color:var(--muted);font-size:13.5px;margin-top:4px}
+  .mu-market-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .mu-pill{
+    display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);
+    background:var(--panel);border-radius:999px;padding:6px 13px;font-size:13px;color:var(--muted);
+    white-space:nowrap;
+  }
+  .mu-pill b{color:var(--text);font-weight:600}
+  .mu-pill .mu-num{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--text)}
+  .mu-status-dot{width:8px;height:8px;border-radius:50%;background:var(--down);flex:none}
+  .mu-only-delayed{display:none}
+  #state-delayed:checked ~ .mu-dashboard .mu-only-normal{display:none}
+  #state-delayed:checked ~ .mu-dashboard .mu-only-delayed{display:inline}
+  #state-delayed:checked ~ .mu-dashboard .mu-status-dot{background:var(--warn)}
+  #state-delayed:checked ~ .mu-dashboard .mu-delay-note{display:flex}
+
+  /* ---------- 狀態切換（純 HTML + CSS） ---------- */
+  .mu-state-switch{
+    display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+    background:var(--panel-3);border:1px solid var(--line-soft);border-radius:var(--radius);
+    padding:12px 16px;margin-bottom:14px;
+  }
+  .mu-state-switch .mu-label{color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.08em}
+  .mu-switch-group{display:inline-flex;background:#081a2e;border:1px solid var(--line);border-radius:999px;padding:3px}
+  .mu-switch-group label{
+    cursor:pointer;padding:6px 18px;border-radius:999px;font-size:14px;color:var(--muted);
+    font-weight:600;transition:background .15s,color .15s;user-select:none;
+  }
+  #state-normal:checked ~ .mu-dashboard label[for="state-normal"],
+  #state-delayed:checked ~ .mu-dashboard label[for="state-delayed"]{
+    background:var(--accent);color:#06263f;
+  }
+  .mu-state-legend{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+  .mu-legend-chip{
+    display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--muted);
+    border:1px dashed var(--line);border-radius:8px;padding:5px 10px;
+  }
+  .mu-legend-chip .mu-dot{width:8px;height:8px;border-radius:50%}
+  .mu-legend-chip .mu-dot.mu-ok{background:var(--down)}
+  .mu-legend-chip .mu-dot.mu-late{background:var(--warn)}
+  .mu-delay-note{
+    display:none;align-items:center;gap:9px;width:100%;
+    background:var(--warn-bg);border:1px solid rgba(242,193,78,.45);color:#ffe1a1;
+    border-radius:10px;padding:9px 13px;font-size:13.5px;
+  }
+
+  /* ---------- 共用面板 ---------- */
+  .mu-panel{
+    background:linear-gradient(180deg,var(--panel-2),var(--panel));
+    border:1px solid var(--line-soft);border-radius:var(--radius);
+    box-shadow:0 10px 26px rgba(0,0,0,.28);
+  }
+  .mu-panel-head{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    padding:14px 18px 10px;
+  }
+  .mu-panel-head h2{font-size:16px;margin:0;font-weight:700;letter-spacing:.04em}
+  .mu-panel-head .mu-hint{color:var(--faint);font-size:12.5px}
+  .mu-num{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+  .mu-up{color:var(--up)}
+  .mu-down{color:var(--down)}
+  .mu-flat{color:var(--muted)}
+
+  /* ---------- 頂部指數卡 ---------- */
+  .mu-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:14px}
+  .mu-kpi{padding:16px 18px 14px}
+  .mu-kpi .mu-k-label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.05em}
+  .mu-kpi .mu-k-tag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:5px;padding:1px 6px;letter-spacing:.1em;font-weight:600}
+  .mu-kpi .mu-k-value{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;font-size:32px;font-weight:700;line-height:1.25;margin-top:6px;letter-spacing:-.01em}
+  .mu-kpi .mu-k-value .unit{font-size:14px;color:var(--muted);font-weight:500;margin-left:5px}
+  .mu-kpi .mu-k-change{display:flex;justify-content:flex-end;gap:12px;font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:14.5px;font-weight:600;margin-top:2px}
+  .mu-kpi .mu-k-sub{display:flex;justify-content:space-between;color:var(--faint);font-size:12.5px;margin-top:9px;padding-top:9px;border-top:1px solid var(--line-soft)}
+  .mu-kpi .mu-k-sub .mu-num{color:var(--muted)}
+  .mu-breadth{display:flex;height:7px;border-radius:99px;overflow:hidden;margin-top:12px;background:#081a2e}
+  .mu-breadth .mu-b-up{background:var(--up);width:56%}
+  .mu-breadth .mu-b-flat{background:#5a7189;width:8%}
+  .mu-breadth .mu-b-down{background:var(--down);width:36%}
+
+  /* ---------- 主區 ---------- */
+  .mu-main{display:grid;grid-template-columns:352px 1fr;gap:14px;align-items:start;margin-bottom:14px}
+
+  /* 左欄：搜尋 + 自選清單 */
+  .mu-search-box{padding:2px 18px 14px}
+  .mu-search-field{
+    display:flex;align-items:center;gap:9px;background:#081a2e;border:1px solid var(--line);
+    border-radius:10px;padding:0 13px;
+  }
+  .mu-search-field svg{flex:none;color:var(--faint)}
+  .mu-search-field input{
+    flex:1;min-width:0;background:none;border:0;outline:0;color:var(--text);
+    font:inherit;font-size:14.5px;padding:11px 0;
+  }
+  .mu-search-field input::placeholder{color:var(--faint)}
+  .mu-search-field .kbd{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-family:var(--mono)}
+  table{width:100%;border-collapse:collapse}
+  th{
+    color:var(--faint);font-size:12px;font-weight:600;letter-spacing:.08em;text-align:right;
+    padding:8px 14px;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
+    background:rgba(8,26,46,.45);white-space:nowrap;
+  }
+  th:first-child,td:first-child{text-align:left}
+  td{padding:11px 14px;border-bottom:1px solid var(--line-soft);vertical-align:middle;white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr{transition:background .12s}
+  tbody tr:hover{background:rgba(108,180,228,.06)}
+  tr.mu-selected{background:rgba(108,180,228,.10);box-shadow:inset 3px 0 0 var(--accent)}
+  .mu-sym-name{font-weight:600;font-size:14.5px}
+  .mu-sym-code{color:var(--faint);font-size:12px;font-family:var(--mono);margin-top:1px}
+  td.mu-price{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;font-size:15.5px;font-weight:700}
+  td.mu-change{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;font-size:13.5px;font-weight:600}
+  td.mu-change .mu-pct{display:block;font-size:12px;font-weight:500;opacity:.85}
+  .mu-badge{
+    display:inline-block;font-size:11px;font-weight:700;border-radius:5px;padding:1px 6px;margin-left:7px;vertical-align:2px;
+  }
+  .mu-badge.mu-up{background:var(--up-bg);color:var(--up)}
+  .mu-badge.mu-down{background:var(--down-bg);color:var(--down)}
+  .mu-list-foot{padding:11px 18px 14px;color:var(--faint);font-size:12.5px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+
+  /* 右欄：走勢 + 最近成交 */
+  .mu-chart-wrap{padding:2px 14px 6px}
+  .mu-chart-wrap svg{display:block;width:100%;height:auto}
+  .mu-ohlc{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-soft);
+    border-top:1px solid var(--line-soft);margin-top:8px;border-radius:0 0 var(--radius) var(--radius);overflow:hidden;
+  }
+  .mu-ohlc div{background:var(--panel-3);padding:10px 16px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .mu-ohlc span{color:var(--faint);font-size:12.5px}
+  .mu-ohlc b{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:15px}
+  .mu-trades{margin-top:14px}
+  .mu-trades td{padding:9px 14px;font-size:14px}
+  .mu-trades td.mu-time{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--muted)}
+  .mu-trades td.mu-num{font-size:14.5px}
+  .mu-side{font-size:12px;font-weight:700;border-radius:5px;padding:2px 8px}
+  .mu-side.mu-buy{background:var(--up-bg);color:var(--up)}
+  .mu-side.mu-sell{background:var(--down-bg);color:var(--down)}
+
+  /* ---------- 底部卡片 ---------- */
+  .mu-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:16px}
+  .mu-mini{padding:15px 18px 13px;display:flex;align-items:center;gap:15px}
+  .mu-mini .mu-icon{
+    width:42px;height:42px;flex:none;border-radius:11px;display:grid;place-items:center;
+    background:#081a2e;border:1px solid var(--line);color:var(--accent);
+  }
+  .mu-mini .mu-m-main{flex:1;min-width:0}
+  .mu-mini .mu-m-label{color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.04em}
+  .mu-mini .mu-m-note{color:var(--faint);font-size:12px}
+  .mu-mini .mu-m-value{text-align:right}
+  .mu-mini .mu-m-value .mu-v{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:21px;font-weight:700;line-height:1.2}
+  .mu-mini .mu-m-value .mu-c{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:13px;font-weight:600}
+
+  footer{
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    color:var(--faint);font-size:12.5px;padding:2px 4px 0;
+  }
+  footer .mu-warn-text{color:#e8cf96;font-weight:600}
+
+  /* ---------- 手機 ---------- */
+  @media (max-width:900px){
+    .mu-main{grid-template-columns:1fr}
+    .mu-kpis{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:640px){
+    .mu-app{padding:12px 12px 22px}
+    h1{font-size:23px}
+    .mu-demo-banner{font-size:15px;padding:9px 12px}
+    .mu-kpis{gap:10px}
+    .mu-kpi{padding:13px 14px 11px}
+    .mu-kpi .mu-k-value{font-size:24px}
+    .mu-kpi .mu-k-change{font-size:13px;gap:8px}
+    .mu-bottom{grid-template-columns:1fr;gap:10px}
+    .mu-ohlc{grid-template-columns:repeat(2,1fr)}
+    .mu-hide-mobile{display:none}
+    td,th{padding-left:11px;padding-right:11px}
+    .mu-state-legend{margin-left:0}
+    .mu-market-meta{width:100%}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important}
+  }
 </style>
-<style id="muse-terminal-grid-v2">
-/* Terminal grid: market overview, instruments, context. Data rendering stays in existing scripts. */
-.app.terminalDesk{max-width:1340px}
-.terminalDesk .deskHeader{position:relative;margin:0 0 17px;padding:16px 19px 12px;border:1px solid #284663;border-radius:15px;background:linear-gradient(145deg,#122b46,#0e2137)}
-.terminalDesk .deskHeader>.head{gap:16px}
-.terminalDesk .deskHeader .brand{border-left:3px solid #6cb4e4;padding-left:13px;margin-right:auto}
-.terminalDesk .deskHeader .brand small{font-size:11px}
-.terminalDesk .deskHeader .search{margin-top:12px}
-.deskSection{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin:0 0 8px}
-.deskSection h2{margin:0;font-size:16px;color:#ebf3fb;letter-spacing:.035em}
-.deskSection>span{color:#a9bfd5;font-size:12px}
-.app.terminalDesk .market.deskKpis{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin:0 0 10px}
-.app.terminalDesk .deskKpis .marketCard{grid-row:auto;grid-column:auto;justify-content:flex-start;min-height:141px;padding:14px 17px}
-.app.terminalDesk .deskKpis .marketCard>.l{font-size:13px;font-weight:750;letter-spacing:.03em}
-.app.terminalDesk .deskKpis .taiexCard #taiex,.app.terminalDesk .deskKpis #taiexTurnover{margin-top:9px;text-align:left;font-family:var(--mono);font-size:clamp(26px,3.25vw,42px);line-height:1.2;letter-spacing:-.045em;overflow-wrap:anywhere}
-.app.terminalDesk .deskKpis .taiexChangeLine{margin-top:6px;gap:5px 10px}
-.app.terminalDesk .deskKpis .deskTurnover{display:flex;flex-direction:column}
-.app.terminalDesk .deskKpis .deskTurnover small{display:block;color:#a8bfd3;margin-top:8px;font-size:11px;line-height:1.4}
-.app.terminalDesk .deskKpis #qualityState{margin-top:14px}
-.deskSectorBand{padding:9px 13px 11px;margin-bottom:17px;border:1px solid #284663;border-radius:12px;background:#0a1e33}
-.deskSectorBand .taiexSectorHead{margin-top:0}.deskSectorBand .taiexSectorTape{margin-bottom:0}
-.terminalDesk .deskWatchTitle{font-size:17px;letter-spacing:.03em;margin:0 0 8px}
-.deskWatchTitle small{font-size:11px;font-weight:550;color:#a8bfd3;margin-left:10px}
-.terminalDesk .stockFxSplitV095{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:14px;align-items:start;margin:0 0 16px}
-.terminalDesk .stockFxSplitV095 .stockFxRightV095{order:0;position:static}
-.terminalDesk .stockFxSplitV095 .stockFxRightV095 #botCashFxV096{margin:0}
-.terminalDesk .deskBottom{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px}
-.terminalDesk .deskBottom>#goldOilBoard{margin:0}
-.terminalDesk .deskBottom>.dividendTickerCard{align-self:start}
-.terminalDesk .marketSourceStrip{margin-top:12px}
-@media(max-width:900px){.terminalDesk .stockFxSplitV095{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:720px){.terminalDesk .deskHeader{margin-inline:0;padding:11px 12px 9px}.deskSection{margin-bottom:7px}.deskSection>span{display:none}.app.terminalDesk .market.deskKpis{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.app.terminalDesk .deskKpis .marketCard{min-height:0;padding:11px 12px}.app.terminalDesk .deskKpis .taiexCard{grid-column:1/-1}.app.terminalDesk .deskKpis .taiexCard #taiex{font-size:clamp(34px,10vw,48px)}.app.terminalDesk .deskKpis #taiexTurnover{font-size:clamp(22px,6vw,32px)}.app.terminalDesk .deskKpis #qualityState{font-size:14px;margin-top:7px}.terminalDesk .deskBottom{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:360px){.app.terminalDesk .market.deskKpis{grid-template-columns:minmax(0,1fr)}}
+<style>/* Binding-specific adjustments, not a replacement for Muse's visual CSS. */
+.mu-app #taiex,.mu-app #taiexTurnover{font:inherit;color:inherit}
+.mu-app #taiex.up,.mu-app #taiexPercent.up,.mu-app #museIndexChange.mu-up{color:var(--up)}
+.mu-app #taiex.down,.mu-app #taiexPercent.down,.mu-app #museIndexChange.mu-down{color:var(--down)}
+.mu-app .mu-k-change{min-height:1.5em}
+.mu-app .mu-k-sub .num,.mu-app .mu-k-sub #taiexChg{white-space:normal;text-align:right;overflow-wrap:anywhere}
+.mu-app .mu-main>*,.mu-app .mu-kpis>*{min-width:0}
+.mu-app .mu-search-field input{margin:0;min-width:0}
+.mu-app .mu-search-field button{flex:none;padding:5px 9px;}
+.mu-app .mu-switch-group a{padding:5px 12px;color:var(--accent);font-weight:600}
+.mu-app .mu-chart-wrap #taiexChart{display:block!important;width:100%;height:auto;aspect-ratio:760 / 300}
+.mu-app .mu-chart-wrap .marketChartMeta{display:flex!important;justify-content:space-between;gap:8px;padding:0 4px}
+.mu-app .mu-ohlc b{white-space:nowrap}
+.mu-app .mu-sym-name{border:0;background:transparent;text-align:left;padding:0;color:var(--text);max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.mu-app .mu-sym-code{white-space:normal;overflow-wrap:anywhere}
+.mu-app .mu-main table{table-layout:fixed}
+.mu-app .mu-main th:first-child{width:44%}
+.mu-app .mu-main .mu-trades th:first-child{width:auto}
+.mu-app .mu-panel summary{padding:12px 16px;cursor:pointer}
+.mu-app #museOther,.mu-app .stockFxRightV095{display:block;position:static}
+.mu-app footer.marketSourceStrip{margin:0 12px}
+.mu-app #museRuntime[hidden]{display:none!important}
+.mu-app .mu-mini .mu-m-value .mu-v{font-size:clamp(14px,1.55vw,21px)}
+.mu-app .mu-mini .mu-c{white-space:normal}
+.mu-app .mu-pill .liveBadge{background:none;border:0;padding:0;white-space:normal}
+.mu-app #qualityState{font:inherit;color:inherit}
+@media(max-width:640px){.mu-app .mu-main td{overflow-wrap:anywhere}.mu-app .mu-mini .mu-m-value .mu-v{font-size:19px}.mu-app .mu-pill{white-space:normal}}
 </style>
 </head>
-<body>
-<div class="app terminalDesk">
-  <header class="top deskHeader">
-    <div class="head"><div class="brand"><h1>台股 AI 監控台</h1><small>墨藍看盤・三卡總覽｜v0.9.8.17｜6 秒週期、第二通道晚 4 秒・休市停止盤中請求・外匯獨立更新</small></div><div id="liveBadge" class="liveBadge">資料初始化</div></div>
-    <div class="search"><input id="code" inputmode="text" autocomplete="off" placeholder="搜尋代號或名稱，例如 2610、華航"><button id="searchBtn" class="primary">搜尋</button></div>
-    <div id="searchResults" class="searchResults"></div>
-    <div class="toolbar"><span class="pill" id="clock">—</span><span class="pill">評分 100 分制</span><span class="pill" id="universePill">台股名冊：載入中…</span><span class="pill">行情：TWSE／TPEx</span><span class="pill" id="refreshPill">台股雙通道 6／10 秒交錯檢查</span></div>
-      <div id="errorBanner" class="errorBanner"></div>
-  </header>
+<body class="muse-active">
+<div class="mu-app">
+  
+  
 
-  <div class="deskSection"><h2>市場總覽</h2><span>加權指數・成交金額・資料狀態</span></div>
-  <section class="market deskKpis" aria-label="市場總覽">
-    <div class="marketCard taiexCard"><div class="l">台灣加權指數 TAIEX</div><div id="taiex" class="v">—</div><div class="taiexChangeLine"><span id="taiexChg" class="s muted">讀取中</span><span id="taiexPercent" class="s muted"></span></div><div class="taiexIndependentCheck"><span>備援獨立查價</span><a href="https://invest.cnyes.com/index/tws/tse01" target="_blank" rel="noopener noreferrer">鉅亨加權指數 ↗</a><small>手動核對，不混入本頁即時報價</small></div></div>
-    <div class="marketCard deskTurnover"><div class="l">成交金額</div><strong id="taiexTurnover">—</strong><small>以資料來源公布的金額為準，未取得就留空。</small></div>
-    <div class="marketCard dataQualityCard" aria-label="行情資料狀態"><div class="l">行情時效・資料來源</div><div id="qualityState" class="v flat">等待行情確認</div><div id="qualityDetails">來源或時間尚未確認時，不以舊價當成即時行情。</div></div>
-    <div class="marketCard marketChartCard"><div class="l">外匯匯率｜銀行現金與即期牌告</div><div id="fxBoard" class="fxBoard"><div class="muted small">匯率載入中…</div></div><div id="fxNote" class="fxNote">幣別與報價均以臺灣銀行牌告為準；不同於市場中間價</div><canvas id="taiexChart" class="marketChart" width="620" height="90"></canvas><div class="marketChartMeta"><span>09:00</span><span id="taiexChartMsg">—</span><span>13:30</span></div></div>
-  </section>
+  <div class="mu-dashboard">
+    <div class="mu-demo-banner" role="note"><span class="mu-dot" aria-hidden="true"></span><span id="qualityState">等待行情確認</span><small id="qualityDetails">待來源與時間確認後顯示</small></div>
 
-  <section class="deskSectorBand" aria-label="各類股漲跌"><div class="taiexSectorHead"><span>各類股漲跌</span><span id="taiexSectorDate">等待證交所盤後資料</span></div><div id="taiexSectorTape" class="taiexSectorTape" aria-label="各類股漲跌滾動資訊"><div id="taiexSectorTrack" class="taiexSectorTrack">資料載入中…</div></div></section>
-  <section id="fxStrip" class="fxStrip"><div class="fxStripTitle"><span>臺灣銀行官方牌告｜現金與即期匯率</span><span id="fxStamp">載入中…</span></div><div id="fxBoardStrip" style="display:contents"></div></section>
+    <header class="mu-top">
+      <div>
+        <h1>台股看盤<span class="mu-sep">｜</span>台股 AI 監控台</h1>
+        <div class="mu-subtitle">墨藍金融終端・低眩光夜間主題</div>
+      </div>
+      <div class="mu-market-meta" aria-label="市場狀態與資料時間"><span class="mu-pill"><span class="mu-status-dot" aria-hidden="true"></span>市場狀態 <b id="liveBadge">資料初始化</b></span><span class="mu-pill">資料時間 <span class="mu-num" id="museIndexTime">—</span></span><span class="mu-pill">資料狀態 <b id="museIndexQuality">待確認</b></span></div>
+    </header>
+
+    <section class="mu-state-switch" aria-label="資料狀態與來源"><span class="mu-label">行情來源</span><span class="mu-switch-group"><a href="https://www.twse.com.tw/zh/trading/historical/mi-index.html" target="_blank" rel="noopener noreferrer">證交所</a><a href="https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes" target="_blank" rel="noopener noreferrer">櫃買中心</a></span><span class="mu-state-legend"><span class="mu-legend-chip" id="universePill">台股名冊：載入中…</span><span class="mu-legend-chip" id="refreshPill">台股 6／10 秒交錯檢查</span><span class="mu-legend-chip" id="clock">—</span></span></section>
+
+    <div id="errorBanner" class="errorBanner"></div>
+  <!-- 頂部指數 -->
+    <section class="mu-kpis" aria-label="指數總覽">
+      <article class="mu-panel mu-kpi">
+        <div class="mu-k-label">加權指數<span class="mu-k-tag">TWSE</span></div>
+        <div class="mu-k-value"><div id="taiex" class="mu-v">—</div></div>
+        <div class="mu-k-change mu-up"><span id="museIndexChange">—</span><span id="taiexPercent"></span></div>
+        <div class="mu-k-sub"><span>行情標示</span><span id="taiexChg" class="mu-num">等待官方來源</span></div>
+      </article>
+      <article class="mu-panel mu-kpi">
+        <div class="mu-k-label">櫃買指數<span class="mu-k-tag">TPEx</span></div>
+        <div class="mu-k-value">—</div>
+        <div class="mu-k-change mu-down">尚未接入指數資料</div>
+        <div class="mu-k-sub"><span>來源</span><a href="https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes" target="_blank" rel="noopener noreferrer">櫃買中心</a></div>
+      </article>
+      <article class="mu-panel mu-kpi">
+        <div class="mu-k-label">上市成交額<span class="mu-k-tag">TWSE</span></div>
+        <div class="mu-k-value"><strong id="taiexTurnover">—</strong></div>
+        <div class="mu-k-change mu-flat">新臺幣</div>
+        <div class="mu-k-sub"><span>來源</span><span class="mu-num">證交所</span></div>
+      </article>
+      <article class="mu-panel mu-kpi">
+        <div class="mu-k-label">漲跌家數<span class="mu-k-tag">全市場</span></div>
+        <div class="mu-k-value" style="font-size:24px;padding-top:7px"><span class="mu-up">—</span><span class="mu-flat" style="font-size:16px"> ／ </span><span class="mu-down">—</span></div>
+        <div class="mu-breadth" aria-hidden="true"><span class="mu-b-up" style="width:0"></span><span class="mu-b-flat" style="width:0"></span><span class="mu-b-down" style="width:0"></span></div>
+        <div class="mu-k-sub"><span>上漲 ／ 下跌</span><span class="mu-num">未接入統計</span></div>
+      </article>
+    </section>
+
+    <div class="mu-main">
+      <!-- 左欄：自選清單 -->
+      <section class="mu-panel" aria-label="自選清單">
+        <div class="mu-panel-head">
+          <h2>自選清單</h2>
+          <span class="mu-hint">點個股查看資料來源</span>
+        </div>
+        <div class="mu-search-box">
+          <div class="mu-search-field">
+            <svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg>
+            <input type="search" placeholder="搜尋代號或名稱" aria-label="搜尋代號或名稱" id="code" autocomplete="off">
+            
+          <button id="searchBtn" class="primary" type="button">搜尋</button></div>
+        <div id="searchResults" class="searchResults"></div>
+    </div>
+        <table>
+          <thead>
+            <tr><th scope="col">名稱</th><th scope="col">成交價</th><th scope="col">漲跌</th></tr>
+          </thead>
+          <tbody id="museRows"><tr><td colspan="3">載入自選清單…</td></tr></tbody>
+        </table>
+        <div class="mu-list-foot">
+          <span>共 <span id="museCount">—</span> 檔</span>
+          <span>漲紅・跌綠，輔以 ＋／－</span>
+        </div>
+      </section>
+
+      <!-- 右欄：日內走勢 + 最近成交 -->
+      <div>
+        <section class="mu-panel" aria-label="加權指數日內走勢">
+          <div class="mu-panel-head">
+            <h2>加權指數・日內走勢</h2>
+            <span class="mu-hint">證交所分時資料</span>
+          </div>
+          <div class="mu-chart-wrap"><canvas id="taiexChart" class="marketChart" width="620" height="90" aria-label="加權指數分時走勢"></canvas><div class="marketChartMeta"><span>09:00</span><span id="taiexChartMsg">—</span><span>13:30</span></div></div>
+          <div class="mu-ohlc" aria-label="加權指數及成交資訊"><div><span>最高</span><b id="taiexHigh">—</b></div><div><span>最低</span><b id="taiexLow">—</b></div><div><span>昨收</span><b id="musePrev">—</b></div><div><span>成交額</span><b id="museAmount">—</b></div></div>
+        </section>
+
+        <section class="mu-panel mu-trades" aria-label="最近成交">
+          <div class="mu-panel-head">
+            <h2>最近成交</h2>
+            <span class="mu-hint">尚未接入逐筆成交</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">時間</th>
+                <th scope="col">成交價</th>
+                <th scope="col" class="mu-hide-mobile">漲跌</th>
+                <th scope="col">張數</th>
+                <th scope="col">內外盤</th>
+              </tr>
+            </thead>
+            <tbody><tr><td colspan="5">未取得逐筆成交及內外盤資料</td></tr></tbody>
+          </table>
+        </section>
+      </div>
+    </div>
+
+    <!-- 底部：匯率 / 黃金 / 油價 -->
+    <section class="mu-bottom" aria-label="匯率、黃金與油價">
+      <article class="mu-panel mu-mini">
+        <div class="mu-icon" aria-hidden="true">
+          <svg width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"></path></svg>
+        </div>
+        <div class="mu-m-main">
+          <div class="mu-m-label">美元／新臺幣</div>
+          <div class="mu-m-note">臺灣銀行・即期賣出</div>
+        </div>
+        <div class="mu-m-value">
+          <div class="mu-v" id="museFx">—</div>
+          <div class="mu-c mu-up" id="museFxNote">等待來源</div>
+        </div>
+      </article>
+      <article class="mu-panel mu-mini">
+        <div class="mu-icon" aria-hidden="true">
+          <svg width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 4h10l3 6-8 10L4 10Z"></path><path d="M4 10h16M12 20 8.5 10 12 4l3.5 6L12 20Z"></path></svg>
+        </div>
+        <div class="mu-m-main">
+          <div class="mu-m-label">黃金</div>
+          <div class="mu-m-note">臺灣銀行・黃金存摺</div>
+        </div>
+        <div class="mu-m-value">
+          <div class="mu-v" id="museGold">—</div>
+          <div class="mu-c mu-down" id="museGoldNote">等待來源</div>
+        </div>
+      </article>
+      <article class="mu-panel mu-mini">
+        <div class="mu-icon" aria-hidden="true">
+          <svg width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5c3.2 4.1 6 7.6 6 11a6 6 0 1 1-12 0c0-3.4 2.8-6.9 6-11Z"></path></svg>
+        </div>
+        <div class="mu-m-main">
+          <div class="mu-m-label">油價</div>
+          <div class="mu-m-note">台灣中油・本週牌價</div>
+        </div>
+        <div class="mu-m-value">
+          <div class="mu-v" id="museOil">—</div>
+          <div class="mu-c mu-up" id="museOilNote">等待來源</div>
+        </div>
+      </article>
+    </section>
+
+    <footer><span>來源：臺灣證交所／櫃買中心／臺灣銀行／台灣中油</span><span class="mu-warn-text">資料依來源時效標示</span></footer>
+  <details class="mu-panel"><summary>各類股、銀行牌告、黃金油價、股利及其他資料來源</summary><section class="deskSectorBand" aria-label="各類股漲跌"><div class="taiexSectorHead"><span>各類股漲跌</span><span id="taiexSectorDate">等待證交所盤後資料</span></div><div id="taiexSectorTape" class="taiexSectorTape" aria-label="各類股漲跌滾動資訊"><div id="taiexSectorTrack" class="taiexSectorTrack">資料載入中…</div></div></section>
+  <section id="stockFxSplitV095"><div class="stockFxRightV095"><section id="fxStrip" class="fxStrip"><div class="fxStripTitle"><span>臺灣銀行官方牌告｜現金與即期匯率</span><span id="fxStamp">載入中…</span></div><div id="fxBoardStrip" style="display:contents"></div></section>
   <section id="botCashFxV096" class="botCashFx"><div class="botCashFxHead"><div class="botCashFxTitle">臺灣銀行｜官方外幣牌告</div><div class="botCashFxTime">正在取得臺銀牌告…</div></div><div class="botCashFxGrid"><div class="botCashFxCell botCashFxHdr">幣別</div><div class="botCashFxCell botCashFxHdr botCashFxNum">現金買進</div><div class="botCashFxCell botCashFxHdr botCashFxNum">現金賣出</div><div class="botCashFxCell botCashFxHdr botCashFxNum">即期買進</div><div class="botCashFxCell botCashFxHdr botCashFxNum">即期賣出</div><div class="botCashFxCell botCashFxCode">USD <span class="botCashFxChinese">美元</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">JPY <span class="botCashFxChinese">日圓</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">EUR <span class="botCashFxChinese">歐元</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">GBP <span class="botCashFxChinese">英鎊</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">SGD <span class="botCashFxChinese">新加坡幣</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxCode">CNY <span class="botCashFxChinese">人民幣</span></div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div><div class="botCashFxCell botCashFxNum">—</div></div><div class="botCashFxNote">銀行立場：購買外幣現鈔請看「現金賣出」，購買外幣並存入外幣帳戶請看「即期賣出」。<a href="https://rate.bot.com.tw/xrt?Lang=zh-TW" target="_blank" rel="noopener noreferrer"> 臺灣銀行官方牌告</a></div></section>
 
-  <div class="sectionTitle deskWatchTitle">我的監控牆 <small>點個股看成交資訊與圖表</small></div>
-  <main id="watch" class="watch"></main>
-  <div class="deskSection"><h2>其他市場與股利</h2></div>
-  <section class="deskBottom" aria-label="黃金、油價及股利快訊">
-  <section id="goldOilBoard" class="botCashFx" aria-label="黃金與國內油價" style="display:grid;gap:11px">
+  </div></section><div id="museOther"><section id="goldOilBoard" class="botCashFx" aria-label="黃金與國內油價" style="display:grid;gap:11px">
     <div><div class="botCashFxTitle">黃金行情｜臺灣銀行黃金存摺</div><div id="goldPriceBody" class="botCashFxNum" style="text-align:left;font-size:17px;font-weight:850;margin-top:6px">—</div><div id="goldPriceTime" class="botCashFxNote">等待官方黃金牌價資料</div><a href="https://rate.bot.com.tw/gold?Lang=zh-TW" target="_blank" rel="noopener noreferrer" class="botCashFxNote">臺灣銀行官方黃金牌價</a></div>
     <div style="border-top:1px solid #233c59;padding-top:9px"><div class="botCashFxTitle">本週油價｜台灣中油正式公告</div><div class="oilWeeklyGrid"><div><div id="oilPriceBody" class="botCashFxNum" style="text-align:left;font-size:16px;font-weight:850;margin-top:6px">—</div><div id="oilPriceTime" class="botCashFxNote">未公告新版前沿用最近已公告油價</div><a href="https://vipmbr.cpc.com.tw/mbwebs/showlistprice.aspx" target="_blank" rel="noopener noreferrer" class="botCashFxNote">台灣中油官方油價</a></div><div class="oilWeeklyChange" aria-label="本週油價與前週比較"><div class="oilWeeklyChangeTitle">本週每公升調整</div><div id="oilGasDelta" class="oilWeeklyDelta pending">等待汽油正式比較資料</div><div id="oilDieselDelta" class="oilWeeklyDelta pending">等待柴油正式比較資料</div></div></div></div>
   </section>
     <div class="marketCard dividendTickerCard" id="dividendTickerCard"><div class="dividendTickerHead"><strong>追蹤股利快訊</strong><span id="dividendTickerUpdated">公告資料</span></div><div class="dividendTickerWindow" id="dividendTickerWindow" aria-live="off"><div class="dividendTickerTrack" id="dividendTickerTrack"><div class="dividendTickerItem"><span class="dividendTickerStatus">正在整理追蹤標的的股利消息…</span></div></div></div><div class="dividendTickerFooter" id="dividendTickerFooter">只顯示追蹤股票與 ETF 的近期正式資料</div></div>
-  </section>
-  <footer class="marketSourceStrip" aria-label="行情來源說明">
+  </div><footer class="marketSourceStrip" aria-label="行情來源說明">
     <strong>資料來源與時效</strong>
     <ul>
       <li>證交所 MIS（盤中）</li>
@@ -176,7 +498,9 @@ header.top{margin-inline:-20px;padding-inline:20px;background:rgba(8,20,38,.94);
     </ul>
     <span>盤中備援為具時間戳的快照，不是即時行情；鉅亨連結只供手動核對。走勢請開啟個股查看，來源未提供逐筆成交時不補造。</span>
   </footer>
-</div>
+<p><a href="https://invest.cnyes.com/index/tws/tse01" target="_blank" rel="noopener noreferrer">鉅亨加權指數・手動核對</a></p></details></div>
+<div hidden id="museRuntime"><div id="fxBoard" class="fxBoard"><div class="muted small">匯率載入中…</div></div><div id="fxNote" class="fxNote">幣別與報價均以臺灣銀行牌告為準；不同於市場中間價</div><main id="watch" class="watch"></main>
+  </div></div>
 
 <div id="sheet" class="sheet" role="dialog" aria-modal="true">
   <section class="panel">
@@ -431,5 +755,70 @@ if('serviceWorker'in navigator&&IS_WEB)navigator.serviceWorker.register('./sw.js
 <script src="./pilot-chart-00878-v1.js?v=0989-market-hours"></script>
 <script src="./dividend-ticker-v0975.js?v=0975a"></script>
 
+<script>
+(() => {
+  'use strict';
+  const el=id=>document.getElementById(id);
+  const text=(node,value)=>{if(node&&node.textContent!==value)node.textContent=value};
+  const val=id=>el(id)?.textContent.trim()||'—';
+  const clr=v=>v.startsWith('+')?'mu-up':v.startsWith('-')?'mu-down':'mu-flat';
+  const localNumber=v=>/^[+-]?(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d+)?$/.test(v)?Number(v.replaceAll(',','')):null;
+  const watch=el('watch'),rows=el('museRows');
+  const syncWatch=()=>{
+    const stocks=[...watch.querySelectorAll('article.row')],keys=new Set();
+    for(const stock of stocks){
+      const get=s=>stock.querySelector(s)?.textContent.trim()||'—';
+      const code=get('.sym');if(keys.has(code))continue;keys.add(code);
+      let row=[...rows.rows].find(n=>n.dataset.code===code);
+      if(!row){
+        row=rows.insertRow();row.dataset.code=code;
+        const name=row.insertCell(),p=row.insertCell(),c=row.insertCell();
+        const button=document.createElement('button');button.type='button';button.className='mu-sym-name';name.append(button);
+        button.addEventListener('click',()=>[...watch.querySelectorAll('article.row')].find(x=>x.querySelector('.sym')?.textContent.trim()===code)?.click());
+        const sub=document.createElement('div');sub.className='mu-sym-code';name.append(sub);
+        p.className='mu-price';c.className='mu-change';
+      }
+      const name=row.cells[0],price=get('.price'),change=get('.chg');
+      text(name.firstElementChild,get('.name'));name.firstElementChild.title=get('.name');
+      const meta=[...stock.querySelectorAll('.meta span')].map(x=>x.textContent.trim())[0]||get('.meta');
+      text(name.lastElementChild,code+' · '+meta);
+      text(row.cells[1],price);row.cells[1].className='mu-price '+clr(change);
+      text(row.cells[2],change);row.cells[2].className='mu-change '+clr(change);
+      const px=localNumber(price),ch=localNumber(change);
+      if(px!==null&&ch!==null&&px-ch>0){
+        const pct=document.createElement('span');pct.className='mu-pct';pct.textContent=(ch>0?'+':'')+(100*ch/(px-ch)).toFixed(2)+'%';row.cells[2].append(pct);
+      }
+    }
+    for(const row of [...rows.rows])if(!keys.has(row.dataset.code))row.remove();
+    if(!keys.size){const cell=rows.insertRow().insertCell();cell.colSpan=3;text(cell,'尚未加入自選標的')}
+    text(el('museCount'),String(keys.size));
+  };
+  const sync=()=>{
+    const status=val('qualityState'),detail=val('qualityDetails'),change=val('taiexChg');
+    text(el('museIndexQuality'),status);
+    text(el('museIndexTime'),detail.match(/\d{8}(?:\s*｜更新時間\s*\d{2}:\d{2}:\d{2})?/)?.[0]||change.match(/\b\d{2}:\d{2}:\d{2}\b/)?.[0]||'—');
+    const diff=change.split('｜')[0].trim(),pts=val('taiex');
+    const ch=localNumber(diff),idx=localNumber(pts);
+    text(el('museIndexChange'),ch===null?'—':diff);
+    el('museIndexChange').className=clr(diff);
+    text(el('musePrev'),ch===null||idx===null?'—':(idx-ch).toLocaleString('zh-TW',{minimumFractionDigits:2,maximumFractionDigits:2}));
+    text(el('museAmount'),val('taiexTurnover'));
+    const fx=el('botCashFxV096');
+    const usd=[...(fx?.querySelectorAll('.botCashFxCode')||[])].find(x=>x.textContent.trim().startsWith('USD'));
+    const sell=usd?.nextElementSibling?.nextElementSibling?.nextElementSibling?.nextElementSibling?.textContent.trim();
+    const ftime=fx?.querySelector('.botCashFxTime')?.textContent.trim();
+    text(el('museFx'),sell||'—');text(el('museFxNote'),ftime||'等待臺銀牌告');
+    for(const [stem,id,tm] of [['Gold','goldPriceBody','goldPriceTime'],['Oil','oilPriceBody','oilPriceTime']]){
+      text(el('muse'+stem),val(id));text(el('muse'+stem+'Note'),val(tm));
+    }
+  };
+  let w=false,m=false;
+  new MutationObserver(()=>{if(!w){w=true;requestAnimationFrame(()=>{w=false;syncWatch()})}}).observe(watch,{childList:true,subtree:true,characterData:true});
+  const obs=new MutationObserver(()=>{if(!m){m=true;requestAnimationFrame(()=>{m=false;sync()})}});
+  for(const id of ['qualityState','qualityDetails','taiex','taiexChg','taiexTurnover','botCashFxV096','goldPriceBody','goldPriceTime','oilPriceBody','oilPriceTime'])obs.observe(el(id),{childList:true,subtree:true,characterData:true});
+  syncWatch();sync();
+})();
+
+</script>
 </body>
 </html>

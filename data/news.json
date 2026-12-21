@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:40:52.319247+00:00",
+  "generatedAt": "2026-12-21T09:41:54.782809+00:00",
   "stocks": {
     "0050": [
       {
@@ -7,6 +7,12 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84eEZ3cXhOcFBOS0ZvUTFwSnRwc0lVT09rMktGSFg0ekMyXy1qSUhHY2pISUZtRWNYU3FONkEtN3NBcFEzRGx1ZU1pWUNtclptRU1iSGZPM1daQdIBX0FVX3lxTFA4aWVLUmM5TXZvUU5Fa2FIa2VuUFBwdnNDaDZvWElVeWkwRTliWExrQVZxTjBqb0hsX1diX3RsUzdBS0dFSWJQWmFwSWRHbnlzVlBSUndpbDktSk1kcEk0?oc=5",
         "publisher": "經濟日報",
         "time": 1797692608000
+      },
+      {
+        "title": "元大台灣50 - 價格 - ETF - MoneyDJ",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1WEd4V0pYNEhqWEh0Q0pVUXZtVHRYWVVRejZwQXJyNlZfNmk2Ql9Sc0U5T2VtTWxEY3Ita2hrMDJXMnp1M3RwbUtpLV9UOWRL?oc=5",
+        "publisher": "MoneyDJ",
+        "time": 1797580800000
       },
       {
         "title": "焦點股》0050：台股跌破3萬5 百萬投資人心臟爆擊 - 自由財經",
@@ -43,21 +49,9 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTnRwa1RoX2otdTdRUjNFM0t2SzBpdVpUUDdaekRYNVdnTXduNWZfdEJXSnUxRXNHbGk3UjA0bl9JbXZKTnVRNlo1bXVqdjF6SWhXT1M2dmVYNERHMFFR?oc=5",
         "publisher": "工商時報",
         "time": 1796630400000
-      },
-      {
-        "title": "盤中零股新制首日登場！開盤1小時 ETF 霸榜 0050爆671萬股奪冠 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jaXh4TkR0a21XRnNpaEJjbnlwdC1DUUdNVjRIM0hycjNyR1pVSnhuS1YybWRNejl2bDdHeC1TQnZrYzdSbGpadEZpazUwSHFBZ0NBeWk0MDRYQdIBX0FVX3lxTE42cXZFUUZLVTIyNElFUFdKbEZWWkdqLVQ5TDVyWklHLXdkemltSWtzbHg1MC1HREFUOTdCNXF2RzZUcG85cW9qWlBEeDlMSnFHWjBvSllwUHA1Qkp4cnlJ?oc=5",
-        "publisher": "經濟日報",
-        "time": 1796630400000
       }
     ],
     "3711": [
-      {
-        "title": "日月光投控:代子公司矽品精密工業(股)公司公告其董事會決議取得土地使用權資產 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KQWZSV04ta3Q1WE9hSFpSbHBxd3E5azVzaW5jV3VZR1dYaDctNnJKUWZlVXo2bVV5MGlidE9hY09oVTJabWdKYzcyc3VPenc?oc=5",
-        "publisher": "鉅亨網",
-        "time": 1797580706000
-      },
       {
         "title": "台積電ADR下跌約1.8% 聯電與日月光重挫 台指期夜盤下跌196點 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pUHN3NGlhaEYzREJ6TWh2amd2eXlKdXoxUDF5RGROd2lfamp0TzRZMGU3cTJGcFhwU1NST3VkdGhuc2M3cnlrYm1vdkF6cEhENE45MXRtN2wzQzBt0gFiQVVfeXFMTU5zYTFOV2dZN1h3R0VIQ3NJQzZ1RlF6MEk4NWU4Q2VCWUY5bnNfOVRLMjBfc2xJbll3dlpHNHd4UGZiM3hKMUl6Qld0aW5tXzlBNmVtUkRmejc1U1JvWDhsdmc?oc=5",
@@ -99,6 +93,12 @@
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zcFhhc1JFekxfZUJJUk4tX3p6WFItZlFxbUliQzRhZnd6bGdxcURKaHNmQlpHOUZGLVdzUnNSYU9JaE9FM0tYWi1uYjJHS3c?oc=5",
         "publisher": "鉅亨網",
         "time": 1796820761000
+      },
+      {
+        "title": "日月光投控11月營收950億元 連續5個月創新高 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NV2RFcEg3aE8zZ1FFWUpTOEh1YU9EY243VWRhVzk4VTBlQTd1RVBkSmt2ODcyeDFzMC1PWVVMSXZFcG5pbHdoNUN1bWcxQlBRTjZVY3lOQ2VMMXhMd2NF0gFkQVVfeXFMTkU5UmJLUU9xMWx3TDZWNmMxQ2t4R1FGX1BoNzNhcm9Vai1QUUlSMFNpVHYxM1JQWks1VElGeEJIN3BvMmF1djB0Y0xMUVY3blBLcnQtOG83N0ZLMmlpZDQwX1BRbg?oc=5",
+        "publisher": "自由財經",
+        "time": 1796803200000
       }
     ],
     "3293": [
@@ -217,16 +217,10 @@
     ],
     "00919": [
       {
-        "title": "00919成分股調整8進8出　文曄、技嘉等新入列 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOE43TWhJbkhFMWloc2g4NUdmbnFzM3VKOGtOdlVBbnYycjVlOFdnYWR3ODdITzFfMFVFemsyRXlKY1V2WjFWYnZFSjktd1ZnOGRYV29YQ2lnd9IBX0FVX3lxTE1oWElCeV9hTk01TlduYTRMSE9ibl9RaV9IWElPLXQxczhuWlJqRVp5RG5GNnFDakNsSGdIZnFoZHRlazZzbTFSZEljYUk1YXBxTGxZa0FOeUFfNDVZZl9r?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797580800000
-      },
-      {
-        "title": "熱門股》00919新同學 投信連買威剛 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rYXlYYjlYNE5RSU5GMnlkaGFjem13a21RSUVPX1dfSks0M1NhYWNGTkkxXzNBdDFDaUJlSDFIVTBVLWppMWRJMlBURk5lS3pjT1RIYmln0gFbQVVfeXFMUFc2V1VIbldRTC1tNnVJQ1dhT2NHd0V4VkhHa3l2dDRBUEh0MEEtRDcxdTBOTEstb0s5MWp5b1lWY2p6dl9zN2NZbExUbG9MNFlSbG1iVU5vMnVJTQ?oc=5",
-        "publisher": "自由財經",
-        "time": 1797456600000
+        "title": "00919填息達陣！162萬人息利雙收 連15季年化配息率逾10% - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wVXl0dzR4ak5mbzRnN3EtV0lOc09MNW9jNkllWGpNMVh6eDFybGk2ZFF4cXB2RlpGbkdUTnE4ZmI5ZzRMYUtHaXZYeUVSa3c?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1797571299000
       },
       {
         "title": "第3大台股ETF00919大換股！新增這8檔成分股 - 自由財經",
@@ -253,19 +247,31 @@
         "time": 1797361200000
       },
       {
-        "title": "台股ETF除息壓軸秀！00918、00919、00981A殖利率、最後買進日、入帳日行事曆全攻略- 理財 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42anZXRlpTMW5naGlXWmhiUVc1LTlsR0VoaUF2Ti1ZaTBYSXdHSDFHV01Gdno4ZU4zdmZuVFlEbXZmUDZZYnU5VHBPRW9PREVoSmlWYXB3LUVPTmFwRno0?oc=5",
-        "publisher": "工商時報",
-        "time": 1797218040000
+        "title": "台股 ETF 受益人創高 00919奪人氣王 今最後買進日 | 基金天地 | 理財 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13dVRtaG0tLTdXeC1fTGNUdi1vTFBsZHM0RVQ0cXFnUEoyS2ZHZUUwemQ1ZWlSSF9KelpUSXBNRzRJM1ptaGpSWGRVRjZBbXdPa2xIOW1vclRnUQ?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797299841000
       },
       {
-        "title": "00919、00918、00929等26檔台股ETF除息年度末班車 高殖利率怎麼來的？ - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NTREaVg2THB6YmF1NWxVSHBuVlNPREMyd3hVMnpxNlVEZGpNb05RSlZra0V4NWowRmdRd3czOGg3b3N4dXV6S1pvaHZRYXZLaFNHLXFSZmVPNm9WS3dF?oc=5",
-        "publisher": "工商時報",
-        "time": 1797188400000
+        "title": "162萬投資人嗨翻天！00919確定配1.25元創高 預估年化配息率18.88% - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Kc1JjVmhjUDRHWTdjWkhaeV82a2VBc1pZaElYU2lXOU9FYTRTbGVvckxwTnBpU093bDEzalAwdmZGMGVJRl85c01KS1UxNjdDNjJtcTZpNU5sZ9IBX0FVX3lxTFBpX3dHcGJBZmxzdVhaLTBnamJnd3ZYM3djU3RMOVBPU2xXTVpCeXdoUFh5QUxJMW5QQnhVUnpEcUt2WjY0WUgyVWQ1TXI4aWx2dGVySnFnYjdHbGNaN1JF?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797237491000
+      },
+      {
+        "title": "00919配息1.25元創新高！明為參與配息最後買進日 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zekh5WDU4TXBJRG1oNmlaWHgySFhsNHpreTlQVE1Kc1V2Q0RyenQ4eS0ycm9OY01PSWNuMmQxbkNUNXJhbWRCZzhvcW5wc2E4d3B1dFZuV1J3Wlc2WFQw0gFkQVVfeXFMUG1VSlpaTzFHM3hkS09RMHNvdzUwc05reFRFZlctM3BEWGJZMzFMTUdVQTMxLUY4a2pBS3NxWFU2QXRYVkFYS3FVRlJ1SURLRGsyTjhUUWFCenBNTGVEcl81QUlRLQ?oc=5",
+        "publisher": "自由財經",
+        "time": 1797234256000
       }
     ],
     "2330": [
+      {
+        "title": "台積電入列！外媒點名12月必買「3檔股票」 股價重挫卻被看好 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KWEtpUHJ1LW1odmNaSTV2V1otWUdQMVhvMjdxTEwtUFJjVnRUWDZFb1ZrM0p2NTNNODZDZnNZRnRDWWhGLV9UTmgyYTUybXFqMm8ycmFtTjBiQmwxV3VB0gFkQVVfeXFMUFFzNVlBQ2lrOGY1YWYtZ3VndDlwZV9HanhrLTlpRlI1X2FpSkl5OFNZZnpIS2xhdUl5dGl5eVdUcE1tM0N2dnpFZFV2anQzUTlhdjlaRXhQclRIeDUwYXcycjRvbQ?oc=5",
+        "publisher": "自由財經",
+        "time": 1797834054000
+      },
       {
         "title": "台積電在內！策略師點名看好3檔股票 「這幾類股」列減碼注意了 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvcm5sT1A3eWRlS1I1ODQyWEVGbGFKN0hhQjByYV9DYjVNeG1kUkQ1MkxaVklwN1BZTkpBSWdobkoyNTY0TmRsNUlMc3VvMVZFalBLdGlHMkNMTkdwMVo00gFkQVVfeXFMTkFVR25QZFlseTkyWmJiMkR2V3MtV0tOUG9CMEFCN0hvN05mMGNxY3JTVWJpTHlGLXBLTWlaeFhuSkpHMHAtRUF3dnhZRWI0UGZuMGJsby1uNWRGaGhUclFsSmFpbA?oc=5",
@@ -307,12 +313,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IQlcwVmFZSnktTVowa1lkaEpKeHYzQnVZS2thU1ZYVHd3Y2paQnhiT0NEUlIyUzNPb3c0YXpaV3NZZDdRX1Ntb1QtYnF5WTBIWThnaENKbmQ3eEJGWVZB0gFkQVVfeXFMUEE5aVphM3Q2b2R0Mm5FVm05NjlXNDB3X3ZzQTFoU1Nxd205eHY2LXpyQlhvYzY3cURyRk1feDkwSHVyUHBsbnB4U1hYM3FEV2tOSkc2SG5uOEhMa2ZkNTVVOHJNSQ?oc=5",
         "publisher": "自由財經",
         "time": 1797317418000
-      },
-      {
-        "title": "不是台積電和輝達！外媒喊若2027年股市崩盤「必買這2檔」 別現在出手 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uQlNLSTBCUUJRY2pvck5CNWJtLUY0aVg0eXFsN2hJTlJkeVdHVkoxdWZiZm45YmR0cGNEVHFia1lzTlhjNk4wNk5BeDhybXBXc01IWWYzbDRrQzNGcVlF0gFkQVVfeXFMUEhyOFh6QlhoZFdPdlZVU2JxS0h6RGlEN0JvOWNIWUFuUnRleGxVMmJlX2NWck1lc093UlRUR3dQZHRmYXFXcUYwRlFhSTZ4T1lIQWxtejdCVDZZSS12Z0gwRW5tQw?oc=5",
-        "publisher": "自由財經",
-        "time": 1797226729000
       }
     ]
   },

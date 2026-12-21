@@ -314,6 +314,9 @@ body{min-height:100vh;min-height:100svh;overflow-x:hidden;-webkit-overflow-scrol
 .mu-app .mu-sym-name{border:0;background:transparent;text-align:left;padding:0;color:var(--text);max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .mu-app .mu-sym-code{white-space:normal;overflow-wrap:anywhere}
 .mu-app .mu-main table{table-layout:fixed}
+.mu-app #museRows tr[data-code]{cursor:pointer}
+.mu-app #museRows tr[data-code]:focus-within{background:rgba(108,180,228,.10)}
+.mu-app #museRows .mu-sym-name:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .mu-app .mu-main th:first-child{width:44%}
 .mu-app .mu-main .mu-trades th:first-child{width:auto}
 .mu-app .mu-panel summary{padding:12px 16px;cursor:pointer}
@@ -778,7 +781,7 @@ if('serviceWorker'in navigator&&IS_WEB)navigator.serviceWorker.register('./sw.js
         row=rows.insertRow();row.dataset.code=code;
         const name=row.insertCell(),p=row.insertCell(),c=row.insertCell();
         const button=document.createElement('button');button.type='button';button.className='mu-sym-name';name.append(button);
-        button.addEventListener('click',()=>[...watch.querySelectorAll('article.row')].find(x=>x.querySelector('.sym')?.textContent.trim()===code)?.click());
+        row.addEventListener('click',()=>{ void show(code); });
         const sub=document.createElement('div');sub.className='mu-sym-code';name.append(sub);
         p.className='mu-price';c.className='mu-change';
       }

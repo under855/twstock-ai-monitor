@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:04:35.498846+00:00",
+  "generatedAt": "2026-12-22T21:27:29.315798+00:00",
   "stocks": {
     "0050": [
       {
@@ -30,7 +30,7 @@
         "title": "元大台灣50 謹慎操作 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ONW02VUlCeDZXenpTOGxDS3NaZV81dGE4cEJKWUplWV90NmstZVVpaWlnQ0NkOFlQLTBYVVluWXFqYnJUdXBtVG9rSkRocFZ5YmgyZTBXZzU0QdIBX0FVX3lxTFBRQU93OGJ6UVlySUlSVVRXMnVrNGt1NGx3MlVfbkJ4b0RwZTM1X2NlYWJvejUtV05JbWZFOEJXRnlBbm9xUEdJRW50c0ozX2FZRUxxZTJ5aVpQVENiS19z?oc=5",
         "publisher": "經濟日報",
-        "time": 1797092399000
+        "time": 1797148800000
       },
       {
         "title": "超車0050！009804近一年報酬率達47.5％ - 自由財經",
@@ -39,19 +39,37 @@
         "time": 1796889600000
       },
       {
+        "title": "外資再提款357億元連四賣 持續瞄準主動式ETF、0050及正二減碼 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1keENPRmxoRGxTeEh0YjZhVnJzMW9pQVNPRUItTEdKNUZQb2Q3Yzg2Y2ZPNHNVZ3BiLUFoMzJEcUg3OUdzUkdZYU5oNEZQNG8?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1796803200000
+      },
+      {
         "title": "盤中零股新制上路首日 散戶狂搶台積電、元大台灣50 - 工商時報",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTnRwa1RoX2otdTdRUjNFM0t2SzBpdVpUUDdaekRYNVdnTXduNWZfdEJXSnUxRXNHbGk3UjA0bl9JbXZKTnVRNlo1bXVqdjF6SWhXT1M2dmVYNERHMFFR?oc=5",
         "publisher": "工商時報",
         "time": 1796630400000
-      },
-      {
-        "title": "零股新制上路 個股零股前五大全數 ETF 包辦 零股第一0050爆1,330萬股 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tbHd5UVNkellQZ0ZNM2dmZkpJYlBIN0FjRm1LSFdaZGU4OUlrcnk4RUF1cVpmLXRia3JRTEY0Rmd3STVhZzR2RzdVVWFIRnd4TlVfV2cxQUt4QdIBX0FVX3lxTE9xT183akRZNjB0eXYzbF80X2hydGZYYnpoMnRmeUQzcnJBU2lQY0g1UGZmTHhXc0VPZWZ1elN0cWs2RHNlejR0eGwteUo5b3Z1bTB3a2FMUmwwaGd2RjlF?oc=5",
-        "publisher": "經濟日報",
-        "time": 1796630400000
       }
     ],
     "3711": [
+      {
+        "title": "日月光投控:代子公司Siliconware Precision Malaysia Sdn. Bhd.公告取得廠務工程 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44NllpTXdrU2lST2c5dVRvRHpqaHQzZlZXYzd0UXhkYXVCb3htSVJNbEFlWGd5YmRmT2U3ZGJVMzd4a3doODN5RTBJWTFVQ00?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1797843568000
+      },
+      {
+        "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNzl1ODBuWmtyRzJVUWFFeUxBb1lJWWhPdTlneE9LUjE3dGlzdmptS0FwRWtVeGRTSURRaHZ1RXhvV3l2SHJubWFqR0hoYktNdFFuZXhUSUhKZ9IBX0FVX3lxTE1UTFNTYjEzcm9UdmJTVm9GX0ctc214MVE1d1I2c0l6T1lBaUJzdnh0OXJnVzlRZkszaDVpTTZEbmF4LVhOOFN0aDRPb1dPX3NKNVhMXy10VFBFMGV1cVJj?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797840000000
+      },
+      {
+        "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 | 產業熱點 | 產業 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFBuUktpeV9VZkdOZUVmdkVVY2NlU1FJTVlQbHVRTk01N0tEM0xVMlhwQS1sbno2NDM3X2JhUkZudDBjajJQSUZYUHVUX1R5RjBqMzQ5cTBuWldOVVNxU0E0akVsZldaWEhkckhxc21yWmI4cHRqbU1hUnZmeGhKYQ?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797840000000
+      },
       {
         "title": "日月光投控:代子公司矽品精密工業(股)公司公告其董事會決議取得土地使用權資產 - 鉅亨網",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KQWZSV04ta3Q1WE9hSFpSbHBxd3E5azVzaW5jV3VZR1dYaDctNnJKUWZlVXo2bVV5MGlidE9hY09oVTJabWdKYzcyc3VPenc?oc=5",
@@ -81,24 +99,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44ZExBdmp3Y29UNGtqa2d0YXMtZUllcFBfdFd4NEJPNW15OXo4SVdvbGxpYURWY2s3SW4xV1JDNkUtUXE1ZmlrM1M3SHBGZGw1ZVdEeVRyWUxJUzVTVnBZ0gFkQVVfeXFMUGNHS05XRTVRTGRIcFd6ZWYxWldZZHpUbHFmMTlIZE1IRFFPV1BveEVlYTBnNW5zM2FaTmZkYzhJY1h6SGJxTFd5VU5kaDQ5OE5vdENuOGJCb0Z6YVIyUWZPczRzbQ?oc=5",
         "publisher": "自由財經",
         "time": 1797235200000
-      },
-      {
-        "title": "信邦、日月光投控迎反彈契機 四檔相關認購權證可留意 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zWkxkOTY2aU1VbkVfQTNZRVExMnBVUDdrYU5Hc2dsR2Jsdy12MDQyVDhLdzM3anQ2Z1NJWk5XUkQ5Y1p2cENiN1EtblhSaFp0SFZSWDJBR01mZ9IBX0FVX3lxTE04OXNOcll2eXVSUkQwaG9SOTJRaTVhdTAyWThZVmQ0aVpfb3BobWEtVGVZYThISkJGbjdhckFDdXcwSnNtaTR2RkFFNGJfUHhiM3E0b2s1bTFJam1FMEww?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797179408000
-      },
-      {
-        "title": "日月光投控:代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rT09qb01LODFiLTczVXRnS3V2SnFIYXBUV3pvT2pwbWZwVWJMTlhSYk96OEVIbzFnYUtWRGU1T2hHNmd1MExRTGtsTHlWLXM?oc=5",
-        "publisher": "鉅亨網",
-        "time": 1796976000000
-      },
-      {
-        "title": "焦點股》日月光投控：營收連5個月飆新高 漲逾半根停板 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yeVZCQWdUTzZjZmducGFoZXk5RkVxRTVqZjJaWmtNVVZoeHhGd1dPNmo1TVlQc3VZVTY1YTRLVDItRThrQ0VQczY3SEF5dmxRTWlra0dLWHJfUHFHTmtz0gFkQVVfeXFMTVFsYVJOalBZakdkdFRTT2lMZGRGWUpSUVNOWFNOdUpMZ0F4S1NvN1pJRkRqa3BBODFPSzlJMDZublBnNkdqMVVncVdJTzRZZEZHN29aempOM2h1Y29PNzBaVlFGNg?oc=5",
-        "publisher": "自由財經",
-        "time": 1796889600000
       }
     ],
     "3293": [
@@ -153,15 +153,15 @@
         "time": 1797062400000
       },
       {
-        "title": "中鋼集團四金雞成長動能靚- 日報 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tNWV4NzBOVDRLV2pNZFBTTE50OS03Wnk3ejd0SjAzUkVsaTNDbmtqRGRkLWRJa256aTdiV1JMZ0xHMnpTQzNRbzZKdTBoZjNjNVRIN2Vmak9VNExVVE93?oc=5",
-        "publisher": "工商時報",
-        "time": 1797062400000
-      },
-      {
         "title": "中鋼廠慶 鋼鐵權威大老、前董事長郭炎土90歲生日同慶 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmS0RESFJlNGRBY19vWGNVZ1FzYk0yWXBvTVhYZi1KUl9GdEJ4cFFTaHhvWGRCWnJkT3hEQmxkWFMtUVpTQzJ1a0FTRzlyOEpoVkM0ZUlvdmxJZ9IBX0FVX3lxTFAtWEFfbkpYcHR1UWRKY1FWR3Y3V3VwMGpRY1NLTldFbk1rNmlFeU9oN3VrNlNud1g5TkNjS0NaOUlKWlVTbWJYOW5RVERkSWhaMnlTN1YtaWg1ajEwTFEw?oc=5",
         "publisher": "經濟日報",
+        "time": 1797062400000
+      },
+      {
+        "title": "中鋼集團四金雞成長動能靚- 日報 - 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tNWV4NzBOVDRLV2pNZFBTTE50OS03Wnk3ejd0SjAzUkVsaTNDbmtqRGRkLWRJa256aTdiV1JMZ0xHMnpTQzNRbzZKdTBoZjNjNVRIN2Vmak9VNExVVE93?oc=5",
+        "publisher": "工商時報",
         "time": 1797062400000
       },
       {
@@ -265,18 +265,18 @@
         "time": 1797299841000
       },
       {
-        "title": "00919、00918、00929等26檔台股ETF除息年度末班車 高殖利率怎麼來的？ - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NTREaVg2THB6YmF1NWxVSHBuVlNPREMyd3hVMnpxNlVEZGpNb05RSlZra0V4NWowRmdRd3czOGg3b3N4dXV6S1pvaHZRYXZLaFNHLXFSZmVPNm9WS3dF?oc=5",
+        "title": "台股ETF除息壓軸秀！00918、00919、00981A殖利率、最後買進日、入帳日行事曆全攻略- 理財 - 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42anZXRlpTMW5naGlXWmhiUVc1LTlsR0VoaUF2Ti1ZaTBYSXdHSDFHV01Gdno4ZU4zdmZuVFlEbXZmUDZZYnU5VHBPRW9PREVoSmlWYXB3LUVPTmFwRno0?oc=5",
         "publisher": "工商時報",
         "time": 1797235200000
       }
     ],
     "2330": [
       {
-        "title": "3家AI股票市值未來可能超越輝達 外媒指台積電最有希望 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53dlBxdEdSQTVyVGp4OFl5VXRrR2ZVTnlJcUM4OVliQlFmc3hJUDhGX0swUWJKcVBTT0tWT1Rmd1M2cDRKMjFfT093Ym92Z3ZGVHN0ek4tY1VLd3JRNnFN0gFkQVVfeXFMTjhIUVp2OWp1YTVVSGhRd1FRSmFiUG1jNkJ4VzNEV0dKb2xLWVpVVEtoYTlFekRSeUM2bkI5YzIxSTB1NVNlMGNoR196RGtIN1hMYXNfNmpWbGo1QldKbmFSV0hjMA?oc=5",
-        "publisher": "自由財經",
-        "time": 1797947056000
+        "title": "美股進場良機來了？外媒曝台積電內部人士最近在「這價位」買進 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MZ1U1SUkycWZyOWs3eS1iU3lnbXdDY1VYay12UHVzSUhpYzFMWjU5Qm5leFdtWnFmUDdNcFBQSFU0QjB1dTAyNEZURmxKUk9UU2xkLVB6Z0VHRVNt0gFiQVVfeXFMTXBUT1dOTEtsZlJMTmRVM0VBOFg2bDdCRGRsVUhTSTFyeFdTS00xODF1VzZ3cENnbER1aGVxQ3c0RGdUTE9ZWkgtZkd2MXFLQ19uZk95NHVCa2JLcWFkYTBrWWc?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797951312000
       },
       {
         "title": "不是輝達和台積電！外媒看好「這檔」將成2027年半導體最大贏家 - 自由財經",

@@ -1,7 +1,13 @@
 {
-  "generatedAt": "2026-12-23T07:51:36.031092+00:00",
+  "generatedAt": "2026-12-23T15:29:25.444611+00:00",
   "stocks": {
     "0050": [
+      {
+        "title": "台股反攻投資熱度不減 0050、00878等20檔台股 ETF 投資人數再飆新高 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fMmhiU3Y1Vk5saERkMFQwZE9ySFJFWmR4c3ptelMtUGZmN0toaHVfVFpqVFNkUkdsRGR0ZlRRbWRzWHhRYThMYzZCcnVTVkdyOWYzdHQwNnpod9IBX0FVX3lxTE5XY2VvcXVaLXl5MjZ5QnpfMFBxbnNET3g5UENhbG4yd1JqNDVTTThKR0gtUFAwWWY3TkgtOFFTNkNUWFU1QjVYM1c3MXFPZnlNdjNxM3N0d09YNVI1dzlN?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797926400000
+      },
       {
         "title": "元大台灣50 - K線 - ETF - MoneyDJ",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ueUxJLVM5YXJVS2pIQWY1cUJzQnUweUM0ejBLLVNaSXk4WUFpNW44cjlZdktRaVU0ZWVnY0VzLWE3SE1xcVp2Y2JMcGd3eUNI?oc=5",
@@ -43,12 +49,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ONW02VUlCeDZXenpTOGxDS3NaZV81dGE4cEJKWUplWV90NmstZVVpaWlnQ0NkOFlQLTBYVVluWXFqYnJUdXBtVG9rSkRocFZ5YmgyZTBXZzU0QdIBX0FVX3lxTFBRQU93OGJ6UVlySUlSVVRXMnVrNGt1NGx3MlVfbkJ4b0RwZTM1X2NlYWJvejUtV05JbWZFOEJXRnlBbm9xUEdJRW50c0ozX2FZRUxxZTJ5aVpQVENiS19z?oc=5",
         "publisher": "經濟日報",
         "time": 1797148800000
-      },
-      {
-        "title": "超車0050！009804近一年報酬率達47.5％ - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZFl3M3lzUVozUklBYU1ZenhLNms4b0F6M1RCRWNNbkVBaEJUbHRFd1BLMDNTdWNNdWMyN1Y5WG9oUmFFUzU2TFRoeEJfNGdjX0tnN0poY0wtdUJsZE0w0gFkQVVfeXFMT1dmRnI2QVBkVmJzWVhkMWZ6dzg0NFBFTm9vNmx5THpmMjk4UDVGUkh4NDVIeEk1eHI1V2hRUnFOVXl6V1VaVUJjcENYb21aYzJ5VUtJXzVHUjBBWXppbmtFUnBmZw?oc=5",
-        "publisher": "自由財經",
-        "time": 1796889600000
       }
     ],
     "3711": [
@@ -71,15 +71,15 @@
         "time": 1797235200000
       },
       {
-        "title": "日月光投控近兩個月三度擴廠 南科再租近1.7萬坪土地 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44ZExBdmp3Y29UNGtqa2d0YXMtZUllcFBfdFd4NEJPNW15OXo4SVdvbGxpYURWY2s3SW4xV1JDNkUtUXE1ZmlrM1M3SHBGZGw1ZVdEeVRyWUxJUzVTVnBZ0gFkQVVfeXFMUGNHS05XRTVRTGRIcFd6ZWYxWldZZHpUbHFmMTlIZE1IRFFPV1BveEVlYTBnNW5zM2FaTmZkYzhJY1h6SGJxTFd5VU5kaDQ5OE5vdENuOGJCb0Z6YVIyUWZPczRzbQ?oc=5",
-        "publisher": "自由財經",
-        "time": 1797235200000
-      },
-      {
         "title": "信邦、日月光投控迎反彈契機 四檔相關認購權證可留意 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zWkxkOTY2aU1VbkVfQTNZRVExMnBVUDdrYU5Hc2dsR2Jsdy12MDQyVDhLdzM3anQ2Z1NJWk5XUkQ5Y1p2cENiN1EtblhSaFp0SFZSWDJBR01mZ9IBX0FVX3lxTE04OXNOcll2eXVSUkQwaG9SOTJRaTVhdTAyWThZVmQ0aVpfb3BobWEtVGVZYThISkJGbjdhckFDdXcwSnNtaTR2RkFFNGJfUHhiM3E0b2s1bTFJam1FMEww?oc=5",
         "publisher": "經濟日報",
+        "time": 1797235200000
+      },
+      {
+        "title": "日月光投控近兩個月三度擴廠 南科再租近1.7萬坪土地 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44ZExBdmp3Y29UNGtqa2d0YXMtZUllcFBfdFd4NEJPNW15OXo4SVdvbGxpYURWY2s3SW4xV1JDNkUtUXE1ZmlrM1M3SHBGZGw1ZVdEeVRyWUxJUzVTVnBZ0gFkQVVfeXFMUGNHS05XRTVRTGRIcFd6ZWYxWldZZHpUbHFmMTlIZE1IRFFPV1BveEVlYTBnNW5zM2FaTmZkYzhJY1h6SGJxTFd5VU5kaDQ5OE5vdENuOGJCb0Z6YVIyUWZPczRzbQ?oc=5",
+        "publisher": "自由財經",
         "time": 1797235200000
       },
       {
@@ -115,18 +115,36 @@
         "time": 1796716800000
       },
       {
-        "title": "鈊象 選逾三個月 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wWWJnTnlsZkNOdHhLTWlUM0kwbVdxTnNoamluRmpTdnZyeFY5a1hFLWlZMFdycVFiUGwzWm1NcVEteUtvYWlFNlRGckxmelFKbHV0SEh3ZlNTQdIBX0FVX3lxTE8zV2pZUXNYUkh2MWdESmZjaERmZnl2a25FU0xJLVpDNktaZTFYQ2h6VW5TMnBzVWVxZEYxeUpUS1F5WnVwR0xZLXFQZzFzSzdoTWxqUl9rcDlPcG1Ec2ZR?oc=5",
-        "publisher": "經濟日報",
-        "time": 1795420800000
+        "title": "鈊象11月營收22.46億元年增20.43% 1—11月達238.98億元 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PMU56OXZMVW9Xd0p0SXA2N3BqNkxNWHJBVVdmWF9SUkN5TWxHMHlxcUFvZnl4SlEteFlJUWtfeVJBckJmN1lybFkycjkzNjg?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1796457600000
       }
     ],
     "2002": [
       {
+        "title": "中鋼11月稅前盈餘月增44% 鋼市走勢穩健、價格高檔趨升 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14dnRVajI2Q0Y4OU9aRGdoN3lBZnNESWNMSm82aVFRZWNaYVpPM2F0bU53ejNmWXVLRWtudEZHeWc2TlhHS3BnTjA1VQ?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1798018520000
+      },
+      {
+        "title": "中鋼11月獲利大增 全年穩定向上 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84R3l5TThNM1EteWlmSkIwWnJCYmRLTS0tN2tzZU1xRkVvQzBleHVZNHlmTTBORGZybEJrVVd5VlpnOVpnOUxWRDRGUkJPOTNEdG1SZjhmTjhHZ9IBX0FVX3lxTE50TEc4WmRJb0pGTkthWWpGWVRQSXlyOTVESTNkTUJFTkNmRzU0dWZfZk04eGRfY1JMRllqMjB6bDMxMm1pUEdtYUloZE9oNzlsNVVTa0tsN2dSTEMzSW5N?oc=5",
+        "publisher": "經濟日報",
+        "time": 1798012171000
+      },
+      {
         "title": "中鋼11月本業獲利走揚；鋼市走勢穩健 - 頭條新聞 - 新聞 - MoneyDJ理財網",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTHhYUTRrM0N6TE5JRVJWamEwZWdPRURENUlzdnU2THAxNklEZ0pDUTNHWTc4SkJpVUFsWFZhb3RWVDdUX0hsVDFJcmpmSktOdlBiV3RkNVBwSDlvc1pZTzFCQWlZSllkdmdMb1dTV2dQTU9yYUxwWlBTcm1tdHhwY1ZvMGUzeGtTNEo1QUw5VER0Zw?oc=5",
         "publisher": "MoneyDJ理財網",
-        "time": 1798009228000
+        "time": 1798009200000
+      },
+      {
+        "title": "鋼鐵本業獲利回升 中鋼11月稅前盈餘8.81億元 近5個月新高 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nSktoeThmZGpCNlFLelluWFNDdVhWR0Iwbk91aTNxOUhldDJGY25QZ2tpUDBVeHVfSm1HeThESFA4MnZEWHFHTHdvRjh6LTlNeG5FUDcyc3lRczJ6T0130gFkQVVfeXFMTndiNGVZaGlmcHRIZ053MXNRUWE3dW1WUldfaXh5SHFuanQxUi1hQ2d6eDZVeFNhWWdIUGtYb29USHVkb19qZ3k4NkJLdkhNY3ljaVlBQmY0ZFVnWmpDUFljSHVaMg?oc=5",
+        "publisher": "自由財經",
+        "time": 1798008021000
       },
       {
         "title": "中鋼前董座王鍾渝：不要被主流價值框住- 日報 - 工商時報",
@@ -151,33 +169,9 @@
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3Nna0gwQ3JlRHlINktoTkU0TklLRzAybDl1NkRjOXhyZGZEN2NOY0tDVENOUzNfMDlnU0NRNnJlSEc0akl2LWxoaGJnZW1pTGlHM2M2aG05V0puOTJ3b2liTHZLNDVNZlRfV0dSX0cxMGRmdTRKSXVwMHNSYV9iSXIzYzktNXlFcTNnUC0ydkxVdw?oc=5",
         "publisher": "MoneyDJ",
         "time": 1797212880000
-      },
-      {
-        "title": "黃建智：中鋼今年轉盈 愈來愈好 「鋼鐵要百煉才能成鋼」 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtaWladmdRSmw3TW1FWV8wRXVOWG94dnZjallMSDJoNUUtM1RqZHBYQXk1alcxVTZJS005c0xEcWRzX1YxODRNM1UyQ0ZpcWYyQ1NHV0JFVHhzUdIBX0FVX3lxTE1uLXFMUy1rWHBZNVZZTmZLRDEySUl3NENRa1Rfc19OcWdrWVF3VmJVbDc4VjVoSlA1bUhQZ1MwdVU0UURFNnlKZWhySElyU09WSHlIbU5lWXdkSXNWWmtB?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797148800000
-      },
-      {
-        "title": "中鋼、鴻海、國巨套牢怎麼救？阮慕驊傳授三大解方、示警台積電2,000元生死線- 證券 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xNVE4VmFhLTcyZ002dkhpLW5sZlVXYngtS05HVkpqN0U4bE5qMzV4VThDWHFjZk93RjZGWWxjdWtsZnZBaHpvQktGUkloYlNsNjVnM2xOejRQTDRNeXpr?oc=5",
-        "publisher": "工商時報",
-        "time": 1797062400000
-      },
-      {
-        "title": "中鋼集團四金雞成長動能靚- 日報 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tNWV4NzBOVDRLV2pNZFBTTE50OS03Wnk3ejd0SjAzUkVsaTNDbmtqRGRkLWRJa256aTdiV1JMZ0xHMnpTQzNRbzZKdTBoZjNjNVRIN2Vmak9VNExVVE93?oc=5",
-        "publisher": "工商時報",
-        "time": 1797062400000
       }
     ],
     "00878": [
-      {
-        "title": "00878換股出爐 納第一金、永豐金及群聯 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1Ym5scXJsaExucllLNjRXekxkRWx6WmJRV2tvYm5STXZDRU90dDhidW9mSkFZdkNjeDlzcko3aVQ1Y2ljczA4VkpfTmNkSDVObjVPZFpOSkQ0UdIBX0FVX3lxTE1yMDQ0QVFmb3luclhNdS03YkFkR2tVZVZPRS1tTlp3VWRFbGtQemlMWVBtYTZxcVpIdjBoSTlkU1gyeHAyVEY5SWxaR2tzeE5OM2I0Z0FTQnhIV0VRczM0?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797753600000
-      },
       {
         "title": "九檔台股 ETF 創高價 00878、0056等單日股價強彈 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fQkU5OUJBLUpLLXVhbWpzTjMyWEhydng1b0JpcUxFSnhsNFhOUFN2cFQ0dVNhR21wc1hUUFBfZVExSkhud09GTVZxRE14Q1UtZ0pYaDdBUFJWUdIBX0FVX3lxTE4zd3BDQXBWUXZqQkdhalZGX3FrX0FoV0x6b2I5NS1hWHNRaFIyUjJSYUhpME9DaGpIVTBDM1d4MXJ4X0UwQmgzNUVxdUg5Q0pZc1V5b1RDcnVQNDc0elBJ?oc=5",
@@ -219,6 +213,12 @@
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JNHEyWENZZHFtQmhVQTBNVVY0amQ5WWFiSmRJMHBTUUpxVHBIZDZxN05QSGZaZXBuUktreV94WnBfRWUtNGkzZEtlakF3dFk?oc=5",
         "publisher": "鉅亨網",
         "time": 1796284800000
+      },
+      {
+        "title": "00878換股出爐 第一金永豐金與群聯入列 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxZUcxRk9oSDFLVjJhclgybm4zUXhTVjF6V2ZNSHhRSkZfRnJ5TGZ4NzM4YTluaFM0WTYxck16M3liU0tVXzlSR29KUU1wU0loUzdYTTZIUzhXcXhGOXhZ0gFkQVVfeXFMUDVZallGcGpQdGJ0aHJmekFGRjFITmNXVmlsd0tfMnhobXppazhLM004VWhhT0p2N0EzMlZVUWZDZzR5Zi1FN01jR3pRbXZScFhCTHo5UGdPcjBEa0drRmE2TnJ4QQ?oc=5",
+        "publisher": "自由財經",
+        "time": 1796198400000
       }
     ],
     "00919": [
@@ -229,16 +229,16 @@
         "time": 1797840000000
       },
       {
+        "title": "00919換股8進8出！新增IC通路雙雄、威剛、技嘉 剔除瑞昱、中信金 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uYUVHM0hWZG9NUG80OVU5UmVzUTFGQ3d2SW9Bam52T1o4dnlKcHByZlhELXQwR2xET004ZWx1OTRTUGJYVXFadU9oSWdKdXZqbzRN?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1797440180000
+      },
+      {
         "title": "第3大台股ETF00919大換股！新增這8檔成分股 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pREMxbU5YemVyNno4RElsQmpocVlrMjM0T3gwZS1vdnEtWkVlYWpWemt2Sl9DRkhZeVN0V0NpOWZ1NlZhZlF2MEFMVjM1d2NUWk10VVljUG9MSm5yd3k00gFkQVVfeXFMUDBZVnJMbXE1NkNqQ1VPOWNYcUx4VnkxS2NiNWoyYTVfaWRsUi1XT01oSl8xNlRqMWh0R19NRTJUM0Zza1g4VlhMV0xSMzJ1YVlnY1FhQmQ3NGNSdkJReHZhMzNUeA?oc=5",
         "publisher": "自由財經",
         "time": 1797415880000
-      },
-      {
-        "title": "00919換股8進8出！新增IC通路雙雄、威剛、技嘉 剔除瑞昱、中信金 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdng3U0dGcDZWSlowdTBMSEQ0enVYZVJMS3pvZE1tcm5sbVF4ZGpqY0VGazVEOEh5SHUxcVZnM0JKa25SSWE3LUtLVTJsblE?oc=5",
-        "publisher": "鉅亨網",
-        "time": 1797415154000
       },
       {
         "title": "00919成分股大異動 新增8檔刪除8檔 00713一次調整15檔 - 自由財經",
@@ -256,7 +256,7 @@
         "title": "台股ETF規模大洗牌配息高又穩00919規模晉升第三大- 理財 - 工商時報",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91N3c1Szg4eEhRWHRmcExwcGtsc2lGWEdlME1rdmNQQ3ZWNVhpX3RKbDRRR09OdmtYblAyMXFxWHlmbmJGMUYxZWtLTHJfR3NsaEhPMDRReGMyN0JYYlhR?oc=5",
         "publisher": "工商時報",
-        "time": 1797327300000
+        "time": 1797321600000
       },
       {
         "title": "台股 ETF 受益人創高 00919奪人氣王 今最後買進日 - 經濟日報",
@@ -273,16 +273,16 @@
     ],
     "2330": [
       {
+        "title": "2027年股票買什麼？外媒精選10檔值得買進 台積電、博通都上榜 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3aDNwbVdKbUpMWEo3S0xIQ2ZwTS1SSXRDcHFkRHlBQWtTQmFuN1dKdm1Yd21va3VzVERfaW42QU1xZzVtcHBXaVBWOFdidjM2ZG15Sm9Wb09QM1d5bDhr0gFkQVVfeXFMT2xETWx5ZGlYeThGMzFXbHVucTJQajFkR1ctQ3JqTUFSV0ZoaC1NM0FJaEdvdlJibHQ3R1Ewc1hudGE1WlVET3VocVdHdmlUTW9UVks3S05JT3VPZGpvREFxajExYg?oc=5",
+        "publisher": "自由財經",
+        "time": 1798019287000
+      },
+      {
         "title": "美股進場良機來了？外媒曝台積電內部人士最近在「這價位」買進 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MZ1U1SUkycWZyOWs3eS1iU3lnbXdDY1VYay12UHVzSUhpYzFMWjU5Qm5leFdtWnFmUDdNcFBQSFU0QjB1dTAyNEZURmxKUk9UU2xkLVB6Z0VHRVNt0gFiQVVfeXFMTXBUT1dOTEtsZlJMTmRVM0VBOFg2bDdCRGRsVUhTSTFyeFdTS00xODF1VzZ3cENnbER1aGVxQ3c0RGdUTE9ZWkgtZkd2MXFLQ19uZk95NHVCa2JLcWFkYTBrWWc?oc=5",
         "publisher": "經濟日報",
         "time": 1797951312000
-      },
-      {
-        "title": "現在買進台積電是絕佳時機！外媒預測2027年底股價上看「這數字」 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NVDJySHdNM1JMTzBrRk8wQ2g2QkM2X2JDUmw2RDI2Y2VCMjRsWWd6bmFva2JzOHcySzRyT1VKbTZOcFpOTFFIQmtYVVNzMWU2eEN6czlkY1BzbzRTMTV30gFkQVVfeXFMTUMtcVNYSl9oZXZCekNDUDdSVHRmYTRYT085bUl0TFFUbmw1akNLX1NENDNSajhLa2ZPSGV1Z1hvOVlHR2dyaWpRbnZON2JzOTc3WnRhb1h3ejEzWm5DOGRkTGNuQg?oc=5",
-        "publisher": "自由財經",
-        "time": 1797849110000
       },
       {
         "title": "台積電德州設廠 股票該進場還是等等？外媒直言「最大隱憂」全說了 - 自由財經",
@@ -315,10 +315,10 @@
         "time": 1797503661000
       },
       {
-        "title": "台積電股價滑落閃見1字頭 收盤驚險守住2,000元大關 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wLXNSNWNpQUxTQlRMTm5KMU8yMkktcFhndzAxTGk4eW16NkpDejlURElXMmY4TnEwOUozR1Vxa1FMcG8tZC1CX3NXd1lELUwwR19rOXFjeEFHQdIBX0FVX3lxTE1zOUZialdmdnNqd2Q1VWNaYjBlUHlwOFl4X2F1NlRxR2dDcGVjYlJTak44alk5RkZ5NThQOXE1V0VXa3J5UHNxU0VoMEM2M3c4NUwwajAtNDhpXzNjczhR?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797360417000
+        "title": "台積電買進、輝達先別追！外媒曝2027投資攻略 示警「這檔」要避開 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IVXpDM2dTX1VURzQ1eU90MHozaWRIM3doOXNxdVZhazNzaUJYQjE4alI1SjRMNUY3cGxvWXZBeFN2YlFzY3BjSmZMV0VMLTNOd2FZTXB6LTBxVWtvMVcw0gFkQVVfeXFMTzNkRVMzWVZacmxsZ0RVUFJIcG9yOE5ISk9MXzhYMWVjcXhENVhGTXlQaFhnTnIxWGQ0SndxWF9tdndWU19lalF0Q0tpR0ZxLXVRTGZSbUptWnVaVVpZUTFSX19GUQ?oc=5",
+        "publisher": "自由財經",
+        "time": 1797415770000
       }
     ]
   },

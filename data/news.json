@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:52:10.336459+00:00",
+  "generatedAt": "2026-12-24T01:09:19.382933+00:00",
   "stocks": {
     "0050": [
       {
@@ -59,12 +59,6 @@
         "time": 1797926400000
       },
       {
-        "title": "日月光投控:代子公司矽品精密工業(股)公司公告其董事會決議取得土地使用權資產 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KQWZSV04ta3Q1WE9hSFpSbHBxd3E5azVzaW5jV3VZR1dYaDctNnJKUWZlVXo2bVV5MGlidE9hY09oVTJabWdKYzcyc3VPenc?oc=5",
-        "publisher": "鉅亨網",
-        "time": 1797580706000
-      },
-      {
         "title": "焦點股》日月光投控：大漲超過6％ 力拚重返年線之上 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CM1plWHBVZDgxQ1A3dVBva29XOVRmYk1XZTMyalRDTjVjLUZ0RFQwbjViT2F5VTRnR3NrVGhxemhzTXZ1QUo3NjdXbGVrM3dWTldBS0E2bVRNTnJLQkxJ0gFkQVVfeXFMTllHVUp3WFo4WThtSEhmaTdvTC1FOF8yQjJiRG1aUUZVOHpSNVV1YXlJXzVJMmtwNHhfUm5mRE9wYVA2ZzRNUGU3Q2dxbVhBMDhtSGU5c1BzZHZ1NzlPdWt2dnJhQg?oc=5",
         "publisher": "自由財經",
@@ -99,6 +93,12 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtcDRrMHhTeEgxRFNjM1dfNk1zX2szemVIMlV2Ml9VT2ZsbnFYR2JiNEJ3N0lBYUdRQ1g0aGdkZE9UWHZtNkFTSThJRFplSEFULTBqeHZR0gFbQVVfeXFMTlVibVY2cEM3dlZfNTh1ZWNMN3RYTTRteFRVNUtmcG9YeWhjdmtHU0pHZ0ctT05ZSEpfM1dXcm96bl9zcEFDNjJhUlJvTXo0MUFOQmlTLVRZdmh2Yw?oc=5",
         "publisher": "自由財經",
         "time": 1796889600000
+      },
+      {
+        "title": "日月光投控連5個月營收締新猷AI先進封測續擴產| 產經 - 中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GQWQ5b2s5d3RFVW9TT3MyX3E1dDQtbDJ4Q2s0SEZkRnFtdWJGTDBSX1dmbV9wV1Z6c3A4MFJ4aktpQjNIRUhhOWhSdkt6VjNqMGxCMERCYzh1Ym9wVEE?oc=5",
+        "publisher": "中央社 CNA",
+        "time": 1796803200000
       }
     ],
     "3293": [
@@ -109,12 +109,6 @@
         "time": 1796803200000
       },
       {
-        "title": "鈊象:公告本公司115年11月自結損益 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16aFo4MExGcHVNNy1qVVlROFo5cDVVNmRydFRoc29BcXN2MTEwYWd5d1ktWWF1SS1OQmtQVkZoZlJPdWtJYVBZdlQ2aFZYMU0?oc=5",
-        "publisher": "鉅亨網",
-        "time": 1796716800000
-      },
-      {
         "title": "鈊象11月營收22.46億元年增20.43% 1—11月達238.98億元 - 鉅亨網",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PMU56OXZMVW9Xd0p0SXA2N3BqNkxNWHJBVVdmWF9SUkN5TWxHMHlxcUFvZnl4SlEteFlJUWtfeVJBckJmN1lybFkycjkzNjg?oc=5",
         "publisher": "鉅亨網",
@@ -122,6 +116,12 @@
       }
     ],
     "2002": [
+      {
+        "title": "中鋼11月營收320.63億元年增26.39% 1—11月達3207.75億元 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpUWFkc2hkV1dZSktVM3pjdFlBT0pSQ0JkXzI1eDl6ZzVOM2prQnlhVGVod2Y0RzJpWmxRYmt5ZnZYYkRmN3NGM3VTSlIta1U?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1798030968000
+      },
       {
         "title": "中鋼11月稅前盈餘月增44% 鋼市走勢穩健、價格高檔趨升 - 鉅亨網",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14dnRVajI2Q0Y4OU9aRGdoN3lBZnNESWNMSm82aVFRZWNaYVpPM2F0bU53ejNmWXVLRWtudEZHeWc2TlhHS3BnTjA1VQ?oc=5",
@@ -163,21 +163,9 @@
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3Nna0gwQ3JlRHlINktoTkU0TklLRzAybDl1NkRjOXhyZGZEN2NOY0tDVENOUzNfMDlnU0NRNnJlSEc0akl2LWxoaGJnZW1pTGlHM2M2aG05V0puOTJ3b2liTHZLNDVNZlRfV0dSX0cxMGRmdTRKSXVwMHNSYV9iSXIzYzktNXlFcTNnUC0ydkxVdw?oc=5",
         "publisher": "MoneyDJ理財網",
         "time": 1797235200000
-      },
-      {
-        "title": "「中鋼55 同心幸福」中鋼舉辦55周年廠慶暨集團結婚活動 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HcjA3ZEJNV05sNEVtcS02b0pralJRVnU3VzdUNnZVVEw5MElfWE5qZ1FoSXBTR0Z4R1JlaWtEV2JBekphd0twbE5MWEQ4cEZISmk1cHJnSDlOZ9IBX0FVX3lxTFBubHg3czhENC1hdUxEdVlscEVJcGpfSm9WOUgwSzNYcFZjMkVpcEFxV3dNOHpNVzN5VVpadHUxbHUzdVlYME1nazFSOFJURnVSMk1PRFYySDRNdlZlcG1n?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797148800000
       }
     ],
     "00878": [
-      {
-        "title": "00878換股出爐 納第一金、永豐金及群聯 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1Ym5scXJsaExucllLNjRXekxkRWx6WmJRV2tvYm5STXZDRU90dDhidW9mSkFZdkNjeDlzcko3aVQ1Y2ljczA4VkpfTmNkSDVObjVPZFpOSkQ0UdIBX0FVX3lxTE1yMDQ0QVFmb3luclhNdS03YkFkR2tVZVZPRS1tTlp3VWRFbGtQemlMWVBtYTZxcVpIdjBoSTlkU1gyeHAyVEY5SWxaR2tzeE5OM2I0Z0FTQnhIV0VRczM0?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797753600000
-      },
       {
         "title": "九檔台股 ETF 創高價 00878、0056等單日股價強彈 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fQkU5OUJBLUpLLXVhbWpzTjMyWEhydng1b0JpcUxFSnhsNFhOUFN2cFQ0dVNhR21wc1hUUFBfZVExSkhud09GTVZxRE14Q1UtZ0pYaDdBUFJWUdIBX0FVX3lxTE4zd3BDQXBWUXZqQkdhalZGX3FrX0FoV0x6b2I5NS1hWHNRaFIyUjJSYUhpME9DaGpIVTBDM1d4MXJ4X0UwQmgzNUVxdUg5Q0pZc1V5b1RDcnVQNDc0elBJ?oc=5",
@@ -219,20 +207,26 @@
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JNHEyWENZZHFtQmhVQTBNVVY0amQ5WWFiSmRJMHBTUUpxVHBIZDZxN05QSGZaZXBuUktreV94WnBfRWUtNGkzZEtlakF3dFk?oc=5",
         "publisher": "鉅亨網",
         "time": 1796284800000
+      },
+      {
+        "title": "00878換股出爐 第一金永豐金與群聯入列 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxZUcxRk9oSDFLVjJhclgybm4zUXhTVjF6V2ZNSHhRSkZfRnJ5TGZ4NzM4YTluaFM0WTYxck16M3liU0tVXzlSR29KUU1wU0loUzdYTTZIUzhXcXhGOXhZ0gFkQVVfeXFMUDVZallGcGpQdGJ0aHJmekFGRjFITmNXVmlsd0tfMnhobXppazhLM004VWhhT0p2N0EzMlZVUWZDZzR5Zi1FN01jR3pRbXZScFhCTHo5UGdPcjBEa0drRmE2TnJ4QQ?oc=5",
+        "publisher": "自由財經",
+        "time": 1796198400000
       }
     ],
     "00919": [
-      {
-        "title": "00919成分股調整8進8出　文曄、技嘉等新入列 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOE43TWhJbkhFMWloc2g4NUdmbnFzM3VKOGtOdlVBbnYycjVlOFdnYWR3ODdITzFfMFVFemsyRXlKY1V2WjFWYnZFSjktd1ZnOGRYV29YQ2lnd9IBX0FVX3lxTE1oWElCeV9hTk01TlduYTRMSE9ibl9RaV9IWElPLXQxczhuWlJqRVp5RG5GNnFDakNsSGdIZnFoZHRlazZzbTFSZEljYUk1YXBxTGxZa0FOeUFfNDVZZl9r?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797840000000
-      },
       {
         "title": "00919換股8進8出！新增IC通路雙雄、威剛、技嘉 剔除瑞昱、中信金 - 鉅亨網",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uYUVHM0hWZG9NUG80OVU5UmVzUTFGQ3d2SW9Bam52T1o4dnlKcHByZlhELXQwR2xET004ZWx1OTRTUGJYVXFadU9oSWdKdXZqbzRN?oc=5",
         "publisher": "鉅亨網",
         "time": 1797440180000
+      },
+      {
+        "title": "00919成分股調整8進8出　文曄、技嘉等新入列 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOE43TWhJbkhFMWloc2g4NUdmbnFzM3VKOGtOdlVBbnYycjVlOFdnYWR3ODdITzFfMFVFemsyRXlKY1V2WjFWYnZFSjktd1ZnOGRYV29YQ2lnd9IBX0FVX3lxTE1oWElCeV9hTk01TlduYTRMSE9ibl9RaV9IWElPLXQxczhuWlJqRVp5RG5GNnFDakNsSGdIZnFoZHRlazZzbTFSZEljYUk1YXBxTGxZa0FOeUFfNDVZZl9r?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797419252000
       },
       {
         "title": "第3大台股ETF00919大換股！新增這8檔成分股 - 自由財經",

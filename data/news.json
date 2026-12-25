@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:46:38.311048+00:00",
+  "generatedAt": "2026-12-25T07:23:09.776401+00:00",
   "stocks": {
     "0050": [
       {
@@ -7,12 +7,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fMmhiU3Y1Vk5saERkMFQwZE9ySFJFWmR4c3ptelMtUGZmN0toaHVfVFpqVFNkUkdsRGR0ZlRRbWRzWHhRYThMYzZCcnVTVkdyOWYzdHQwNnpod9IBX0FVX3lxTE5XY2VvcXVaLXl5MjZ5QnpfMFBxbnNET3g5UENhbG4yd1JqNDVTTThKR0gtUFAwWWY3TkgtOFFTNkNUWFU1QjVYM1c3MXFPZnlNdjNxM3N0d09YNVI1dzlN?oc=5",
         "publisher": "經濟日報",
         "time": 1798012800000
-      },
-      {
-        "title": "元大台灣50 - K線 - ETF - MoneyDJ",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ueUxJLVM5YXJVS2pIQWY1cUJzQnUweUM0ejBLLVNaSXk4WUFpNW44cjlZdktRaVU0ZWVnY0VzLWE3SE1xcVp2Y2JMcGd3eUNI?oc=5",
-        "publisher": "MoneyDJ",
-        "time": 1797852745000
       },
       {
         "title": "元大台灣50 - 持股 - ETF - MoneyDJ理財網",
@@ -49,6 +43,12 @@
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GclBCdXJwOGsxNmFxcnpEbVczR1VNNDN6ZGxTS051S2xKb0tBZ2RhYmZveFQ4YlVBRXZqdllsZlpRT0s5cGl5eG9Lc3FYb255Nzd3VUM4WUctTGs?oc=5",
         "publisher": "經濟日報",
         "time": 1797235200000
+      },
+      {
+        "title": "元大台灣50 謹慎操作 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ONW02VUlCeDZXenpTOGxDS3NaZV81dGE4cEJKWUplWV90NmstZVVpaWlnQ0NkOFlQLTBYVVluWXFqYnJUdXBtVG9rSkRocFZ5YmgyZTBXZzU0QdIBX0FVX3lxTFBRQU93OGJ6UVlySUlSVVRXMnVrNGt1NGx3MlVfbkJ4b0RwZTM1X2NlYWJvejUtV05JbWZFOEJXRnlBbm9xUEdJRW50c0ozX2FZRUxxZTJ5aVpQVENiS19z?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797148800000
       }
     ],
     "3711": [
@@ -56,13 +56,7 @@
         "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNzl1ODBuWmtyRzJVUWFFeUxBb1lJWWhPdTlneE9LUjE3dGlzdmptS0FwRWtVeGRTSURRaHZ1RXhvV3l2SHJubWFqR0hoYktNdFFuZXhUSUhKZ9IBX0FVX3lxTE1UTFNTYjEzcm9UdmJTVm9GX0ctc214MVE1d1I2c0l6T1lBaUJzdnh0OXJnVzlRZkszaDVpTTZEbmF4LVhOOFN0aDRPb1dPX3NKNVhMXy10VFBFMGV1cVJj?oc=5",
         "publisher": "經濟日報",
-        "time": 1797926400000
-      },
-      {
-        "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 | 產業熱點 | 產業 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFBuUktpeV9VZkdOZUVmdkVVY2NlU1FJTVlQbHVRTk01N0tEM0xVMlhwQS1sbno2NDM3X2JhUkZudDBjajJQSUZYUHVUX1R5RjBqMzQ5cTBuWldOVVNxU0E0akVsZldaWEhkckhxc21yWmI4cHRqbU1hUnZmeGhKYQ?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797840000000
+        "time": 1798117200000
       },
       {
         "title": "台積電ADR下跌約1.8% 聯電與日月光重挫 台指期夜盤下跌196點 - 經濟日報",
@@ -99,6 +93,12 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubUxTb3NmeFFXTVZHQWM1WHNiczdHWHJuV3FkLVlSNnc5cTJwNTd5d2VFTmt6Y3k0b1hFY0swazhMQTZMMl80LWVKNWZ1UERtUW1qcXJXTlRwUdIBX0FVX3lxTE5FVlM4VG5IdlJIblFTWFZxTmxLVW1fdUZiMHRKWWhuQ1ZKYklId1JsX0dBWDI3SE5HMTVLdkdDUVBJd1E4bDVsenhIVVdmX0dDcnJESWdDdHNfOTF4MUdr?oc=5",
         "publisher": "經濟日報",
         "time": 1797235200000
+      },
+      {
+        "title": "焦點股》日月光投控：營收連5個月飆新高 漲逾半根停板 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yeVZCQWdUTzZjZmducGFoZXk5RkVxRTVqZjJaWmtNVVZoeHhGd1dPNmo1TVlQc3VZVTY1YTRLVDItRThrQ0VQczY3SEF5dmxRTWlra0dLWHJfUHFHTmtz0gFkQVVfeXFMTVFsYVJOalBZakdkdFRTT2lMZGRGWUpSUVNOWFNOdUpMZ0F4S1NvN1pJRkRqa3BBODFPSzlJMDZublBnNkdqMVVncVdJTzRZZEZHN29aempOM2h1Y29PNzBaVlFGNg?oc=5",
+        "publisher": "自由財經",
+        "time": 1796889600000
       }
     ],
     "3293": [
@@ -161,18 +161,6 @@
     ],
     "00878": [
       {
-        "title": "00878換股出爐 納第一金、永豐金及群聯 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1Ym5scXJsaExucllLNjRXekxkRWx6WmJRV2tvYm5STXZDRU90dDhidW9mSkFZdkNjeDlzcko3aVQ1Y2ljczA4VkpfTmNkSDVObjVPZFpOSkQ0UdIBX0FVX3lxTE1yMDQ0QVFmb3luclhNdS03YkFkR2tVZVZPRS1tTlp3VWRFbGtQemlMWVBtYTZxcVpIdjBoSTlkU1gyeHAyVEY5SWxaR2tzeE5OM2I0Z0FTQnhIV0VRczM0?oc=5",
-        "publisher": "經濟日報",
-        "time": 1798012800000
-      },
-      {
-        "title": "九檔台股 ETF 創高價 00878、0056等單日股價強彈 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fQkU5OUJBLUpLLXVhbWpzTjMyWEhydng1b0JpcUxFSnhsNFhOUFN2cFQ0dVNhR21wc1hUUFBfZVExSkhud09GTVZxRE14Q1UtZ0pYaDdBUFJWUdIBX0FVX3lxTE4zd3BDQXBWUXZqQkdhalZGX3FrX0FoV0x6b2I5NS1hWHNRaFIyUjJSYUhpME9DaGpIVTBDM1d4MXJ4X0UwQmgzNUVxdUg5Q0pZc1V5b1RDcnVQNDc0elBJ?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797926400000
-      },
-      {
         "title": "台股ETF版圖洗牌！00919規模超車00878 10強排行榜一次看- 日報 - 工商時報",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ra256WE0wUmM4YnNBRm00WDNmV3BYX0g5Xzh4UzduTGdlSEVWLVRpdU1QT3IzSXdBN1J4bnB3cmlfX0R4Z2lyTnlHRllTbjVrNkw1VUFnekxxUmFTQUNF?oc=5",
         "publisher": "工商時報",
@@ -207,9 +195,27 @@
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JNHEyWENZZHFtQmhVQTBNVVY0amQ5WWFiSmRJMHBTUUpxVHBIZDZxN05QSGZaZXBuUktreV94WnBfRWUtNGkzZEtlakF3dFk?oc=5",
         "publisher": "鉅亨網",
         "time": 1796284800000
+      },
+      {
+        "title": "00878換股出爐 第一金永豐金與群聯入列 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxZUcxRk9oSDFLVjJhclgybm4zUXhTVjF6V2ZNSHhRSkZfRnJ5TGZ4NzM4YTluaFM0WTYxck16M3liU0tVXzlSR29KUU1wU0loUzdYTTZIUzhXcXhGOXhZ0gFkQVVfeXFMUDVZallGcGpQdGJ0aHJmekFGRjFITmNXVmlsd0tfMnhobXppazhLM004VWhhT0p2N0EzMlZVUWZDZzR5Zi1FN01jR3pRbXZScFhCTHo5UGdPcjBEa0drRmE2TnJ4QQ?oc=5",
+        "publisher": "自由財經",
+        "time": 1796198400000
+      },
+      {
+        "title": "〈ETF成分股調整〉00878歲末換股三進二出 納入永豐金、第一金、群聯 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FRVM1dGxHZmp1VjFkQWhhNlYzVkNJNjFLN0FfajNzTTJXVU1XVV9IZWVySmdlVm90WTBSWHNhMnNodEtVOXZMT3NDck92Z00?oc=5",
+        "publisher": "鉅亨網",
+        "time": 1796198400000
       }
     ],
     "00919": [
+      {
+        "title": "熱門股》納00919新歡 投信連12買大聯大 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4REd0cVZOOEJzOWFod2ZQR0JBYXMtN1Y5V0dXNkE5REJSUldVTTU5TndfMkZyeHcwREhnYUNTamgtQ21mY0V6SVg0Z2o1QzVtb0tXN29n0gFbQVVfeXFMUEtwU0Vjb1lGTl9PMUxKMmJ6eTAzdzhyRmNuWHNhUGV2c1VrUDNmSXd0RDRPTE5mbmNzNkhGbXcyU2F0SlA5Sl9PNzFFSmNKemYzWEdnVlhDNTZjZw?oc=5",
+        "publisher": "自由財經",
+        "time": 1798147800000
+      },
       {
         "title": "焦點股》大聯大：納00919成分股投信大買 大漲超過6.5％ - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05b2gzOC1zNUJWVVBIdzR1SlROWDJWREhXVlFkdTlheG0zZkVyVDlWeUVPQ0pOR2kyU3NxZEd4bF90RWZVZ1hCeEFRdncySDNER25xVzJFVk12b1FYVEkw0gFkQVVfeXFMTUtJWEVSV1A5bUtDZzFseEtSOUFsR0E0LTZTTHJKYU02M0ZBcDgzVG0yZTB6QnQzLXZIenlLVTFmeUJ3a1E5N0JuVHBvSjZqVHNETTNYRzQ3VmhERGxQR25fTm56cw?oc=5",
@@ -235,31 +241,31 @@
         "time": 1797440180000
       },
       {
-        "title": "00919成分股調整8進8出　文曄、技嘉等新入列 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOE43TWhJbkhFMWloc2g4NUdmbnFzM3VKOGtOdlVBbnYycjVlOFdnYWR3ODdITzFfMFVFemsyRXlKY1V2WjFWYnZFSjktd1ZnOGRYV29YQ2lnd9IBX0FVX3lxTE1oWElCeV9hTk01TlduYTRMSE9ibl9RaV9IWElPLXQxczhuWlJqRVp5RG5GNnFDakNsSGdIZnFoZHRlazZzbTFSZEljYUk1YXBxTGxZa0FOeUFfNDVZZl9r?oc=5",
-        "publisher": "經濟日報",
-        "time": 1797419252000
-      },
-      {
-        "title": "第3大台股ETF00919大換股！新增這8檔成分股 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pREMxbU5YemVyNno4RElsQmpocVlrMjM0T3gwZS1vdnEtWkVlYWpWemt2Sl9DRkhZeVN0V0NpOWZ1NlZhZlF2MEFMVjM1d2NUWk10VVljUG9MSm5yd3k00gFkQVVfeXFMUDBZVnJMbXE1NkNqQ1VPOWNYcUx4VnkxS2NiNWoyYTVfaWRsUi1XT01oSl8xNlRqMWh0R19NRTJUM0Zza1g4VlhMV0xSMzJ1YVlnY1FhQmQ3NGNSdkJReHZhMzNUeA?oc=5",
-        "publisher": "自由財經",
-        "time": 1797415880000
-      },
-      {
         "title": "00919成分股大異動 新增8檔刪除8檔 00713一次調整15檔 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GV0VOWklvUm9hVmUzX2MySm5iazJaRnJZRHZPLUFfMnVwSmNNX0FERGR2X0VHbTBvZ3Y1Q2NBbGdnVTMxT1B1anZIb1dWN3BHQWVMNllpMVY3NVBEWE9J0gFkQVVfeXFMUEFBUXN1LWRkcnd1UkdzM2UwcUJMdHJzUGZrWnN5amVYcTMwZS1BZ1ZubC1DYjJ5b2duaDNZclNnMnhZUGNMLWVzZnVORjNrM1JjN3FkbVNfeE9iY1Y4Vm1vNFVDNw?oc=5",
         "publisher": "自由財經",
         "time": 1797413032000
       },
       {
-        "title": "台股ETF版圖洗牌！00919規模超車00878 10強排行榜一次看- 日報 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ra256WE0wUmM4YnNBRm00WDNmV3BYX0g5Xzh4UzduTGdlSEVWLVRpdU1QT3IzSXdBN1J4bnB3cmlfX0R4Z2lyTnlHRllTbjVrNkw1VUFnekxxUmFTQUNF?oc=5",
-        "publisher": "工商時報",
-        "time": 1797361200000
+        "title": "第3大台股ETF00919大換股！新增這8檔成分股 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pREMxbU5YemVyNno4RElsQmpocVlrMjM0T3gwZS1vdnEtWkVlYWpWemt2Sl9DRkhZeVN0V0NpOWZ1NlZhZlF2MEFMVjM1d2NUWk10VVljUG9MSm5yd3k00gFkQVVfeXFMUDBZVnJMbXE1NkNqQ1VPOWNYcUx4VnkxS2NiNWoyYTVfaWRsUi1XT01oSl8xNlRqMWh0R19NRTJUM0Zza1g4VlhMV0xSMzJ1YVlnY1FhQmQ3NGNSdkJReHZhMzNUeA?oc=5",
+        "publisher": "自由財經",
+        "time": 1797408000000
+      },
+      {
+        "title": "00919成分股調整8進8出　文曄、技嘉等新入列 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOE43TWhJbkhFMWloc2g4NUdmbnFzM3VKOGtOdlVBbnYycjVlOFdnYWR3ODdITzFfMFVFemsyRXlKY1V2WjFWYnZFSjktd1ZnOGRYV29YQ2lnd9IBX0FVX3lxTE1oWElCeV9hTk01TlduYTRMSE9ibl9RaV9IWElPLXQxczhuWlJqRVp5RG5GNnFDakNsSGdIZnFoZHRlazZzbTFSZEljYUk1YXBxTGxZa0FOeUFfNDVZZl9r?oc=5",
+        "publisher": "經濟日報",
+        "time": 1797408000000
       }
     ],
     "2330": [
+      {
+        "title": "女股神伍德加碼台積電 單日砸3億買進約2.6萬股 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84MWZQSlVUTmh6UVJFdXdSWXl2QjN6aG9rQ2s5YXlORExvWGRwSHl5Q2pHcTRQSExGRUNKU2Z0WEcxSTRnWERLSGJTVFlMMXJfaGtEWkZPN0d5UjZPVVVR0gFkQVVfeXFMTXFJZnJVcG5UbGliaE90RmluU0R4ZEJkTzU4eFhlSHJwVGUxZ0o0akpvdEMzeXZfWThyR05Fa3lqMG5zbmYxUlNKRmxiTWozTl9ZSXhHUGE0dXVtMzNhOUN3XzBDbQ?oc=5",
+        "publisher": "自由財經",
+        "time": 1798102208000
+      },
       {
         "title": "2027年股票買什麼？外媒精選10檔值得買進 台積電、博通都上榜 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3aDNwbVdKbUpMWEo3S0xIQ2ZwTS1SSXRDcHFkRHlBQWtTQmFuN1dKdm1Yd21va3VzVERfaW42QU1xZzVtcHBXaVBWOFdidjM2ZG15Sm9Wb09QM1d5bDhr0gFkQVVfeXFMT2xETWx5ZGlYeThGMzFXbHVucTJQajFkR1ctQ3JqTUFSV0ZoaC1NM0FJaEdvdlJibHQ3R1Ewc1hudGE1WlVET3VocVdHdmlUTW9UVks3S05JT3VPZGpvREFxajExYg?oc=5",
@@ -273,10 +279,10 @@
         "time": 1797951312000
       },
       {
-        "title": "不是輝達和台積電！外媒看好「這檔」將成2027年半導體最大贏家 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4td0NuU1VNM1pBMEtpMW4xT0R4c2lfYk5UVXdrUTlibDhXRV9ya3FoNEExU2hFc1VlYm1GRThwVTdLbW1NN3EtUmFTbDIxZGpMckZCMzVDU3JmYTFNOGtv0gFkQVVfeXFMTXMyenAwcG5KVjA1WE9ZUGdSeUVzSnJnZDdMNTZHZVZNWDBxWWhndzVmQ1BKcjFrdGVjcWVFdk83RnBURjRnQ0NiUEVZMjR6M2J5TFhTZ0ZJdXBKMzN3d19NVDhnaQ?oc=5",
+        "title": "台積電入列！外媒點名12月必買「3檔股票」 股價重挫卻被看好 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KWEtpUHJ1LW1odmNaSTV2V1otWUdQMVhvMjdxTEwtUFJjVnRUWDZFb1ZrM0p2NTNNODZDZnNZRnRDWWhGLV9UTmgyYTUybXFqMm8ycmFtTjBiQmwxV3VB0gFkQVVfeXFMUFFzNVlBQ2lrOGY1YWYtZ3VndDlwZV9HanhrLTlpRlI1X2FpSkl5OFNZZnpIS2xhdUl5dGl5eVdUcE1tM0N2dnpFZFV2anQzUTlhdjlaRXhQclRIeDUwYXcycjRvbQ?oc=5",
         "publisher": "自由財經",
-        "time": 1797930476000
+        "time": 1797834054000
       },
       {
         "title": "台積電在內！策略師點名看好3檔股票 「這幾類股」列減碼注意了 - 自由財經",
@@ -301,12 +307,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95N2Vsekxmb2o5TDVxUW93SlRCNVc5RFhVWVZhdjZhUW1SUHhmeHpEdzZxaDZmQzNHRHlDMDhzQTZzTmJLR2hyYmQ2VlZ6SVJ1Q0VTVjNMcmtnbXhvVEkw0gFkQVVfeXFMTnpRdW5wQkJWWWFobXRhVW9hR2FrbURqUzVKTXVOQjI4UHc5eU9aUVV1LTdiX0lxUlRUY3M0Y0NiSzdfbUJ6emdrQ3BWYm1qVTc3LU1fb09KQkZUWTVhd2JCclRUWA?oc=5",
         "publisher": "自由財經",
         "time": 1797562490000
-      },
-      {
-        "title": "緯來推運動創作者品牌 APP升級活動抽台積電股票1張 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RYTI4S3pUYWlRc1JKT0NTQ2lQeXF6S0NTZC01QUhIVEdQX2hWYkk2aVlCQ3ZaU0NfLUpyRkEyZkFrVU9jLUpGdGZ4Y2RhS2pTeFBtTHhGRE1CMnVvS2Mw?oc=5",
-        "publisher": "中央社 CNA",
-        "time": 1797504480000
       }
     ]
   },
